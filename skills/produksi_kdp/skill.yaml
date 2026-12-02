@@ -1,0 +1,5 @@
+name: "produksi_kdp"
+title: "Produksi Buku KDP"
+description: "Alur baku produksi buku puzzle/logbook Amazon KDP dari riset niche sampai metadata siap upload: generator programatik, verifikasi independen, cover sesuai rumus halaman, dan urutan terbit 2 judul per minggu."
+category: "Work and knowledge"
+include_in_prompt: false

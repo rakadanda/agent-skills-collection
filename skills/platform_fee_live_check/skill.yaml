@@ -1,0 +1,21 @@
+name: platform_fee_live_check
+title: Verify Live Platform Fees Before Quoting
+description: Read a selling platform's live fee and commission settings and compute the net margin before quoting a rate, setting a price, or launching a listing.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - chunk_handoff:velmuna-commission-2026-11-30
+  - custom-skills/ecommerce-operations/SKILL.md
+  - load_evidence:2026-12-01T05:43:37.102674+00:00
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every quoted platform fee or commission cites a live read with its source page and date, and no listing or affiliate programme proceeds while a live rate makes the net zero or negative without the user confirming the corrected rate. If no fee quote arises in the window, the check is judged by fee checks recorded before price or launch decisions.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 30 Nov 2026 the agent quoted Velmuna commission as 17.25 percent platform plus 12 or 10 percent affiliate, the intended rates, while the live TikTok Shop default was 25 percent standard affiliate, a 42.25 percent total that could lose about Rp7,000 per Zahra item (Rp164,900 price, Rp100,000 cost). The user caught it from a screenshot and the corrected 12 and 10 percent rates were then verified one by one. The only existing rule lives in the unmanaged ecommerce-operations file, which has no skill.yaml descriptor and did not surface in searches for fee and commission verification, so the rule was not where the work looks. This new managed skill makes a live readback the gate before any fee is quoted or any listing or promotion proceeds. Other candidates were checked and not proposed: YouTube session pauses are already covered by pre_publish_limit_check, missing Atlas scheduled identifiers are already covered by social_publishing_scheduled_ids, the Clippo skill already separates Clippo from Content Rewards, and the learned-skill count is 3, below the 10-skill consolidation trigger.'
+  review_after: 2026-12-31T05:43:37.116461+00:00
+  reviewed_at: 2026-12-01T05:43:37.116461+00:00
+  run_id: sirun_90d350ae10354c56b81059195452c00f

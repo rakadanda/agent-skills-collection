@@ -1,0 +1,23 @@
+name: pre_publish_limit_check
+title: Pre-Publish Limit Check
+description: Check submission caps, platform limits, approval state, and the working publishing route before producing or scheduling social or campaign content.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 710e4761
+  - 8242d52c
+  - '74357161'
+  - 619667c6
+  - e510cca5-e51b-4a0d-af33-86790368a22b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no YouTube batch is produced while channel verification is unresolved, no phone number is spent on a third channel verification in a year, and no Studio attach is retried past two failed attempts without a manual handover. If no verification or attach failure arises in the window, the check is judged by YouTube batches that each record a verification and attach check before production.
+    window_days: 30
+  needs_review: false
+  rationale: Two YouTube upload failures recurred on 27 Nov 2026 after the pre_publish_limit_check skill was installed. Phone verification with the store number was rejected because that number had already verified two other channels, the limit being two channels per number per year (msg 74357161), and a replacement number then verified Never Finished and Kenapa Ya? fully (msg 619667c6), so both numbers slots are now spent. Separately the Ciudad Real file was tried 7 to 8 times in the YouTube Studio upload dialog and never attached, with no error shown (msg 710e4761), and the work only moved forward as a manual Pilih file step with a download link (msg 8242d52c). The skill already says to check verification state and to stop after two rejections, but it gives neither the two per year phone limit nor the silent attach fallback, so the same retries and wasted verification attempts can repeat. This update adds both checks to the one managed pre-publish document. The KDP gutter and spine fix and the Veo Flow cancellation were not proposed here because produksi_kdp and paket_veo carry no managed mark in the inventory, so this loop cannot update them.
+  review_after: 2026-12-27T01:47:50.085598+00:00
+  reviewed_at: 2026-11-27T01:47:50.085598+00:00
+  run_id: sirun_15a23ba02b184e538d7f552709db8843

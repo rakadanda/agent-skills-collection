@@ -1,0 +1,21 @@
+# Dependencies & builds
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# Secrets & local config — never commit these
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*secret*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.write-lock
+.idea/
+.vscode/

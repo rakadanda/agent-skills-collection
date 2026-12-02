@@ -1,0 +1,5 @@
+name: "rilis_aplikasi_toko"
+title: "Rilis Aplikasi TB Pilar Utama"
+description: "Prosedur aman mengubah dan merilis aplikasi billing TB Pilar Utama: edit hanya lewat alat artefak, verifikasi, lalu sinkron ke repo GitHub dengan pengecualian berkas yang sudah terbukti, tanpa menyentuh data SID asli."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,67 @@
+# Check Limits Before You Produce
+
+## Check the campaign cap before you produce a clip
+
+- Read the campaign submission cap and the submissions already used before you produce any clip for that campaign.
+
+- Treat the cap as per account across platforms unless the campaign states a per platform cap.
+
+- Produce clips in priority order YouTube then TikTok then Instagram then Facebook and stop at the cap.
+
+- Check that the campaign is still open and that its budget remains before you produce a clip for it.
+
+- Do not produce a clip for a platform once the cap for that campaign is already full.
+
+## Check the platform limit and the working route
+
+- Read the connector doc for the destination and list its caption length, media, tag, and daily upload limits before you write the final copy or produce the media.
+
+- Count the final caption against the connector limit before you schedule it and trim it below the limit while keeping the price, the link, and the claims intact.
+
+- Prefer the connector route when it has published for that account before and the web route has rejected the same kind of post.
+
+- Stop after two rejections on the same route and report the blocker instead of retrying the same route again.
+
+- Check the YouTube daily upload limit and the verification state before you produce a batch for YouTube and surface selfie or identity verification as a user only blocker at once.
+
+- Check how many channels a phone number already verified before you use it for YouTube verification.
+
+- Treat one phone number as able to verify at most two channels per year, so do not spend its slots on a third channel.
+
+- Stop after two failed attempts to attach a file in the YouTube Studio upload dialog, even when the dialog shows no error and stays empty.
+
+- Hand the user a download link for the file and the manual Pilih file step after two failed attaches, then resume the title, description, thumbnail and schedule only after the upload starts.
+
+## Check the approval and schedule state before a batch
+
+- Check that the approval card is still valid and answered before you produce a backfill or scheduling batch.
+
+- Pause the batch and report the expired or unanswered card to the user instead of producing posts that cannot be scheduled.
+
+- Check the scheduled list and the recorded post identifier before you reschedule, edit, or cancel a scheduled post.
+
+- Record the post identifier at scheduling time so a later change can find it.
+
+## Available connectors
+
+- [Facebook](/opt/hatch/connectors/facebook_cli/CONNECTOR.md) for Page posts, Reels, scheduling, rescheduling, and cancelling a schedule by post identifier.
+
+- [Instagram](/opt/hatch/connectors/instagram/CONNECTOR.md) for publishing posts, Reels, and stories through the connector route.
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Websites
+
+- [YouTube Studio](https://studio.youtube.com/) for uploading and scheduling videos when no connector publishes for YouTube. Carry the exact approved clip, title, and publication time into the browser task and verify the scheduled time it returns.
+
+- [TikTok Studio](https://www.tiktok.com/tiktokstudio/) for uploading and scheduling TikTok videos when no connector publishes for TikTok. Carry the exact approved clip, caption, and publication time into the browser task and verify the scheduled time it returns.
+
+## Alternatives for better results
+
+- Produce the highest priority platform first so a cap reached mid batch still leaves the best clip submittable.
+
+- Keep a short limit note per campaign and per account with the cap, the submissions used, the caption limit, and the working route so the next batch starts from the check instead of rediscovering it.
+
+- Ask the user once for every user only blocker in the batch instead of asking once per clip.

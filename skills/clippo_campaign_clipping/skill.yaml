@@ -1,0 +1,23 @@
+name: clippo_campaign_clipping
+title: Clippo Campaign Clipping
+description: Judge, produce and submit paid clips on Clippo, the Indonesian campaign clipping platform, using only official campaign material and only once the account and clip meet the submit thresholds.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - b6333890
+  - b05e85fe
+  - bbe12742
+  - e8f4ff89
+  - 4b0aa16e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no Clippo clip is produced for a campaign whose budget is exhausted or before its social account is linked, and no Clippo submit is attempted below the follower, view or like rate thresholds. If no Clippo submit arises in the window, the check is judged by joined campaigns that each record rate, remaining budget and thresholds before production.
+    window_days: 30
+  needs_review: false
+  rationale: 'Clippo was joined on 27 Nov 2026 with no skill or connector covering it. The account was registered and three podcast campaigns were joined (msg b6333890), Instagram and TikTok were linked only after short lived codes were pasted into bios and verified (msgs b05e85fe and bbe12742), and Talk With Suli production started the same day (msg e8f4ff89). The evidence shows repeatable rules that no existing managed skill states: codes expire in minutes with a short countdown and must be reissued from Profil, an account needs at least 10 followers and a clip needs at least 1,000 views and a 0.5 percent like rate to submit, clips and hashtags must stay up 180 days, and budget matters because one joined campaign had only 5 percent left. The existing evaluasi_content_rewards skill is Content Rewards specific, is not managed by this loop, and uses a different account, currency and bar, so a new Clippo skill is the correct home rather than an update to it.'
+  review_after: 2026-12-27T01:47:50.085598+00:00
+  reviewed_at: 2026-11-27T01:47:50.085598+00:00
+  run_id: sirun_15a23ba02b184e538d7f552709db8843

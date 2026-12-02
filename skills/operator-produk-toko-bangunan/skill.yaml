@@ -1,0 +1,5 @@
+name: operator_produk_toko_bangunan
+title: Operator Produk Toko Bangunan
+description: Playbook ujung ke ujung mengubah bahan stok toko bangunan menjadi produk marketplace yang tervalidasi, mulai dari riset dan angka terjual sampai listing, QC, packing dan evaluasi 14 hari.
+category: Business
+include_in_prompt: true

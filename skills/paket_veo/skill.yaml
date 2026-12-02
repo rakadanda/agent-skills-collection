@@ -1,0 +1,5 @@
+name: "paket_veo"
+title: "Paket Klip Veo (Gambar + Prompt)"
+description: "Format baku paket animasi Veo untuk user: gambar diam 9:16 yang disiapkan Muse, prompt gerak image-to-video berbahasa Inggris yang persis, pilihan jalur generate (Flow kredit langganan atau API), dan perakitan akhir oleh Muse."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,47 @@
+# Record Publishing Identities
+
+## Record each scheduled post at scheduling time
+
+- Record the scheduled post identity in the publishing record for that account or programme as soon as the scheduling command returns it.
+
+- Record the post identifier, the Page or account, the scheduled date and time with its timezone, the topic or first line of the caption, the media file used, and the state as scheduled.
+
+- Record the identifier before you report the schedule as complete, so a later session can find it without asking the user.
+
+- Treat an identifier returned with an unknown outcome as unconfirmed, and verify the schedule before you record it as scheduled.
+
+## Change a scheduled post from the record
+
+- Find the scheduled post identifier in the publishing record before you reschedule, edit, or cancel a scheduled post.
+
+- Use that identifier with the connector reschedule or cancel command for the scheduled post.
+
+- Update the record with the new scheduled time, the new state, or the cancellation as soon as the command returns.
+
+- Mark the record as published once the post goes out, and keep the identifier until the post has published or the schedule is cancelled.
+
+- Tell the user when no identifier exists in the record, and ask them to find the post in the publishing app before you attempt a change, instead of guessing an identifier.
+
+## Reply and comment as the Page
+
+- Identify the Page that owns the post before you write any comment or reply, and use that Page identity for the comment.
+
+- Reply as the Page with the Facebook connector command `pages comments reply --page-id <id> --post-id <id> [--comment-id <id>] --text <teks>` using the Page identifier and the post identifier from the publishing record.
+
+- Never post a comment or a reply as the personal profile when the work belongs to a Page, even when the Page command is unavailable or the instruction that asked for the comment is vague.
+
+- Skip the comment and report the blocker when the Page command fails or when a group does not allow comments as a Page, instead of switching to the personal profile.
+
+- Read the comment back after you post it and check that the author shown is the Page, then correct a comment posted under the wrong identity by deleting it and reposting it as the Page.
+
+## Available connectors
+
+- [Facebook](/opt/hatch/connectors/facebook_cli/CONNECTOR.md) for Page drafts, posts, Reels, scheduling, rescheduling, and cancelling a schedule by post identifier.
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Alternatives for better results
+
+- Keep the publishing record in the same workspace location as the content calendar, so scheduled work and later sessions read one source.
