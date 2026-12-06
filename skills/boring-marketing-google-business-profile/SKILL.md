@@ -35,7 +35,7 @@ Kategori sekunder tidak tampil di profil publik — untuk bisnis sendiri, baca d
 
 - **Nama cocok dengan papan nama dunia nyata.** Kata kunci/kota yang disisipkan ke nama melanggar pedoman Google dan mengundang suspensi.
 - **Alamat.** Bisnis yang melayani di lokasi pelanggan menyembunyikan alamat dan mendaftarkan area layanan dalam batas Google. Kantor virtual & PO Box tidak diperbolehkan.
-- **Setiap nomor telepon di profil menjangkau orang yang melacaknya** — nomor utama, nomor tambahan, nomor di dalam deskripsi/teks layanan, nomor WhatsApp toko. — pastikan nomor yang sama tampil konsisten di semua listing.
+- **Setiap nomor telepon di profil menjangkau orang yang melacaknya** — nomor utama, nomor tambahan, nomor di dalam deskripsi/teks layanan, nomor WhatsApp toko. (TB Pilar Utama: WhatsApp toko 081575674673 — pastikan nomor yang sama tampil konsisten di listing.)
 - **Tautan website membawa parameter pelacakan** (`?utm_source=google&utm_medium=organic&utm_campaign=gbp`); tanpanya, kunjungan profil tercatat sebagai trafik langsung.
 - **Setiap tombol berfungsi** — klik tombol website/pesan/arah; tombol bawaan bisa muncul tanpa diatur pemilik dan sebagian mengarah ke galat.
 - **Pesan terjawab.** Tombol Pesan di Maps mengarah ke kanal apa dan siapa yang menjawab, secepat apa. Pesan tak terjawab = lead hilang.

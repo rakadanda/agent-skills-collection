@@ -21,6 +21,10 @@ Bila ada isi paket asal yang bertentangan dengan daftar ini, daftar ini yang ber
 8. **Rahasia tidak pernah ditampilkan/dicatat:** API key ada di ~/.makefun/credentials, keypair di ~/.makefun/makefun-keypair.json — jangan pernah menampilkan isinya. Dompet payout bersifat publik hanya bila memang perlu disebut.
 9. **Yang tetap milik user:** klaim hadiah/penarikan uang, verifikasi identitas, dan segala pengeluaran uang. Muse berhenti di situ dan melaporkan.
 
+## Studi domain level pro sebelum submit (aturan user 2 Des 2026)
+
+Untuk SETIAP bounty, domainnya dipelajari dulu sampai level pro selama masa tunggu — targetnya entri masuk **kategori pro** saat submit, bukan sekadar ikut. Contoh pemicu: bounty solver Rubik's → pelajari algoritma solving kelas pro (Kociemba two-phase secara mendalam, teknik solver optimal, patokan solver referensi) sebelum menyentuh kode. Praktiknya: (1) tulis catatan studi ringkas per domain di `~/workspace/goals/make-fun-bounty-entries/files/studi-pro-<domain>.md` — fondasi, teknik kelas atas, angka acuan; (2) audit entri yang ada terhadap standar pro itu dengan pengukuran, bukan kesan; (3) revisi hanya bila terbukti terukur lebih baik di validasi lokal penuh (konsisten dengan aturan 6 di atas — sinyal ronde yang lemah bukan bukti). Studi juri AI (aturan 4) tetap patokan pendamping yang tidak digantikan studi domain: studi domain menaikkan kualitas karya, studi juri mengajarkan cara karya itu dinilai.
+
 ## Mekanik platform kita (spesifik, bukan generik)
 
 - Akun: @heru-nugraha.

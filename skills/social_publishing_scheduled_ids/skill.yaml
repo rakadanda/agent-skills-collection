@@ -5,23 +5,20 @@ category: Business
 include_in_prompt: false
 amends:
   skill: social_publishing
-  reviewed_revision: 9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - 99afc7b4
-  - 39049e8b
-  - 199d498a
-  - 922c23b6
-  - 27ae7918
-  - c33ffa4e-0c6c-4572-a116-4cff1c0e4f65
+  - social_publishing:402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+  - social_publishing_scheduled_ids:82855acfc1074eb07b57a6d597969e4421605cc7451c0bfacbf1b28796b5330c
+  - social_publishing:aba5a77b7169377d4efcbb9c3c55cd76b0c0b2f7ccad0723e9b24b881d645bd6
   measurement:
     proxy_metric_id: objective_success_rate
     success_criterion: In the 30 days after install, every Facebook comment or reply for a managed Page is posted as that Page with zero comments posted as the personal profile, verified by a read-back of the author after posting, and each attempted scheduled-post change uses a post_id recorded at scheduling time.
     window_days: 30
   needs_review: false
-  rationale: 'The user caught an Atlas quiz comment posted as the personal profile instead of the Atlas Page, and the audit found six such violations across Atlas and Moms and Babies, all deleted and reposted as the owning Page. The root cause was a vague task instruction with no exact Page command, so the executor fell back to the profile path, and the base social_publishing skill gives no rule for comment identity. Six upcoming Moms crons were patched ad hoc, but no managed document codifies the rule, so the next scheduled task can repeat it. Merging the rule into the existing managed amendment to social_publishing, which already governs publishing identity, puts the exact command, the never-fall-back-to-profile rule, and the read-back verification where scheduled work reads it. Other candidates were checked and not proposed: the YouTube signed-in-session-only rule is already locked into the YouTube schedules, the Atlas video block is a platform block already covered by the stop-after-two-rejections rule in pre_publish_limit_check, the store-product skill queue is premature before any listing or order exists and its skill carries no managed mark, and the learned-skill count is 3, below the 10-skill consolidation trigger.'
-  review_after: 2026-12-28T03:36:47.988386+00:00
-  reviewed_at: 2026-11-28T03:36:47.988386+00:00
-  run_id: sirun_b2e638d0cf7e4ae39ce212967e052dc6
+  rationale: The amendment base changed again, with wake reason amendment_base_changed and needs_review true for social_publishing_scheduled_ids. Reading the current base at revision 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7 and the amendment at revision 82855acfc1074eb07b57a6d597969e4421605cc7451c0bfacbf1b28796b5330c confirms the base still lacks the scheduled post identifier recording rule and the Page reply rule with the exact pages comments reply command, never falling back to the personal profile, and reading the author back. Renewing only amends.reviewed_revision preserves the still-needed amendment while clearing the review mark. Other candidates were checked through the handoff and skill_search and were not proposed because the managed skills are inside their measurement windows, learned skills count 4 is below the consolidation trigger, platform_fee_live_check already covers live fee checks, social_content_performance and cross_source_metric_reconciliation cover the metric distinction, and session pauses were correctly paused for user action.
+  review_after: 2027-01-03T01:47:49.864532+00:00
+  reviewed_at: 2026-12-04T01:47:49.864532+00:00
+  run_id: sirun_9c6d9546453d42379b89d37bd17ade04

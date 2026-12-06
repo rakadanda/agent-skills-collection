@@ -1,11 +1,11 @@
-# Agent Skills Collection — 228 Ready-to-Use AI Agent Skills for Muse, Claude & LLM Agents
+# Agent Skills Collection — 229 Ready-to-Use AI Agent Skills for Muse, Claude & LLM Agents
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-228-blue.svg)](CATALOG.md)
+[![Skills](https://img.shields.io/badge/skills-229-blue.svg)](CATALOG.md)
 
-A curated collection of **228 ready-to-use AI agent skills** — practical `SKILL.md` playbooks that teach an AI agent *how* to do a job well: step-by-step procedures, hard rules learned from real work, checklists, and quality gates. Built and battle-tested in daily production use (content channels, SEO, cybersecurity audits, small-business operations, freelance services), now published so anyone can drop them into their own agent.
+A curated collection of **229 ready-to-use AI agent skills** — practical `SKILL.md` playbooks that teach an AI agent *how* to do a job well: step-by-step procedures, hard rules learned from real work, checklists, and quality gates. Built and battle-tested in daily production use (content channels, SEO, cybersecurity audits, small-business operations, freelance services), now published so anyone can drop them into their own agent.
 
-> **Ringkasan Bahasa Indonesia:** Koleksi 228 skill agen AI siap pakai dalam format `SKILL.md` — panduan kerja langkah-demi-langkah untuk agen AI (Muse, Claude, dan agen LLM lain): konten & YouTube, SEO & marketing, keamanan siber & bug bounty, bisnis & freelance, pengembangan perangkat lunak, dan produktivitas. Salin folder skill yang dibutuhkan ke direktori skills agen Anda, dan agen langsung bisa memakainya. Katalog lengkap ada di [CATALOG.md](CATALOG.md).
+> **Ringkasan Bahasa Indonesia:** Koleksi 229 skill agen AI siap pakai dalam format `SKILL.md` — panduan kerja langkah-demi-langkah untuk agen AI (Muse, Claude, dan agen LLM lain): konten & YouTube, SEO & marketing, keamanan siber & bug bounty, bisnis & freelance, pengembangan perangkat lunak, dan produktivitas. Salin folder skill yang dibutuhkan ke direktori skills agen Anda, dan agen langsung bisa memakainya. Katalog lengkap ada di [CATALOG.md](CATALOG.md).
 
 ## 📚 Browse the catalog
 
@@ -13,7 +13,7 @@ A curated collection of **228 ready-to-use AI agent skills** — practical `SKIL
 
 | Category | Skills |
 |---|---|
-| Content, Video & Social Media | 32 |
+| Content, Video & Social Media | 33 |
 | SEO & Digital Marketing | 16 |
 | Cybersecurity & Bug Bounty | 45 |
 | Business, Freelance & Finance | 17 |

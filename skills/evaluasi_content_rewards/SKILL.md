@@ -1,6 +1,6 @@
 # Evaluasi Kampanye Content Rewards
 
-Pakai skill ini setiap kali menilai kampanye baru, memproduksi klip, atau men-submit ke contentrewards.com (channel Clipping Muse). Aturan ini ditulis dari pelajaran langsung 24–26 Nov 2026, termasuk kejadian batas kiriman penuh yang menghentikan semua submit.
+Pakai skill ini setiap kali menilai kampanye baru, memproduksi klip, atau men-submit ke contentrewards.com (akun noevigi88@gmail.com; channel Clipping Muse). Aturan ini ditulis dari pelajaran langsung 24–26 Nov 2026, termasuk kejadian batas kiriman penuh yang menghentikan semua submit.
 
 ## Bar kualitas kampanye
 

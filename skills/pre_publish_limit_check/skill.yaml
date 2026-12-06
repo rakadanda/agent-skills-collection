@@ -7,17 +7,20 @@ skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - 710e4761
-  - 8242d52c
-  - '74357161'
-  - 619667c6
-  - e510cca5-e51b-4a0d-af33-86790368a22b
+  - 239721ac
+  - 9599a77f
+  - 62b3ded3
+  - a1476bf0
+  - 53229c58
+  - d7e02905
+  - 1678ead5
+  - 561096e8-0bf4-420e-a781-25ad9677b340
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the 30 days after install, no YouTube batch is produced while channel verification is unresolved, no phone number is spent on a third channel verification in a year, and no Studio attach is retried past two failed attempts without a manual handover. If no verification or attach failure arises in the window, the check is judged by YouTube batches that each record a verification and attach check before production.
+    success_criterion: In the 30 days after install, every TikTok scheduling batch verifies the signed in account name before upload, uses the desktop browser for TikTok Studio, schedules only inside the verified horizon with the remainder queued as rolling ready stock, and no TikTok video is scheduled to the wrong account. If no TikTok scheduling arises in the window, the check is judged by TikTok batches that each record the account identity check and the horizon check before production.
     window_days: 30
   needs_review: false
-  rationale: Two YouTube upload failures recurred on 27 Nov 2026 after the pre_publish_limit_check skill was installed. Phone verification with the store number was rejected because that number had already verified two other channels, the limit being two channels per number per year (msg 74357161), and a replacement number then verified Never Finished and Kenapa Ya? fully (msg 619667c6), so both numbers slots are now spent. Separately the Ciudad Real file was tried 7 to 8 times in the YouTube Studio upload dialog and never attached, with no error shown (msg 710e4761), and the work only moved forward as a manual Pilih file step with a download link (msg 8242d52c). The skill already says to check verification state and to stop after two rejections, but it gives neither the two per year phone limit nor the silent attach fallback, so the same retries and wasted verification attempts can repeat. This update adds both checks to the one managed pre-publish document. The KDP gutter and spine fix and the Veo Flow cancellation were not proposed here because produksi_kdp and paket_veo carry no managed mark in the inventory, so this loop cannot update them.
-  review_after: 2026-12-27T01:47:50.085598+00:00
-  reviewed_at: 2026-11-27T01:47:50.085598+00:00
-  run_id: sirun_15a23ba02b184e538d7f552709db8843
+  rationale: The 5 and 6 Dec 2026 TikTok work showed repeated wrong account pulls from saved login, a mobile browser redirect away from TikTok Studio, and a roughly ten day scheduling horizon that left Part 14 to Part 20 as rolling stock. The managed pre_publish_limit_check skill already owns platform limits and the working route, but it states no account identity check, no desktop browser requirement for TikTok Studio, and no rolling horizon rule. Adding those three checks to that one document addresses the observed mechanism without creating a second overlapping skill. Other candidates were checked and not proposed because metric disputes are already covered by cross_source_metric_reconciliation, Page identity replies by social_publishing_scheduled_ids, and the learned skill count of 4 is below the consolidation trigger.
+  review_after: 2027-01-05T01:47:51.283010+00:00
+  reviewed_at: 2026-12-06T01:47:51.283010+00:00
+  run_id: sirun_d49e37a54af041aa84bf803330aebf85

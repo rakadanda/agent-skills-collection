@@ -32,6 +32,24 @@
 
 - Hand the user a download link for the file and the manual Pilih file step after two failed attaches, then resume the title, description, thumbnail and schedule only after the upload starts.
 
+## Check the TikTok account and scheduling window
+
+- Read the signed in account name in TikTok Studio and compare it with the intended account before any TikTok upload or scheduling step.
+
+- Treat a saved login as proof of nothing, because it can pull a different account than the one the user requested.
+
+- Stop and report a session blocker when the signed in account does not match the intended account, and do not upload under the wrong account.
+
+- Do not attempt a login, password, code, or recovery flow when the intended TikTok account is not signed in.
+
+- Use the desktop cloud browser for TikTok Studio, and do not use a phone or mobile browser route that redirects Studio to an app download page.
+
+- Check the TikTok scheduling horizon before you promise dates, and schedule only inside the horizon you can verify in Studio.
+
+- Queue any video beyond the verified horizon as rolling ready stock for the next run instead of forcing a date outside the window.
+
+- Verify the Studio content list shows the intended account and the scheduled times before you report the schedule as complete.
+
 ## Check the approval and schedule state before a batch
 
 - Check that the approval card is still valid and answered before you produce a backfill or scheduling batch.

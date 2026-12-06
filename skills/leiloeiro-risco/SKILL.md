@@ -13,7 +13,7 @@ Nilai tiap baris 0–maks; "tidak terverifikasi" = pendings, BUKAN nol risiko:
 1. **Legalitas & dokumen (maks 12):** sertifikat & kesesuaian nama, tidak dalam sengketa/blokir, perizinan bangunan, kesesuaian peruntukan.
 2. **Beban keuangan tersembunyi (maks 10):** tunggakan pajak/iuran, utang yang mengikuti aset, biaya balik nama & eksekusi.
 3. **Kondisi & okupansi (maks 8):** masih dihuni pihak lain, kondisi fisik, akses jalan/utilitas.
-4. **Pasar & likuiditas (maks 10):** harga pembanding nyata di area itu, waktu jual wajar, kedalaman permintaan (konteks lokal: dua wilayah pasar yang karakternya berbeda jauh — jangan campur pembanding).
+4. **Pasar & likuiditas (maks 10):** harga pembanding nyata di area itu, waktu jual wajar, kedalaman permintaan (konteks lokal user: Pagaden Barat/Subang & Jabodetabek berbeda jauh — jangan campur pembanding).
 
 **Uji tekan 4 skenario:** lancar / terlambat kosong / biaya membengkak / harga jual turun — hitung ROI tiap skenario dengan arus kas bertanggal, sesudah semua biaya & pajak, horizon yang sama antar-skenario.
 

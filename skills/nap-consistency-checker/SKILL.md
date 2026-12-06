@@ -5,7 +5,7 @@ Memeriksa konsistensi Nama–Alamat–Telepon (NAP) bisnis di semua listing dire
 > Diadaptasi dari sickn33/agentic-awesome-skills (skill `nap-consistency-checker`, self, Risk safe di katalog) — diadaptasi 29 Nov 2026. Metode teks murni atas data listing yang diberikan/ditemukan; tanpa API berbayar.
 
 ## Kapan dipakai
-- Audit direktori TB Pilar Utama (dan bisnis lokal user lain) — sebelum/sesudah mengubah nama, alamat, atau nomor WhatsApp toko (dari catatan pemilik).
+- Audit direktori TB Pilar Utama (dan bisnis lokal user lain) — sebelum/sesudah mengubah nama, alamat, atau nomor WhatsApp toko (081575674673, dari catatan user).
 - Menemukan listing duplikat/lama yang masih membawa data usang.
 
 ## Metode
