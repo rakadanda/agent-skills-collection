@@ -1,0 +1,24 @@
+name: ai_label_prepublish_gate
+title: AI Label Pre-Publish Gate
+description: Check and apply the native AI-generated label before any AI-assisted post airs so no scheduled or aired post triggers a platform AI-label warning.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a25353
+  - assistant-msg-4fd2c552
+  - assistant-msg-113cdfc4
+  - assistant-msg-3fa7c489
+  - assistant-msg-9e3e0f14
+  - message:68afe24c
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every AI-assisted Facebook, YouTube, TikTok, or Instagram post scheduled or published shows the native AI label verified before airing, zero new AI-label warnings arise, and every unlabelled scheduled post is rebuilt through a label-capable route before its air date or reported as blocked.
+    window_days: 30
+  needs_review: false
+  rationale: The handoff records repeated AI-label failures across pages, with 23 new connector posts scheduled without a native label, PetWise and Wild inventories of scheduled and aired unlabelled posts, Business Suite lacking an AI label control, TikTok labels that cannot be added after publish, and a user-locked zero tolerance rule on 8 Dec 2026. Skill search found no existing skill covering the native AI label check, and the managed pre_publish_limit_check and social_publishing_scheduled_ids skills cover limits and post identifiers but not the label route. A distinct pre-publish gate that checks the label in the upload flow, routes Facebook Reels through the facebook.com Reel creator when Business Suite cannot apply it, rebuilds unlabelled scheduled posts by nearest air date, and verifies the label on read-back addresses the observed mechanism.
+  review_after: 2027-01-07T03:51:59.322708+00:00
+  reviewed_at: 2026-12-08T03:51:59.322708+00:00
+  run_id: sirun_2f85977ee57d4cb2ab9a82d7a28de65e
