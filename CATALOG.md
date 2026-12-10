@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **237 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **238 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (40) · [SEO & Digital Marketing](#seo--digital-marketing) (16) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (18) · [Software Development & Engineering](#software-development--engineering) (49) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (69)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (40) · [SEO & Digital Marketing](#seo--digital-marketing) (17) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (18) · [Software Development & Engineering](#software-development--engineering) (49) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (69)
 
 ## Content, Video & Social Media
 
@@ -62,6 +62,7 @@ All **237 skills** in this repository, grouped by category. Click a skill name t
 | [cro](skills/cro/) | **Audit CRO Halaman Penjualan** — Mengaudit halaman yang tugasnya mengubah pengunjung menjadi pembeli/pendaftar, lalu memberi rekomendasi perbaikan yang terurut dampak. Dipakai untuk halaman produk Lynk.id, halaman produk Gumroad (Safe & Ready), dan… |
 | [ecommerce-operations](skills/ecommerce-operations/) | **Operasi E-Commerce & Marketplace (E-commerce Operations)** — Paket kerja operasional toko online: copy produk yang mengkonversi, audit kesehatan listing marketplace, strategi harga, prakiraan persediaan, balasan ulasan, dan rangkaian pemulihan keranjang — disesuaikan untuk… |
 | [email-marketing-designer](skills/email-marketing-designer/) | **Perancang Email Marketing (Email Marketing Designer)** — Merancang kampanye dan rangkaian email otomatis yang terkirim (deliverability), tersegmentasi, dan teruji A/B — dari strategi sampai templat dan KPI. |
+| [kdp_ebook_eligibility_gate](skills/kdp_ebook_eligibility_gate/) | **KDP Ebook Eligibility Gate** — Classify a finished book before choosing its format: reading books may go out as Kindle ebooks, while journals, puzzle, fill-in and logbooks with fixed print layout are paperback only. |
 | [keyword-roi-calculator](skills/keyword-roi-calculator/) | **Kalkulator ROI Kata Kunci (Keyword ROI Calculator)** — Menghitung nilai ekonomi satu kata kunci/topik SEO untuk satu periode dari asumsi yang dinyatakan eksplisit — supaya keputusan "kejar kata kunci ini atau tidak" untuk halaman produk digital & landing toko dibuat… |
 | [local-schema-builder](skills/local-schema-builder/) | **Pembangun Skema Lokal (Local Schema Builder)** — Menyusun JSON-LD LocalBusiness yang jujur untuk halaman bisnis lokal — pasangan teknis dari operator-direktori-google dan audit Google Business Profile: skema hanya mengkodekan fakta terverifikasi (nama, alamat/area… |
 | [nap-consistency-checker](skills/nap-consistency-checker/) | **Pemeriksa Konsistensi NAP (NAP Consistency Checker)** — Memeriksa konsistensi Nama–Alamat–Telepon (NAP) bisnis di semua listing direktori: satu perbedaan kecil ("TB Pilar Utama" vs "Toko Pilar Utama", nomor lama vs nomor toko aktif) menggerus kepercayaan Google dan… |

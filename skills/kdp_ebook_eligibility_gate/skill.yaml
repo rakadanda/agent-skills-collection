@@ -1,0 +1,25 @@
+name: kdp_ebook_eligibility_gate
+title: KDP Ebook Eligibility Gate
+description: Classify a KDP title by format before upload so journals and puzzles go to paperback and reading books go to Kindle ebook.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 01a25949
+  - 00ab61e6
+  - 4b125a35
+  - 01a2594a
+  - 01a25a04
+  - 01a25a02
+  - 46cfaf0d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every KDP title is classified before upload, no journal puzzle fill-in or logbook title is submitted as a Kindle ebook, reading books are submitted as ebooks only after the format check, and zero new BLOCKED ebook rejections arise for ineligible formats.
+    window_days: 30
+  needs_review: false
+  rationale: Three Kindle ebook submissions were BLOCKED on 9 Dec 2026 for Grandma Tell Me Your Story (01a25949) and Healing After Losing Your Dog (00ab61e6) with a generic reason (4b125a35), repeating the Bible Words Scribe puzzle ebook block where puzzles and fill-ins fit fixed layout print replica rather than Kindle format and journals and puzzles belong on paperback only (01a2594a, 01a25a04). Reading books do fit ebook and Kindle Unlimited, shown by The Second Act (01a25a02) and the Front Porch Years ebook rebuild (46cfaf0d). The lesson was already recorded after 1 Dec yet repeated on 9 Dec, and skill search found produksi_kdp covering production and paperback limits with no ebook eligibility check, so a distinct pre-upload classification gate addresses the mechanism that memory alone did not stop.
+  review_after: 2027-01-09T03:18:47.980010+00:00
+  reviewed_at: 2026-12-10T03:18:47.980010+00:00
+  run_id: sirun_5cc1205789df4d59bfebae90726e7472
