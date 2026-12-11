@@ -1,26 +1,27 @@
 name: pre_publish_limit_check
 title: Pre-Publish Limit Check
-description: Check submission caps, platform limits, approval state, and the working publishing route before producing or scheduling social or campaign content.
+description: Verify the actual browser landing, account, caps, platform limits, approval state, and working route before producing, scheduling, or running browser routed social and marketplace work.
 category: Business
 include_in_prompt: false
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - 239721ac
-  - 9599a77f
-  - 62b3ded3
-  - a1476bf0
-  - 53229c58
-  - d7e02905
-  - 1678ead5
-  - 561096e8-0bf4-420e-a781-25ad9677b340
+  - message:assistant-msg-7c4e4e2c-b66b-a917-4a92-375efc6a385a
+  - message:assistant-msg-fe81d004-ae0d-90e9-cd4e-1071525da4b0
+  - message:assistant-msg-62206870-3c3f-69c9-f27d-ddaed411ab45
+  - message:assistant-msg-745af05f-3cd1-e26b-82cd-c3b84fc019ca
+  - message:83b14076-4396-4f10-a536-c4e01903d99c
+  - message:060ab0b7-be45-42dd-9083-75c25bd46369
+  - message:assistant-msg-25796f77-044c-4a49-fe1c-78e801ec837e
+  - message:assistant-msg-61c089f3-8c0a-a30c-a438-5f7c1b144492
+  - /home/hatch/workspace/custom-skills/pre_publish_limit_check/SKILL.md
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the 30 days after install, every TikTok scheduling batch verifies the signed in account name before upload, uses the desktop browser for TikTok Studio, schedules only inside the verified horizon with the remainder queued as rolling ready stock, and no TikTok video is scheduled to the wrong account. If no TikTok scheduling arises in the window, the check is judged by TikTok batches that each record the account identity check and the horizon check before production.
-    window_days: 30
+    success_criterion: In the 14 days after install, every browser routed scheduled or delegated task records the actual landing browser, signed in identity, and availability window before acting, zero tasks fall back to an unapproved browser or attempt login after a wrong landing, every wrong landing is queued with its payload for rerun in the next valid window, and completion is claimed only after read back on the correct browser. If no wrong landing occurs, the check is judged by the recorded landing checks and read backs.
+    window_days: 14
   needs_review: false
-  rationale: The 5 and 6 Dec 2026 TikTok work showed repeated wrong account pulls from saved login, a mobile browser redirect away from TikTok Studio, and a roughly ten day scheduling horizon that left Part 14 to Part 20 as rolling stock. The managed pre_publish_limit_check skill already owns platform limits and the working route, but it states no account identity check, no desktop browser requirement for TikTok Studio, and no rolling horizon rule. Adding those three checks to that one document addresses the observed mechanism without creating a second overlapping skill. Other candidates were checked and not proposed because metric disputes are already covered by cross_source_metric_reconciliation, Page identity replies by social_publishing_scheduled_ids, and the learned skill count of 4 is below the consolidation trigger.
-  review_after: 2027-01-05T01:47:51.283010+00:00
-  reviewed_at: 2026-12-06T01:47:51.283010+00:00
-  run_id: sirun_d49e37a54af041aa84bf803330aebf85
+  rationale: Scheduled Facebook, LinkedIn, and Shopee boost work repeatedly landed in the cloud browser and stopped at login while manual reruns sent from the main chat to the PC browser succeeded, including the 11 Dec 08.00 boost. The user then stopped the cloud route and required waiting for the PC window instead of fallback. The managed pre_publish_limit_check skill owns the working route check but still says to use the desktop cloud browser for TikTok Studio and has no landing verification, queue for rerun, or read back rule, so its stale route can reproduce the failure. Updating that one document adds the landing gate where route checks already live and removes the conflicting cloud instruction. Pricing was checked against platform_fee_live_check, which already requires live rates and net computation, and the learned skill count is 6, below the consolidation trigger.
+  review_after: 2026-12-25T01:47:53.129654+00:00
+  reviewed_at: 2026-12-11T01:47:53.129654+00:00
+  run_id: sirun_9bc5a15b322547f39b2902993aadeb94

@@ -1,5 +1,31 @@
 # Check Limits Before You Produce
 
+## Verify the browser landing before any routed work
+
+- Read the standing browser routing and session registry in workspace memory before you start browser routed work, and treat the newest routing rule as the contract for that task.
+
+- Verify the actual browser surface that received the task before you open the destination or act, because a scheduled job can land in a different browser than the one its text names.
+
+- Verify the signed in account or Page identity on that surface and compare it with the intended identity before any upload, schedule, boost, comment, or listing change.
+
+- Check that the current time is inside the user stated availability window for that browser before you promise completion, and queue the work for the next valid window when it is not.
+
+- Stop without acting when the task landed in the wrong browser, the intended account is not signed in, or the browser is outside its availability window.
+
+- Do not fall back to another browser, attempt a login, enter a password or code, or use a recovery flow to rescue a wrong landing unless the standing routing rule explicitly allows that route for this task.
+
+- Preserve the exact payload, destination, account, deadline, and unfinished steps in a rerun note so the main chat can send the same work to the correct browser without rebuilding it.
+
+- Report a wrong landing once as a queued rerun with its next valid window, and do not report the scheduled run as successful from its terminal status alone.
+
+- Count the work complete only after a read back on the correct browser shows the intended account and the intended result, such as the scheduled item, boosted product, or published post.
+
+- Update the session registry after any session event you observe, including a live session, a lost session, and a completed identity check.
+
+- Pause or mute any video that starts playing in the user PC browser at once.
+
+- Close every tab you opened as soon as you finish with it, and do not touch tabs you did not open.
+
 ## Check the campaign cap before you produce a clip
 
 - Read the campaign submission cap and the submissions already used before you produce any clip for that campaign.
@@ -42,7 +68,7 @@
 
 - Do not attempt a login, password, code, or recovery flow when the intended TikTok account is not signed in.
 
-- Use the desktop cloud browser for TikTok Studio, and do not use a phone or mobile browser route that redirects Studio to an app download page.
+- Use the browser named by the standing routing rule for TikTok Studio, and do not use a phone or mobile browser route that redirects Studio to an app download page.
 
 - Check the TikTok scheduling horizon before you promise dates, and schedule only inside the horizon you can verify in Studio.
 
@@ -72,9 +98,9 @@
 
 ## Websites
 
-- [YouTube Studio](https://studio.youtube.com/) for uploading and scheduling videos when no connector publishes for YouTube. Carry the exact approved clip, title, and publication time into the browser task and verify the scheduled time it returns.
+- [YouTube Studio](https://studio.youtube.com/) for uploading and scheduling videos when no connector publishes for YouTube. Carry the exact approved clip, title, and publication time into the browser task and verify the account and scheduled time it returns.
 
-- [TikTok Studio](https://www.tiktok.com/tiktokstudio/) for uploading and scheduling TikTok videos when no connector publishes for TikTok. Carry the exact approved clip, caption, and publication time into the browser task and verify the scheduled time it returns.
+- [TikTok Studio](https://www.tiktok.com/tiktokstudio/) for uploading and scheduling TikTok videos when no connector publishes for TikTok. Carry the exact approved clip, caption, and publication time into the browser task and verify the account and scheduled time it returns.
 
 ## Alternatives for better results
 

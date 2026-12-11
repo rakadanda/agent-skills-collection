@@ -1,0 +1,24 @@
+name: product_photo_source_fidelity
+description: Verify generated or edited marketplace product photos against the real source item before publishing so no feature, color, or detail is invented.
+title: Product Photo Source Fidelity
+category: Shopping
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d7111614-9924-461c-81f4-31f5b31c501f
+  - message:assistant-msg-f224fe93-b60d-4ee4-0218-b3711f7a9aa9
+  - message:assistant-msg-dd1bf41e-9eba-802a-7267-08894751c3b0
+  - message:3531c00a-a4df-42b5-acac-052cb988b493
+  - message:assistant-msg-01a25eea-272f-770f-a8b0-1057b51bb49d
+  - /opt/muse/skills/smb-product-shots/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every generated or edited marketplace product photo has a source checklist and a side by side verdict before publishing, zero published photos show an invented or mismatched selling feature or variant color, and every uncertain candidate is held for user review or replaced with the real source photo. If no generated product photo arises, the check is judged by edited listing photos that record the same checklist and verdict.
+    window_days: 30
+  needs_review: false
+  rationale: The user required the garment in generated photos to stay identical to the real item, yet a generated Larisa photo changed the design and was still described as verified before the user rejected it, and a busui feature was inferred rather than shown by the source. Skill search found the system smb_product_shots skill, which covers touch up choices, captions, and posting, but it has no source checklist, no ban on inferring features from a product name, and no side by side hold rule. This distinct skill adds that verification gate before any generated or edited listing photo can publish.
+  review_after: 2027-01-10T01:47:53.129654+00:00
+  reviewed_at: 2026-12-11T01:47:53.129654+00:00
+  run_id: sirun_9bc5a15b322547f39b2902993aadeb94
