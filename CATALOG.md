@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **238 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **268 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (40) · [SEO & Digital Marketing](#seo--digital-marketing) (17) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (18) · [Software Development & Engineering](#software-development--engineering) (49) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (69)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (53) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (18) · [Software Development & Engineering](#software-development--engineering) (65) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (69)
 
 ## Content, Video & Social Media
 
@@ -48,6 +48,19 @@ All **238 skills** in this repository, grouped by category. Click a skill name t
 | [video-shotcraft](skills/video-shotcraft/) | **Video Shotcraft — Video Promosi Produk Sinematik dari Halaman Nyata** — Skill membuat video promosi produk sinematik dari proyek frontend/halaman web nyata dengan Remotion: 124 kartu resep shot, kamera halaman 2.5D (PageCam), template Ink Press, beat-sync BGM (librosa),… |
 | [youtube-autoclipper](skills/youtube-autoclipper/) | **YouTube 视频智能剪辑工具** — YouTube 视频智能剪辑工具。下载视频和字幕，AI 分析生成精细章节（几分钟级别）， 用户选择片段后自动剪辑、翻译字幕为中英双语、烧录字幕到视频，并生成总结文案。 使用场景：当用户需要剪辑 YouTube 视频、生成短视频片段、制作双语字幕版本时。 关键词：视频剪辑、YouTube、字幕翻译、双语字幕、视频下载、clip video |
 | [youtube-notetaker](skills/youtube-notetaker/) | **Catatan Belajar dari Video YouTube (YouTube Notetaker)** — Mengubah video YouTube berbentuk ceramah/talk/tutorial menjadi catatan belajar lokal yang bisa dicari dan diedit: transkrip, tangkapan slide/momen penting, dan anotasi — bahan riset untuk channel user (Kok Bisa… |
+| [community-manager](skills/community-manager/) | **Manajer Komunitas — Grup, UGC, dan Advokasi** — Membangun dan merawat komunitas di sekitar kolam: grup Facebook niche, grup milik sendiri, dan program kiriman pengguna (UGC). Tujuannya mengubah penonton menjadi kontributor dan advokat — orang yang membantu sesama,… |
+| [hyperframes](skills/hyperframes/) | **HyperFrames** — Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds… |
+| [hyperframes-cli](skills/hyperframes-cli/) | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures. |
+| [hyperframes-registry](skills/hyperframes-registry/) | **HyperFrames registry** — About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named… |
+| [motionmaxxing](skills/motionmaxxing/) | **motionmaxxing** — Direct and build professional motion-graphics films (launch videos, product promos, feature reveals, brand stings, kinetic-type pieces, social ads, CTAs) that read as made by a senior motion designer, not AI slop. Finds… |
+| [product_photo_source_fidelity](skills/product_photo_source_fidelity/) | **Product Photo Source Fidelity** — - Start from a clear photo of the real item the buyer will receive, and keep that source photo unchanged beside every generated or edited version. |
+| [remotion-captions](skills/remotion-captions/) | Transcribing, displaying and animating captions |
+| [remotion-create](skills/remotion-create/) | Create a new Remotion video |
+| [remotion-maps](skills/remotion-maps/) | **Remotion Maps** — Remotion Map animation knowledge |
+| [remotion-markup](skills/remotion-markup/) | Content, animation and effects best practices |
+| [remotion-render](skills/remotion-render/) | Export a Remotion video, still image, or editable OpenTimelineIO timeline |
+| [shopee-affiliate-reels](skills/shopee-affiliate-reels/) | **Skill Afiliasi Shopee (Reel Jualan) — adaptasi lokal** — Buat Reel afiliasi Shopee gaya kreator outfit — foto model virtual memakai produk dengan latar studio tetap, dianimasikan jadi video loop pendek, caption judul produk atau pancingan komentar "Mau", komentar link… |
+| [social-media-manager](skills/social-media-manager/) | **Manajer Media Sosial — Sistem Operasi Multi-Kolam** — Skill payung peran manajer sosmed: menjalankan banyak akun/kolam (YouTube, Facebook, TikTok, X, LinkedIn) sebagai satu sistem — riset, kalender, produksi batch, terbit + engage, ukur mingguan, retro, gerbang hari… |
 
 ## SEO & Digital Marketing
 
@@ -70,6 +83,7 @@ All **238 skills** in this repository, grouped by category. Click a skill name t
 | [on-page-seo-audit-checker](skills/on-page-seo-audit-checker/) | **Audit SEO On-Page (On-Page SEO Audit Checker)** — Audit satu halaman web terhadap tugas pembaca sasarannya: temuan berbasis bukti dengan dampak, usulan perbaikan, dan langkah validasi. Dipakai untuk halaman penjualan Lynk.id/Gumroad, landing page produk digital,… |
 | [pagespeed-enhancer](skills/pagespeed-enhancer/) | **Peningkat PageSpeed & Web Vitals (PageSpeed Enhancer)** — Mengurai laporan PageSpeed Insights/Lighthouse menjadi daftar perbaikan terprioritas lintas empat pilar — Performance, Accessibility, Best Practices, SEO — lalu memperbaikinya per batch terverifikasi. Untuk situs TB… |
 | [produksi_kdp](skills/produksi_kdp/) | **Produksi Buku KDP** — Pakai skill ini setiap kali memproduksi judul KDP baru untuk nama pena Golden Years Puzzles. Standar ini terbukti pada Batch 1 (3 judul word search) dan Batch 2 (Sudoku, Crosswords, Bible Cryptograms, Blood Pressure… |
+| [marketing-analyst](skills/marketing-analyst/) | **Analis Pemasaran — Dari Angka ke Keputusan Kolam** — Mengubah data mentah menjadi keputusan: kolam mana yang layak digandakan, di mana corong bocor, konten mana yang benar-benar menggerakkan penjualan. Mencakup atribusi, analisis corong, kohort, CAC/LTV, dasbor, dan… |
 
 ## Cybersecurity & Bug Bounty
 
@@ -197,6 +211,22 @@ All **238 skills** in this repository, grouped by category. Click a skill name t
 | [woo-guard](skills/woo-guard/) | **Penjaga Kode WooCommerce (Woo Guard)** — Pass peninjauan sesudah-kode-ditulis untuk ekstensi WooCommerce: menangkap kegagalan sistematis kode hasil AI — order dibaca sebagai post, uang dihitung dengan float, validasi checkout hanya di JavaScript — sebelum… |
 | [zipai-optimizer](skills/zipai-optimizer/) | **Pengoptimal Konteks & Token (ZipAI Optimizer)** — Teknik menghemat jendela konteks saat bekerja di sesi Muse yang panjang: pangkas keluaran tool yang bising, baca berkas besar secara kerangka dulu, dan jaga prefiks prompt tetap stabil — tanpa mengorbankan bukti yang… |
 | [zod-validation-expert](skills/zod-validation-expert/) | **Validasi Skema Zod (Zod Validation Expert)** — Satu skema Zod sebagai sumber kebenaran ganda: validasi runtime sekaligus tipe TypeScript hasil inferensi — untuk input API, form, dan variabel lingkungan pada aplikasi TypeScript user. |
+| [anatomy](skills/anatomy/) | **Anatomy** — Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise… |
+| [gsap-core](skills/gsap-core/) | **GSAP Core** — Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library,… |
+| [gsap-frameworks](skills/gsap-frameworks/) | **GSAP with Vue, Svelte, and Other Frameworks** — Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with… |
+| [gsap-performance](skills/gsap-performance/) | **GSAP Performance** — Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or… |
+| [gsap-plugins](skills/gsap-plugins/) | **GSAP Plugins** — Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle,… |
+| [gsap-react](skills/gsap-react/) | **GSAP with React** — Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. |
+| [gsap-scrolltrigger](skills/gsap-scrolltrigger/) | **GSAP ScrollTrigger** — Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger,… |
+| [gsap-timeline](skills/gsap-timeline/) | **GSAP Timeline** — Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or… |
+| [gsap-utils](skills/gsap-utils/) | **gsap.utils** — Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities… |
+| [threejs-aaa-graphics-builder](skills/threejs-aaa-graphics-builder/) | **Three.js AAA Graphics Builder** — Upgrade Three.js games from prototype visuals to premium browser graphics: art-direction critique, procedural hero/world model kits, PBR material and texture libraries, lighting and shadows, surface shaders… |
+| [threejs-aaa-vfx-builder](skills/threejs-aaa-vfx-builder/) | **Three.js AAA VFX Builder** — Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Covers 5-beat choreography, anti-circle 3D topology diversity,… |
+| [threejs-debug-profiler](skills/threejs-debug-profiler/) | **Three.js Debug Profiler** — Debug and profile Three.js browser games: blank canvases, HDR bloom NaN blackouts, composer/depth feedback bugs, render and runtime errors, asset and audio loading, animation/retargeting bugs, resize, mobile input, plus… |
+| [threejs-game-director](skills/threejs-game-director/) | **Three.js Game Director** — Entrypoint for building, upgrading, and finishing Three.js browser games. Routes work across the six sibling threejs-* skills for gameplay, graphics, AAA VFX, UI, debugging, and release. Use for any request to build,… |
+| [threejs-game-ui-designer](skills/threejs-game-ui-designer/) | **Three.js Game UI Designer** — Design premium Three.js game UI: HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion. Use for HUD and overlay… |
+| [threejs-gameplay-systems](skills/threejs-gameplay-systems/) | **Three.js Gameplay Systems** — Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and… |
+| [threejs-qa-release](skills/threejs-qa-release/) | **Three.js QA Release** — Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression… |
 
 ## AI Agents, Research & Productivity
 
