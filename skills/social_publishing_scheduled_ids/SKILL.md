@@ -34,6 +34,20 @@
 
 - Read the comment back after you post it and check that the author shown is the Page, then correct a comment posted under the wrong identity by deleting it and reposting it as the Page.
 
+## Place the product link where Facebook keeps it
+
+- Try the native Facebook product tag only with a link on a domain Facebook accepts, such as the affiliate short link, and stop after the platform rejects the URL as not an approved domain instead of retrying the same rejected URL.
+
+- When the native product tag rejects an ordinary store URL, publish the post and then send the product link as the first comment from the owning Page right away, using `pages comments reply --page-id <id> --post-id <id> --text <teks>`.
+
+- Read the first comment back after posting and check that the author shown is the Page and that the link text is complete before you report the post as linked.
+
+- After crossposting a product post to a group, open the crossposted result and check whether the product tag or link actually appears there, because the overlay on the main post does not carry over on its own.
+
+- When the crosspost shows no product link, comment the affiliate link on that crosspost as the Page at once and read it back, instead of assuming the main post link travelled with it.
+
+- Record where the link ended up for each surface, native tag, first Page comment, or crosspost comment, in the publishing record for that post.
+
 ## Available connectors
 
 - [Facebook](/opt/hatch/connectors/facebook_cli/CONNECTOR.md) for Page drafts, posts, Reels, scheduling, rescheduling, and cancelling a schedule by post identifier.
