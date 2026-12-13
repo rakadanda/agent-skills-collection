@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **268 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **279 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (53) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (18) · [Software Development & Engineering](#software-development--engineering) (65) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (69)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (60) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (18) · [Software Development & Engineering](#software-development--engineering) (67) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
 
 ## Content, Video & Social Media
 
@@ -61,6 +61,13 @@ All **268 skills** in this repository, grouped by category. Click a skill name t
 | [remotion-render](skills/remotion-render/) | Export a Remotion video, still image, or editable OpenTimelineIO timeline |
 | [shopee-affiliate-reels](skills/shopee-affiliate-reels/) | **Skill Afiliasi Shopee (Reel Jualan) — adaptasi lokal** — Buat Reel afiliasi Shopee gaya kreator outfit — foto model virtual memakai produk dengan latar studio tetap, dianimasikan jadi video loop pendek, caption judul produk atau pancingan komentar "Mau", komentar link… |
 | [social-media-manager](skills/social-media-manager/) | **Manajer Media Sosial — Sistem Operasi Multi-Kolam** — Skill payung peran manajer sosmed: menjalankan banyak akun/kolam (YouTube, Facebook, TikTok, X, LinkedIn) sebagai satu sistem — riset, kalender, produksi batch, terbit + engage, ukur mingguan, retro, gerbang hari… |
+| [algorithmic-art](skills/algorithmic-art/) | **Seni Algoritmik — Karya Generatif p5.js** — Seni Algoritmik — Karya Generatif p5.js |
+| [brand-launch-video](skills/brand-launch-video/) | **Video Promo Merek/Produk 15–30 Detik** — Video promo merek/produk 15-30 detik berimpak tinggi dari aset resmi terverifikasi: logo persis aslinya, produk ditunjukkan apa adanya, klaim dicek ke sumber resmi, gerak deterministik per frame… |
+| [ffmpeg-video-editor](skills/ffmpeg-video-editor/) | **Editor Video FFmpeg Terukur** — Edit video dan audio lokal dengan FFmpeg secara terukur: potong, gabung, reframe 9:16/16:9, subtitle terbakar, hapus hening, samakan loudness -14 LUFS, ekspor platform, lalu verifikasi hasil dengan ffprobe dan QC… |
+| [motion-design](skills/motion-design/) | **Motion Design — Prinsip Sebelum Kode** — Prinsip motion design untuk animasi apa pun (Remotion, HyperFrames, GSAP, CSS, Three.js): timing, easing, koreografi, 12 prinsip Disney yang diadaptasi untuk UI dan video pendek. Pakai sebelum menulis kode animasi… |
+| [pixel2motion-logo](skills/pixel2motion-logo/) | **Pixel → Vektor → Gerak (Animasi Logo)** — Ubah logo raster (PNG/JPG/WebP/screenshot) menjadi SVG bersih bergeometri sederhana lalu animasi logo reveal/intro merek (HTML/Remotion/GIF/MP4) dengan QA visual: frame akhir animasi harus mendarat persis di vektor… |
+| [remotion-best-practices](skills/remotion-best-practices/) | **Remotion — Router Praktik Terbaik** — Router praktik terbaik Remotion: skill mana dimuat untuk tugas apa (buat proyek, markup, render, caption, peta), plus aturan menjaga perubahan user dan membuka pratinjau Studio. Pelengkap lima skill remotion-* yang… |
+| [thumbnail-cover-video](skills/thumbnail-cover-video/) | **Thumbnail & Cover dari Frame Asli** — Buat thumbnail/cover video dari frame asli video: pilih frame terbaik secara semantik, desain judul besar terbaca di ukuran kecil, komposisi bersih tanpa mengarang isi. Untuk thumbnail YouTube 16:9, cover Reel/Shorts… |
 
 ## SEO & Digital Marketing
 
@@ -227,6 +234,8 @@ All **268 skills** in this repository, grouped by category. Click a skill name t
 | [threejs-game-ui-designer](skills/threejs-game-ui-designer/) | **Three.js Game UI Designer** — Design premium Three.js game UI: HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion. Use for HUD and overlay… |
 | [threejs-gameplay-systems](skills/threejs-gameplay-systems/) | **Three.js Gameplay Systems** — Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and… |
 | [threejs-qa-release](skills/threejs-qa-release/) | **Three.js QA Release** — Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression… |
+| [frontend-design](skills/frontend-design/) | **Desain Frontend — Identitas Visual Khas, Bukan Template AI** — Desain Frontend — Identitas Visual Khas, Bukan Template AI |
+| [theme-factory](skills/theme-factory/) | **Pabrik Tema — 10 Tema Warna & Font Siap Pakai** — Pabrik Tema — 10 Tema Warna & Font Siap Pakai |
 
 ## AI Agents, Research & Productivity
 
@@ -301,3 +310,5 @@ All **268 skills** in this repository, grouped by category. Click a skill name t
 | [wiki-builder](skills/wiki-builder/) | **Pembangun Wiki Riset (Wiki Builder)** — Membangun dan merawat wiki riset lokal berbasis Markdown dengan ASAL-USUL SUMBER (provenance) yang eksplisit: setiap klaim bisa ditelusur kembali ke sumbernya. Cocok untuk bank riset user yang terus tumbuh — riset… |
 | [writing-great-skills](skills/writing-great-skills/) | **Menulis Skill yang Baik (Writing Great Skills)** — Referensi menulis & menyunting skill Muse agar perilakunya dapat diprediksi: skill yang baik membuat agen menempuh PROSES yang sama di setiap run (bukan keluaran yang sama). Dipakai setiap kali membuat/mengadaptasi… |
 | [yield-intelligence](skills/yield-intelligence/) | **Analisis Pendapatan Pasif Berbasis Skenario (Yield Intelligence)** — Membandingkan sumber pendapatan pasif (obligasi pemerintah, ETF dividen, REIT, saham preferen) secara jujur berbasis data primer bertanggal, lalu menyusun skenario alokasi ilustratif menuju target pendapatan bulanan… |
+| [katalog-skill-muse](skills/katalog-skill-muse/) | **Menambang Katalog Skill Komunitas** — Cara menambang katalog skill komunitas awesome-muse-skills (2.384 skill) dengan aman: cari kategori yang relevan, audit AMAN/POTONG/TOLAK per skill, adaptasi bersih dengan atribusi. Bukan pemasangan massal. Pakai… |
+| [model-video-audio-berat](skills/model-video-audio-berat/) | **Model Video/Audio Berat — Peta Kebutuhan & Alternatif** — Peta jujur model/perangkat video-audio berat (MuseTalk, IndexTTS, ACE-Step, Stable Audio, SAM2, Video2X, DeepFilterNet, WhisperX, FunClip, VideoLingo, OpenShorts): kebutuhan GPU/RAM/lisensi, kenapa tidak jalan di VM… |
