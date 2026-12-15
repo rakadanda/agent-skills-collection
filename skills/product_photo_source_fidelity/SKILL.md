@@ -4,7 +4,7 @@
 
 - Start from a clear photo of the real item the buyer will receive, and keep that source photo unchanged beside every generated or edited version.
 
-- Write a short source checklist before you generate or edit, covering silhouette, neckline, sleeves, closures, pockets, seams, pattern, embroidery motif, embroidery color and placement, fabric drape, and the exact variant color.
+- Write a short source checklist before you generate or edit, covering silhouette, neckline, sleeves, closures, pockets, seams, pattern, embroidery motif, embroidery color and placement, fabric type, fabric drape, layer count, opacity, and the exact variant color.
 
 - Mark any checklist item the source photo does not show as unknown instead of filling it from the product name, category, supplier description, or a similar product.
 
@@ -35,6 +35,18 @@
 - Publish only a candidate with no mismatch and no unknown selling feature, or the real source photo itself when generation cannot match it.
 
 - Read back the published listing gallery and confirm each variant shows its own verified image before you report the listing complete.
+
+## Apply the same check to generated video ads
+
+- Treat a generated video ad made from a product photo as a product photo for fidelity purposes, and carry the same source checklist into the video generation brief as fixed constraints.
+
+- Lock the fabric type, the layer count, the opacity and the exact variant color from the source into the brief, and name them as details that must not change across scenes.
+
+- Check representative frames from the finished video against the source photo item by item, including whether the fabric reads sheer or opaque and whether inner layers appear or disappear between scenes.
+
+- Reject and regenerate any video whose frames invent a layer, a tier, a closure or a translucency the source does not show, and do not describe it as matching the material.
+
+- Hold the video from posting and show the user the source photo beside a frame grab when any material detail stays uncertain, and post only a video with no mismatch.
 
 ## Available connectors
 

@@ -16,12 +16,15 @@ skill_improvement:
   - message:assistant-msg-25796f77-044c-4a49-fe1c-78e801ec837e
   - message:assistant-msg-61c089f3-8c0a-a30c-a438-5f7c1b144492
   - /home/hatch/workspace/custom-skills/pre_publish_limit_check/SKILL.md
+  - message:ec126391-8c6b-4edc-a939-93aa78df54bd
+  - message:566c69c0-056d-4248-a15c-c11ed2b7b112
+  - /home/hatch/workspace/custom-skills/youtube_cli_publishing/SKILL.md
   measurement:
     proxy_metric_id: objective_success_rate
     success_criterion: In the 14 days after install, every browser routed scheduled or delegated task records the actual landing browser, signed in identity, and availability window before acting, zero tasks fall back to an unapproved browser or attempt login after a wrong landing, every wrong landing is queued with its payload for rerun in the next valid window, and completion is claimed only after read back on the correct browser. If no wrong landing occurs, the check is judged by the recorded landing checks and read backs.
     window_days: 14
   needs_review: false
-  rationale: Scheduled Facebook, LinkedIn, and Shopee boost work repeatedly landed in the cloud browser and stopped at login while manual reruns sent from the main chat to the PC browser succeeded, including the 11 Dec 08.00 boost. The user then stopped the cloud route and required waiting for the PC window instead of fallback. The managed pre_publish_limit_check skill owns the working route check but still says to use the desktop cloud browser for TikTok Studio and has no landing verification, queue for rerun, or read back rule, so its stale route can reproduce the failure. Updating that one document adds the landing gate where route checks already live and removes the conflicting cloud instruction. Pricing was checked against platform_fee_live_check, which already requires live rates and net computation, and the learned skill count is 6, below the consolidation trigger.
-  review_after: 2026-12-25T01:47:53.129654+00:00
-  reviewed_at: 2026-12-11T01:47:53.129654+00:00
-  run_id: sirun_9bc5a15b322547f39b2902993aadeb94
+  rationale: Scheduled Facebook, LinkedIn, and Shopee boost work repeatedly landed in the cloud browser and stopped at login while manual reruns sent from the main chat to the PC browser succeeded, including the 11 Dec 08.00 boost. The user then stopped the cloud route and required waiting for the PC window instead of fallback. The managed pre_publish_limit_check skill owns the working route check but still says to use the desktop cloud browser for TikTok Studio and has no landing verification, queue for rerun, or read back rule, so its stale route can reproduce the failure. Updating that one document adds the landing gate where route checks already live and removes the conflicting cloud instruction. Pricing was checked against platform_fee_live_check, which already requires live rates and net computation, and the learned skill count is 6, below the consolidation trigger. Update 15 Dec 2026. Scheduled YouTube work still demanded the PC browser after per channel CLI tokens were verified, and the user asked whether the PC was still needed at all (ec126391, 566c69c0), so the working route section now names the CLI route for token verified channels and limits Studio to pinning and phone verification, matching the new youtube_cli_publishing skill.
+  review_after: 2026-12-29T09:18:09.000000+00:00
+  reviewed_at: 2026-12-15T09:18:09.000000+00:00
+  run_id: sirun_12249b2fc1e4f97f

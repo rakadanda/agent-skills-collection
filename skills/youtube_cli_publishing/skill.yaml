@@ -1,0 +1,24 @@
+name: youtube_cli_publishing
+title: YouTube CLI Publishing
+description: Authorize a YouTube channel once and then upload, schedule, comment and read results from the VM through the CLI script without the PC browser.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a272a7-8a84-7bf1-ac36-6acad6347c9d
+  - message:ec126391-8c6b-4edc-a939-93aa78df54bd
+  - message:12c49a67-8b52-4e93-814b-024ec3a1cd68
+  - message:566c69c0-056d-4248-a15c-c11ed2b7b112
+  - message:c80691b1-ef77-4465-b36e-219750acd00a
+  - /home/hatch/workspace/youtube-cli/SOP-OAUTH.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no authorization link is generated while an earlier code is outstanding, every new channel token is verified by a mine=true read before first upload, every YouTube upload or schedule on a token verified channel runs through the CLI script rather than the PC browser, and pinning and phone verification remain the only Studio steps.
+    window_days: 30
+  needs_review: false
+  rationale: On 14 Dec 2026 the agent generated a second YouTube authorization link while the first code was outstanding, overwrote the single stored PKCE verifier and burned the code, then apologized and repeated the process (assistant-msg-01a272a7). The user repeatedly asked whether the PC was still needed and ordered comment scope added so YouTube could run without the PC (ec126391, 12c49a67, 566c69c0), and on 15 Dec asked for the OAuth setup to be written so any later agent needs one process per channel (c80691b1). The verified SOP now lives only as a workspace file (SOP-OAUTH.md) that skill search does not surface for YouTube publishing, the generic OAuth hardening skill is unmanaged and covers app design rather than this channel flow, and the custom youtube-analytics connector is read only and still describes uploads as Studio work. A distinct managed skill that owns the single link rule, the three scope set, the mine=true verification and the CLI upload route addresses the mechanism memory alone did not stop.
+  review_after: 2027-01-14T09:18:09.000000+00:00
+  reviewed_at: 2026-12-15T09:18:09.000000+00:00
+  run_id: sirun_12249b2fc1e4f97f

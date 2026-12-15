@@ -48,6 +48,18 @@
 
 - Record where the link ended up for each surface, native tag, first Page comment, or crosspost comment, in the publishing record for that post.
 
+## Protect finite stock and scan the horizon
+
+- Count the unscheduled stock and the already scheduled posts for the account before you fill a weekly platform counter, and state both counts in your plan.
+
+- Fill a weekly post counter with light photo, text and poll posts spread across the remaining days, and keep hero Reels and videos at their planned cadence instead of spending them to chase the counter.
+
+- Never report a weekly target as met by burning the finite Reel or video stockpile, because an emptied stockpile breaks the following weeks of planned airings.
+
+- Scan the next seven days of the publishing record for empty slots before you report an account healthy, and list every empty day with its date.
+
+- Produce and schedule a filler batch for any empty day you find, and confirm each filler by read back in the scheduled list before you report the gap closed.
+
 ## Available connectors
 
 - [Facebook](/opt/hatch/connectors/facebook_cli/CONNECTOR.md) for Page drafts, posts, Reels, scheduling, rescheduling, and cancelling a schedule by post identifier.

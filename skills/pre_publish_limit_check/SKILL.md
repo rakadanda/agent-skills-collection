@@ -46,6 +46,8 @@
 
 - Prefer the connector route when it has published for that account before and the web route has rejected the same kind of post.
 
+- Use the YouTube CLI publishing route from the VM when a verified per channel token exists for the intended channel, and reserve YouTube Studio on the PC browser for pinning a comment and for phone verification.
+
 - Stop after two rejections on the same route and report the blocker instead of retrying the same route again.
 
 - Check the YouTube daily upload limit and the verification state before you produce a batch for YouTube and surface selfie or identity verification as a user only blocker at once.
@@ -54,9 +56,9 @@
 
 - Treat one phone number as able to verify at most two channels per year, so do not spend its slots on a third channel.
 
-- Stop after two failed attempts to attach a file in the YouTube Studio upload dialog, even when the dialog shows no error and stays empty.
+- When a Studio upload is genuinely required, stop after two failed attempts to attach a file in the upload dialog, even when the dialog shows no error and stays empty.
 
-- Hand the user a download link for the file and the manual Pilih file step after two failed attaches, then resume the title, description, thumbnail and schedule only after the upload starts.
+- Hand the user a download link for the file and the manual Pilih file step after two failed attaches on that Studio route, then resume the remaining Studio steps only after the upload starts.
 
 ## Check the TikTok account and scheduling window
 
@@ -98,7 +100,7 @@
 
 ## Websites
 
-- [YouTube Studio](https://studio.youtube.com/) for uploading and scheduling videos when no connector publishes for YouTube. Carry the exact approved clip, title, and publication time into the browser task and verify the account and scheduled time it returns.
+- [YouTube Studio](https://studio.youtube.com/) for pinning a comment and for channel phone verification when the CLI route cannot do that step. Carry the exact video ID into the browser task and verify the pinned comment or verification state it returns.
 
 - [TikTok Studio](https://www.tiktok.com/tiktokstudio/) for uploading and scheduling TikTok videos when no connector publishes for TikTok. Carry the exact approved clip, caption, and publication time into the browser task and verify the account and scheduled time it returns.
 
