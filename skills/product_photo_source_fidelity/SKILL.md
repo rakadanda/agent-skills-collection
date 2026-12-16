@@ -48,6 +48,18 @@
 
 - Hold the video from posting and show the user the source photo beside a frame grab when any material detail stays uncertain, and post only a video with no mismatch.
 
+## Verify the edited video file before you show it
+
+- Probe every edited video file with `ffprobe` before you show or post it, and confirm a video stream, an audio stream when sound is intended, the expected duration, and `pix_fmt` yuv420p for phone and social playback.
+
+- Decode or play the whole file after the edit, and reject a file that will not open, stalls, or changes duration unexpectedly instead of presenting it for review.
+
+- Run `ffmpeg` silencedetect over the audio track when clips were joined or extended, and reject any unintended silent gap or silent tail before presenting the file.
+
+- Extract frames at the start, the middle, and the end after joining or extending clips, and check the join points for forced slow motion, frozen frames, or incoherent cuts.
+
+- Hold any file that fails a technical check, fix the edit, and recheck the fixed file from the start instead of showing the failed version as a preview.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.

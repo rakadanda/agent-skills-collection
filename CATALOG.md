@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **281 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **282 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (62) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (18) · [Software Development & Engineering](#software-development--engineering) (67) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (62) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (19) · [Software Development & Engineering](#software-development--engineering) (67) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
 
 ## Content, Video & Social Media
 
@@ -148,6 +148,7 @@ All **281 skills** in this repository, grouped by category. Click a skill name t
 
 | Skill | What it does |
 |---|---|
+| [affiliate_bank_production](skills/affiliate_bank_production/) | **Affiliate Bank Production** — Produce, QC, and report an affiliate content bank from verified dashboard products and the user's own links so a list or framework is never reported as finished videos. |
 | [ai_label_prepublish_gate](skills/ai_label_prepublish_gate/) | **AI Label Pre-Publish Gate** — Check and apply the native AI-generated label before any AI-assisted post airs so no scheduled or aired post triggers a platform AI-label warning. |
 | [agent-evaluation-reporting](skills/agent-evaluation-reporting/) | **Pelaporan Evaluasi Agen (Agent Evaluation Reporting)** — Mengubah hasil uji agen/otomasi mentah menjadi laporan yang siap diputuskan tanpa menyembunyikan kegagalan: hasil otonom, terbantu manusia, gagal, timeout, dan tidak valid dipisah tegas, dan setiap angka menyebut… |
 | [before-you-build](skills/before-you-build/) | **Cek Risiko Produk Sebelum Membangun (Before You Build)** — Jeda terstruktur SEBELUM kode ditulis: apakah fitur/produk/alat ini layak dibangun — siapa yang butuh, apa yang mereka pakai hari ini, kenapa mereka mau pindah, bagaimana distribusinya, dan bukti apa yang membuat… |

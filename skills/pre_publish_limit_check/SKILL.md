@@ -8,6 +8,14 @@
 
 - Verify the signed in account or Page identity on that surface and compare it with the intended identity before any upload, schedule, boost, comment, or listing change.
 
+- Treat a zero window or offline read as unconfirmed when the user says in the same moment that they are replying from that PC, and recheck the landing before you report the PC down.
+
+- Ask the user to switch on Use this browser on the Muse toolbar icon in that PC Chrome when the chat arrives from the PC but no PC browser window is visible, because that switch connects the extension to the task.
+
+- Recheck the landing at once after the user confirms the switch is on, and act on the recheck result instead of repeating restart advice from the earlier offline read.
+
+- Queue the work for rerun only after the recheck still shows no PC window, and state that the recheck failed instead of stating that the PC is off.
+
 - Check that the current time is inside the user stated availability window for that browser before you promise completion, and queue the work for the next valid window when it is not.
 
 - Stop without acting when the task landed in the wrong browser, the intended account is not signed in, or the browser is outside its availability window.

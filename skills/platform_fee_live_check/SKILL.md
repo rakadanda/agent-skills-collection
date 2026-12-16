@@ -30,6 +30,16 @@
 
 - Ask the user to confirm the corrected rate, then read the live page again and confirm the new value before you resume.
 
+## Read automatic enrollment before you rely on manual settings
+
+- Open the product management page for the exact store and read each product's enrollment in automatic promotion, commission, and ad strategies before you treat its price or commission as manually set.
+
+- Compute the net at the most unfavorable price, commission, or ad cost an enrolled automatic strategy can apply, and compare that worst case net with the margin floor for the item.
+
+- Pull the product out of the automatic strategies and fix its campaign and commission manually when an enrolled strategy can push the net below the floor, and read the enrollment back after the change.
+
+- Do not quote a clean margin for an auto enrolled product from its manual settings alone, because the automatic strategy can override them without a new rate appearing in your earlier read.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
@@ -38,7 +48,7 @@
 
 ## Websites
 
-- [TikTok Seller Center](https://seller.tiktok.com/) for reading the live affiliate commission and platform fee for a TikTok Shop store. Carry the exact store, product, and commission page into the browser task and verify the rate the page shows.
+- [TikTok Seller Center](https://seller.tiktok.com/) for reading the live affiliate commission and platform fee for a TikTok Shop store. Carry the exact store, product, and commission page into the browser task and verify the rate the page shows and each product's automatic enrollment it shows.
 
 ## Alternatives for better results
 

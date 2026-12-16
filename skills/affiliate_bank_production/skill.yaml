@@ -1,0 +1,30 @@
+name: affiliate_bank_production
+title: Affiliate Bank Production
+description: Produce, QC, and report an affiliate content bank from verified dashboard products and the user's own links so a list or framework is never reported as finished videos.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a2793a-4281-7916-a719-09fdfd4fb03f
+  - message:d4251703-c35c-48a0-9a32-ec77ff469371
+  - message:6cbc5cd2-2e05-4af7-b878-08876e3698aa
+  - message:4bd611b3-d284-4111-a1c1-6818115f23e7
+  - message:3cd3776a-962c-4bee-a7e1-fda5aaf2fe49
+  - message:f0258840-8ea0-41b8-b923-5af73e741a09
+  - message:4a22335a-ab1a-4eda-a723-51b40ab98f81
+  - message:b4e6d66d-95a3-47cd-bfb1-3e76bf20f677
+  - message:417aef98-fc2c-4f28-ba38-de6bc553add2
+  - message:8eacef27-1997-426b-a85e-9a0e9cead02e
+  - message:fc514337-0340-459f-9636-d380e344447e
+  - /home/hatch/workspace/bank-konten-afiliasi/SOP-IKLAN-SINEMATIK.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every affiliate bank daily report states produced QC passed counts per account, zero bank videos are reported ready from a list, queue, or framework with zero produced videos, every posted bank video carries a verified own affiliate link read back on the post, and every selected hero product records dashboard price, XTRA commission, and proven sales before production.
+    window_days: 30
+  needs_review: false
+  rationale: On 15 Dec 2026 the bank was reported as foundation plus a first batch of 21 products ready for production while zero videos existed, and the user challenged it three times (d4251703, 6cbc5cd2, 4bd611b3) before ordering the affiliate flow matched to the Velmuna flow and written for other agents (3cd3776a, f0258840). On 16 Dec the Shopee traffic verification blocked dashboard link harvesting, the user supplied the affiliate offer page and the return to main page with a human pause retry method (b4e6d66d, 417aef98), supplied harvest files himself after product by product link requests (4a22335a), and ordered two low sales picks replaced with proven sellers (8eacef27). The verified cinematic flow lives only as a workspace SOP file that skill search does not surface for bank production, and the unmanaged shopee_affiliate_reels skill covers an outfit model loop style rather than bank production, link harvesting, proven sales selection, or production reporting. This distinct managed skill owns those gates and points to the existing fidelity, label, and link placement skills instead of restating them.
+  review_after: 2027-01-15T08:03:00+00:00
+  reviewed_at: 2026-12-16T08:03:00+00:00
+  run_id: sirun_0c621d0141c419fa

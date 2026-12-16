@@ -1,5 +1,5 @@
 name: product_photo_source_fidelity
-description: Verify generated or edited marketplace product photos and generated video ads against the real source item before publishing so no feature, color, fabric or detail is invented.
+description: Verify generated or edited marketplace product photos and generated video ads against the real source item and confirm edited video files play with continuous audio before showing or publishing them, so no feature or detail is invented and no broken file reaches the user.
 title: Product Photo Source Fidelity
 category: Shopping
 include_in_prompt: false
@@ -16,12 +16,15 @@ skill_improvement:
   - message:7b09fb2d-5a1a-40ac-8486-df98b48db276
   - message:41567406-ba41-4e21-bd0b-f4b754869027
   - message:118fc286-da0f-48c8-99ef-c0ed1d5a95fe
+  - message:2df2ad52-09a1-4afd-8d22-400670a0d1de
+  - message:c586da1e-3e4f-4075-9f69-c988929b95a2
+  - message:c8664cf1-a8fd-4b97-a6dd-1a142bdc4085
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the 30 days after install, every generated or edited marketplace product photo and every generated video ad made from a product photo has a source checklist and a side by side verdict before publishing, zero published photos or video ads show an invented or mismatched selling feature, variant color, fabric, layer count or opacity, and every uncertain candidate is held for user review or replaced with the real source photo. If no generated product photo arises, the check is judged by edited listing photos that record the same checklist and verdict.
+    success_criterion: In the 30 days after install, every generated or edited marketplace product photo and every generated video ad made from a product photo has a source checklist and a side by side verdict before publishing, zero published photos or video ads show an invented or mismatched selling feature, variant color, fabric, layer count or opacity, every edited video file shown to the user passes a probe for streams, duration and yuv420p, a full play or decode, and a silence check with no unintended gap, and every uncertain candidate is held for user review or replaced with the real source photo. If no generated product photo arises, the check is judged by edited listing photos that record the same checklist and verdict.
     window_days: 30
   needs_review: false
-  rationale: The user required the garment in generated photos to stay identical to the real item, yet a generated Larisa photo changed the design and was still described as verified before the user rejected it, and a busui feature was inferred rather than shown by the source. Skill search found the system smb_product_shots skill, which covers touch up choices, captions, and posting, but it has no source checklist, no ban on inferring features from a product name, and no side by side hold rule. This distinct skill adds that verification gate before any generated or edited listing photo can publish. Update 15 Dec 2026. A generated cinematic video ad for a gamis showed three tiers and a sheer fabric against a source of two opaque ceruty babydoll layers with full lining, the user asked whether it matched the material and ordered every detail made the same (7b09fb2d, 41567406, 118fc286), and a regenerated video with locked fabric, layer count, opacity and color passed. The same invention mechanism now reaches video generated from a product photo, so this skill gains one video section in its existing checklist home.
-  review_after: 2027-01-14T09:18:09.000000+00:00
-  reviewed_at: 2026-12-15T09:18:09.000000+00:00
-  run_id: sirun_12249b2fc1e4f97f
+  rationale: The user required the garment in generated photos to stay identical to the real item, yet a generated Larisa photo changed the design and was still described as verified before the user rejected it, and a busui feature was inferred rather than shown by the source. Skill search found the system smb_product_shots skill, which covers touch up choices, captions, and posting, but it has no source checklist, no ban on inferring features from a product name, and no side by side hold rule. This distinct skill adds that verification gate before any generated or edited listing photo can publish. Update 15 Dec 2026. A generated cinematic video ad for a gamis showed three tiers and a sheer fabric against a source of two opaque ceruty babydoll layers with full lining, the user asked whether it matched the material and ordered every detail made the same (7b09fb2d, 41567406, 118fc286), and a regenerated video with locked fabric, layer count, opacity and color passed. The same invention mechanism now reaches video generated from a product photo, so this skill gains one video section in its existing checklist home. Update 16 Dec 2026. Three edited versions of the same gamis ad were shown blind on 15 Dec, one incoherent after forced slow motion (2df2ad52), one unopenable because its pixel format was yuv444p instead of yuv420p (c586da1e), and one with a four second silent tail from a bad audio join (c8664cf1), all verified by probe and silencedetect on the files themselves. The fidelity verdict checks what the video shows, so this skill gains one technical file section in the same video home that checks the file plays with continuous audio before it is shown.
+  review_after: 2027-01-15T08:03:00+00:00
+  reviewed_at: 2026-12-16T08:03:00+00:00
+  run_id: sirun_0c621d0141c419fa
