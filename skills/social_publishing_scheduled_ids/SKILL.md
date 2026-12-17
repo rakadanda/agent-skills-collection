@@ -22,6 +22,16 @@
 
 - Tell the user when no identifier exists in the record, and ask them to find the post in the publishing app before you attempt a change, instead of guessing an identifier.
 
+## Confirm the Page or programme before you act on a name or screenshot
+
+- Read the name exactly as shown in the user message or screenshot before you expand it into a familiar tool, programme, or account, and treat a one word name as ambiguous until the screenshot or record settles which Page, programme, tool, or account it refers to.
+
+- Ask one short clarifying question naming the candidate visible in the screenshot when a name could refer to more than one Page or programme, instead of filling a form or preparing submission text for a guessed identity.
+
+- Match every form field and prepared text to the exact Page identity shown, including its name, topic, and audience from the screenshot or publishing record, and check that name, category, and topic align before you prepare submission text.
+
+- Discard a guessed draft at once when the user corrects the identity, rebuild the text from the correct Page identity, and do not repeat the guessed explanation in the replacement.
+
 ## Reply and comment as the Page
 
 - Identify the Page that owns the post before you write any comment or reply, and use that Page identity for the comment.
@@ -59,6 +69,20 @@
 - Scan the next seven days of the publishing record for empty slots before you report an account healthy, and list every empty day with its date.
 
 - Produce and schedule a filler batch for any empty day you find, and confirm each filler by read back in the scheduled list before you report the gap closed.
+
+- Limit weekly challenge monitoring and filling to the Pages you manage for the user, and exclude Pages under a locked manager and accounts the user did not assign to you, even when the user first phrases the request broadly.
+
+- Monitor each managed Page weekly challenge daily until its quota is fulfilled, and record the remaining quota per Page in the publishing record after each day check.
+
+- Divide the remaining weekly quota evenly across the remaining PC days in that week, Monday to Saturday, so the quota finishes inside the week without being completed in a single day.
+
+## Audit duplicates before you report twin accounts clean
+
+- List the aired items on both twin accounts from platform reads before you report that no duplicates remain, and compare them by title, media, and air date instead of relying on the rework plan for new items.
+
+- Name every exact or near duplicate still present in that report, with its deletion or rework status, and keep scheduled deletions separate from aired duplicates that still need cleaning.
+
+- Report twin accounts as clean only after the aired list comparison shows no remaining duplicate, and otherwise report the named duplicates and the cleaning queue as the open blocker.
 
 ## Available connectors
 
