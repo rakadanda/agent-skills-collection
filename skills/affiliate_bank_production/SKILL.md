@@ -10,6 +10,12 @@
 
 - Log each produced, QC failed, and filter rejected item in the bank log on the day it happens so the nightly report reads from the log instead of memory.
 
+- Prepare the next bank batch in idle time outside the PC window, including reference research, prompts, and captions, instead of waiting for the next PC slot when the preparation needs no PC browser.
+
+- Find reference products wherever the user allows, including outside Shopee, and keep the affiliate link as the verified own Shopee link for that exact product.
+
+- Plan each day production to use the full daily generation allowance the user ordered, currently 5 videos per day, instead of letting the allowance lapse while the bank is below target.
+
 ## Select hero products from dashboard proof
 
 - Read each candidate in the Shopee affiliate dashboard on the PC browser and record the price, the XTRA commission total, the rating, and the proven sales count from that listing before you select it.

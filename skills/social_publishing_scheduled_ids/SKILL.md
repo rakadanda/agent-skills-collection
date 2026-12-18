@@ -22,7 +22,7 @@
 
 - Tell the user when no identifier exists in the record, and ask them to find the post in the publishing app before you attempt a change, instead of guessing an identifier.
 
-## Confirm the Page or programme before you act on a name or screenshot
+## Confirm the Page, account, or thread before you act on a name or screenshot
 
 - Read the name exactly as shown in the user message or screenshot before you expand it into a familiar tool, programme, or account, and treat a one word name as ambiguous until the screenshot or record settles which Page, programme, tool, or account it refers to.
 
@@ -31,6 +31,12 @@
 - Match every form field and prepared text to the exact Page identity shown, including its name, topic, and audience from the screenshot or publishing record, and check that name, category, and topic align before you prepare submission text.
 
 - Discard a guessed draft at once when the user corrects the identity, rebuild the text from the correct Page identity, and do not repeat the guessed explanation in the replacement.
+
+- Treat a terse name in the main chat as ambiguous when two live threads, accounts, or channels could match it, such as a channel name that is also a phrase in a current work thread.
+
+- Mirror both candidate threads in your reply or ask one short clarifying question naming the candidates, instead of answering confidently from the most recent thread.
+
+- Re-read the exact name in the user message before you answer a follow up, and do not carry over the previous thread identity when the new message names a different account or channel.
 
 ## Reply and comment as the Page
 

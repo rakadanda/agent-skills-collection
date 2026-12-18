@@ -46,6 +46,18 @@
 
 - Close every tab you opened as soon as you finish with it, and do not touch tabs you did not open.
 
+## Prioritise the PC window and stop on time
+
+- Sort the PC queue by deadline at the start of the window before you start the first task, and work the earliest deadline first.
+
+- Pull the next queued item forward when the queue is idle or a slot frees early, instead of waiting for its scheduled slot.
+
+- Start no new PC browser task after 16.30 WIB and wrap up by 16.45 WIB in the Monday to Saturday 07.00 to 17.00 WIB window, unless the user changes those times.
+
+- Cut the lowest priority queued item when work runs late, and keep the PC off time fixed instead of letting the window overrun.
+
+- Queue every cut or unfinished item with its payload and deadline for the next valid window, and report it as queued instead of done.
+
 ## Check the campaign cap before you produce a clip
 
 - Read the campaign submission cap and the submissions already used before you produce any clip for that campaign.

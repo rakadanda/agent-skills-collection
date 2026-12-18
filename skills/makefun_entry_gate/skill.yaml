@@ -1,0 +1,28 @@
+name: makefun_entry_gate
+title: Make.fun Entry Gate
+description: Check a make.fun entry against every eligibility floor and the pass margin before submitting, and report the verdict with its numbers instead of presenting a submission or a local gain as proof.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:673e6df0-7e31-43bc-8fbc-583b53d226eb
+  - message:436c9a76-a587-47eb-ad0c-1f018b496650
+  - message:718138c6-ce61-439c-a67f-dfea60310d1d
+  - message:2dd9339a-7b25-4990-95b1-5e4ada98e108
+  - message:449a83ca-24f7-47a1-9f43-87498ed9db5b
+  - message:assistant-msg-01a2839b-b943-7b5f-bb72-55e08179a2db
+  - message:assistant-msg-995c699f-cada-4417-ed49-052a6c378f4f
+  - message:assistant-msg-139033c0-a800-bf6b-e858-9374da6794b3
+  - 01a283df-f4d3-7281-9038-d57c0549791d
+  - /home/hatch/workspace/makefun/desk-sharpe/LAPORAN-BUKTI.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every make.fun submission records each eligibility floor with its local measured value before submitting, zero entries are submitted with a floor failing or unmeasured, every entry report compares the local delta with the pass margin and its uncertainty, and every verdict is reported with its measured value, floor or margin, and gap instead of a submission receipt or a local gain presented as proof.
+    window_days: 30
+  needs_review: false
+  rationale: On 17 Dec 2026 the user pressed make.fun quality for about twenty messages after weeks with no prize (673e6df0, 436c9a76, 718138c6, 2dd9339a, 449a83ca), and the desk-sharpe-climb $250 entry was then rejected before judging because mean gross exposure 0.4457 sat below the 0.5 floor, a check the assistant named only after the rejection. Its revision was submitted with a local delta of +0.052 against a pass margin near 0.335, so a local gain alone could not show a pass. Skill search found no managed make.fun gate, only unmanaged bug bounty and make.fun files that this job cannot edit, so a distinct pre-submit floor and margin gate is the correct home.
+  review_after: '2027-01-16T18:12:00+00:00'
+  reviewed_at: '2026-12-17T18:12:00+00:00'
+  run_id: sirun_1797531130854eaedb73f

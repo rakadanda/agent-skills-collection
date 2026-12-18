@@ -48,13 +48,19 @@
 
 - Hold the video from posting and show the user the source photo beside a frame grab when any material detail stays uncertain, and post only a video with no mismatch.
 
-## Ground captions and narration in the source
+## Ground captions, narration, and report claims in the source
 
 - Write every caption and narration line only from what the source photo or video actually shows or says, and trace each brand, product, benefit, and specification noun in the draft back to a source frame, transcript line, or checklist item.
 
 - Name a specific brand or product only when the source names or shows that exact brand or product, and keep the caption neutral and generic to the topic shown when the source refers to no specific brand.
 
 - Hold and rewrite any caption or narration that invents a brand, product, or claim absent from the source instead of showing it as ready, and show the corrected neutral version when the user flags an invented detail.
+
+- Trace every claim in a research report or account study back to a source frame, transcript line, post, or record you actually read, including claims about how a creator earns money or why a format works.
+
+- Name a business model, revenue source, or motive only when the source states or shows it, and mark the claim unknown or leave it out when the source does not settle it.
+
+- Enumerate the points and outputs when you claim a source was studied, checked, or done, and state what is not yet done instead of answering with a one line completeness claim.
 
 ## Verify the edited video file before you show it
 

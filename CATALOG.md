@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **282 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **305 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (62) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (19) · [Software Development & Engineering](#software-development--engineering) (67) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (85) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (19) · [Software Development & Engineering](#software-development--engineering) (67) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
 
 ## Content, Video & Social Media
 
@@ -70,6 +70,30 @@ All **282 skills** in this repository, grouped by category. Click a skill name t
 | [pixel2motion-logo](skills/pixel2motion-logo/) | **Pixel → Vektor → Gerak (Animasi Logo)** — Ubah logo raster (PNG/JPG/WebP/screenshot) menjadi SVG bersih bergeometri sederhana lalu animasi logo reveal/intro merek (HTML/Remotion/GIF/MP4) dengan QA visual: frame akhir animasi harus mendarat persis di vektor… |
 | [remotion-best-practices](skills/remotion-best-practices/) | **Remotion — Router Praktik Terbaik** — Router praktik terbaik Remotion: skill mana dimuat untuk tugas apa (buat proyek, markup, render, caption, peta), plus aturan menjaga perubahan user dan membuka pratinjau Studio. Pelengkap lima skill remotion-* yang… |
 | [thumbnail-cover-video](skills/thumbnail-cover-video/) | **Thumbnail & Cover dari Frame Asli** — Buat thumbnail/cover video dari frame asli video: pilih frame terbaik secara semantik, desain judul besar terbaca di ukuran kecil, komposisi bersih tanpa mengarang isi. Untuk thumbnail YouTube 16:9, cover Reel/Shorts… |
+
+| [anti-slop](skills/anti-slop/) | Anti Slop: Rules for AI Coding Agents. Use when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. Not for backend, data, infrastructure, or tes… |
+| [audio-mixing](skills/audio-mixing/) | Mix voiceover, background music and sound effects for video - ducking music under speech, fades, loudness normalization (LUFS), noise reduction and music selection. Use when audio … |
+| [bang-motion](skills/bang-motion/) | Membangun motion graphic sinematik di browser (promo video, opener, intro, bumper, kinetic typography, explainer/video penjelasan bergambar 16:9 atau 9:16) memakai HTML + CSS + GSA… |
+| [captions-subtitles](skills/captions-subtitles/) | Create, edit, translate and burn in captions and subtitles - transcribe speech with Whisper, faster-whisper, or whisper.cpp, write SRT/VTT/ASS files, style them, and hard-burn word… |
+| [foreign_tool_verdict_gate](skills/foreign_tool_verdict_gate/) | foreign_tool_verdict_gate |
+| [humanizer-id](skills/humanizer-id/) | Use when editing Indonesian prose. Preserve meaning.… |
+| [impeccable](skills/impeccable/) | Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DES… |
+| [makefun_entry_gate](skills/makefun_entry_gate/) | makefun_entry_gate |
+| [platform-export](skills/platform-export/) | Export a finished master video for YouTube, YouTube Shorts, X/Twitter, LinkedIn, Instagram, TikTok, or website embeds with correct codec, size, loudness and aspect ratio. Use when … |
+| [screen-recording-demos](skills/screen-recording-demos/) | Record clean product and web app demos - scripted browser recording with Playwright, cursor and zoom polish, speed ramps, trimming dead time and syncing to narration. Use when the … |
+| [vertical-shorts](skills/vertical-shorts/) | Turn video into 9:16 vertical clips for YouTube Shorts, Instagram Reels and TikTok - smart reframing, blurred-background fill, safe zones, hook structure, clipping long videos into… |
+| [video-qa](skills/video-qa/) | Quality-check a rendered video before delivery - probe resolution, fps, duration, codecs, loudness and clipping, detect black frames and silence, build a contact sheet, and verify … |
+| [yt-audit](skills/yt-audit/) | Audit a channel end to end — titles, thumbnails, first fifteen seconds, rhythm, retention — ending in ONE fix.… |
+| [yt-chapters](skills/yt-chapters/) | Write YouTube chapters from a transcript with chapters.py, validated against YouTube's rules (00:00 start, 3+ entries, 10s minimum each).… |
+| [yt-comment](skills/yt-comment/) | Draft replies to YouTube comments in the creator's voice, triaged into questions, corrections, praise and bait — with which one to pin.… |
+| [yt-edit](skills/yt-edit/) | Turn a transcript into an edit decision list with deadair.py — dead air, filler cues and retakes, with timecodes.… |
+| [yt-package](skills/yt-package/) | Write and lint the title and thumbnail as one pairing with title.py, checking truncation, duplication and vagueness before publish.… |
+| [yt-plan](skills/yt-plan/) | Plan a week of uploads sized to the creator's actual capacity — one anchor, one cheap one, and three Shorts from the anchor.… |
+| [yt-retention](skills/yt-retention/) | Read a Studio audience-retention CSV export and find where viewers actually leave (hook leak, cliffs, slide), then name the single biggest leak and one change.… |
+| [yt-script](skills/yt-script/) | Turn one idea into a script — five hooks off 21 formulas, scored with hookscore.py, then the spoken script with retention beats marked.… |
+| [yt-seo](skills/yt-seo/) | Write the description, tags and search-facing text aimed at the query a real person types, with the three-query test before handover.… |
+| [yt-shorts](skills/yt-shorts/) | Find the Shorts hiding inside a long video from its transcript — self-contained 20-55 second moments with a new first line scored by hookscore.py.… |
+| [yt-viral](skills/yt-viral/) | Rank collected niche videos by how far each beat its own channel's median, then name the title formula — for competitor and topic research without scraping or credentials.… |
 
 ## SEO & Digital Marketing
 
