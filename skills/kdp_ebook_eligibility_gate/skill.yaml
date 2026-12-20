@@ -1,6 +1,6 @@
 name: kdp_ebook_eligibility_gate
-title: KDP Ebook Eligibility Gate
-description: Classify a KDP title by format before upload so journals and puzzles go to paperback and reading books go to Kindle ebook.
+title: KDP Format, Cover and Promotion Gate
+description: Classify a KDP title by format and differentiate its cover before upload, then promote it only on audience matched channels, so journals and puzzles go to paperback, reading books go to Kindle ebook, no cover repeats the recent template, and no local Page is proposed for a global book.
 category: Creation
 include_in_prompt: false
 skill_improvement:
@@ -14,12 +14,22 @@ skill_improvement:
   - 01a25a04
   - 01a25a02
   - 46cfaf0d
+  - message:bcb81050-d68a-4f3c-9088-90d27e75fbea
+  - message:7dcea828-48b4-4f7e-81a3-2f59d09537b4
+  - message:dfe20e3d-a1b4-4dda-bdc7-1b868c9b0419
+  - message:6a8118dc-81b6-45fe-8ddc-0396c094c63e
+  - message:8e21422e-dd1f-49c8-8037-feef7c63df85
+  - message:86d8074a-f70a-4ca1-a54b-7d5dd51a741f
+  - message:094dfe83-831b-4406-affb-bea77a383058
+  - message:bc224243-3461-4b43-88ee-e6ba8e48754a
+  - message:51ad03f3-5202-4837-ad57-a2c74fb3e91d
+  - message:assistant-msg-01a28ce3-0145-7950-8b43-d5d15d769ae8
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the 30 days after install, every KDP title is classified before upload, no journal puzzle fill-in or logbook title is submitted as a Kindle ebook, reading books are submitted as ebooks only after the format check, and zero new BLOCKED ebook rejections arise for ineligible formats.
+    success_criterion: In the 30 days after install, every KDP title is classified before upload, no journal puzzle fill-in or logbook title is submitted as a Kindle ebook, reading books are submitted as ebooks only after the format check, zero new BLOCKED ebook rejections arise for ineligible formats, every new cover differs visibly from the recent catalogue titles in colour, mood, or focal image with the title readable at thumbnail size, and every cover explanation the user asks for gives full points instead of one sentence, and every KDP promotion plan names only channels whose actual audience language and market match the book, with zero local Indonesian Pages proposed for an English global title or global channels proposed for a local title.
     window_days: 30
   needs_review: false
-  rationale: Three Kindle ebook submissions were BLOCKED on 9 Dec 2026 for Grandma Tell Me Your Story (01a25949) and Healing After Losing Your Dog (00ab61e6) with a generic reason (4b125a35), repeating the Bible Words Scribe puzzle ebook block where puzzles and fill-ins fit fixed layout print replica rather than Kindle format and journals and puzzles belong on paperback only (01a2594a, 01a25a04). Reading books do fit ebook and Kindle Unlimited, shown by The Second Act (01a25a02) and the Front Porch Years ebook rebuild (46cfaf0d). The lesson was already recorded after 1 Dec yet repeated on 9 Dec, and skill search found produksi_kdp covering production and paperback limits with no ebook eligibility check, so a distinct pre-upload classification gate addresses the mechanism that memory alone did not stop.
-  review_after: 2027-01-09T03:18:47.980010+00:00
-  reviewed_at: 2026-12-10T03:18:47.980010+00:00
-  run_id: sirun_5cc1205789df4d59bfebae90726e7472
+  rationale: Three Kindle ebook submissions were BLOCKED on 9 Dec 2026 for Grandma Tell Me Your Story (01a25949) and Healing After Losing Your Dog (00ab61e6) with a generic reason (4b125a35), repeating the Bible Words Scribe puzzle ebook block where puzzles and fill-ins fit fixed layout print replica rather than Kindle format and journals and puzzles belong on paperback only (01a2594a, 01a25a04). Reading books do fit ebook and Kindle Unlimited, shown by The Second Act (01a25a02) and the Front Porch Years ebook rebuild (46cfaf0d). The lesson was already recorded after 1 Dec yet repeated on 9 Dec, and skill search found produksi_kdp covering production and paperback limits with no ebook eligibility check, so a distinct pre-upload classification gate addresses the mechanism that memory alone did not stop. Update 18 Dec 2026. The user rejected a monotonous cover, said the cover is the first thing seen on a book, and twice corrected a one sentence cover explanation before accepting the full pointed one (bcb81050, 7dcea828, dfe20e3d, 6a8118dc, 8e21422e, 86d8074a, 094dfe83), so this gate gains a cover differentiation and explanation section in its existing pre-upload home. The unmanaged produksi_kdp skill covers production and a page count cover formula rather than catalogue level differentiation. Update 20 Dec 2026. A KDP promotion plan listed local Indonesian Pages for an English global book and the user corrected that those Pages are local (bc224243, 51ad03f3), after which the plan was struck back to global channels only (assistant-msg-01a28ce3-0145-7950-8b43-d5d15d769ae8). This gate gains an audience matched promotion section in its existing KDP home.
+  review_after: '2027-01-19T08:03:00+00:00'
+  reviewed_at: '2026-12-20T08:03:00+00:00'
+  run_id: sirun_1797754256126

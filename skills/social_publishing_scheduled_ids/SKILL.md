@@ -90,6 +90,18 @@
 
 - Report twin accounts as clean only after the aired list comparison shows no remaining duplicate, and otherwise report the named duplicates and the cleaning queue as the open blocker.
 
+## Verify the native schedule slot by slot
+
+- Treat a complete content queue as unproven until each slot shows in the platform native planner, because a finished content list and a native schedule are different states.
+
+- Record each slot as native scheduled, unmarked, or uncertain with its date and time, and count and date the unmarked slots before you report a queue complete.
+
+- Check the nearest slot first, above all a slot that airs before the next PC window or depends on a connector route that is currently disconnected, and queue its rescue as the first action of the next valid window.
+
+- Verify daily airing when a public post has promised followers a daily rhythm, and repair a missed slot the same day instead of letting the rhythm gap silently.
+
+- Split a native scheduling backlog across the remaining PC days instead of blasting it in one day, and confirm each newly scheduled slot by read back in the native planner.
+
 ## Available connectors
 
 - [Facebook](/opt/hatch/connectors/facebook_cli/CONNECTOR.md) for Page drafts, posts, Reels, scheduling, rescheduling, and cancelling a schedule by post identifier.

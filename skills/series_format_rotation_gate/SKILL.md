@@ -1,0 +1,47 @@
+# Series Format Rotation Gate
+
+## Split the series one question per part
+
+- Give each part one question and one problem to solution arc, and split a bundle of topics into separate parts so the series keeps its material instead of spending it in one video.
+
+- Mine the questions from real audience posts and comments across the whole subject, not only the signature topic the account is known for.
+
+- Rank the mined questions by impact score before production, and keep the ranked remainder as a bank for later parts.
+
+- Check the finished part against the one question rule and rework any part that drifts into a second topic before you show it.
+
+## Keep the method behind the scenes
+
+- Use a research method such as 5W1H to dissect the problem while you research and write, and keep it off the screen.
+
+- Never display the method as labelled cards or questions in order, because the viewer came for the story and the labels make the format stiff and monotonous.
+
+- Let the part flow as hook, symptom, visible cause, solution, and a closing comment question, with the method shaping the script underneath.
+
+## Rotate the hook and the format
+
+- Rotate the entry angle of each part through the method angles, such as what happens, why, when it turns dangerous, where it is felt, who it hits, and how to check it.
+
+- Never give two consecutive parts the same hook angle, and record the angle used for each part in the series bank so the next part starts from a different door.
+
+- Vary the visual format when the current one reads as monotonous, with moving graphic illustration, faster cuts, varied zoom and pan, and changing on screen text instead of a still slideshow at a flat tempo.
+
+- Compare each new part against the recent parts in the same series before you approve it, and change the hook angle, colour, mood, or focal visual when it reads as the same template with a new title.
+
+## Deliver the file itself
+
+- Attach the actual video or document file in the same message that reports it ready, instead of naming its folder and making the user ask where it is.
+
+- State the part number, its one question, its hook angle, and its impact score in that message, and say plainly whether it is uploaded, scheduled, or waiting for the user verdict.
+
+## Available connectors
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Alternatives for better results
+
+- Produce one revised example part in the corrected format and get the user verdict on it before you re-render the whole bank in that format.
+
+- Keep one series format note with the hook angle record and the ranked question bank, so a later session continues the rotation instead of restarting the template.

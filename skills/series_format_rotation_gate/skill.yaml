@@ -1,0 +1,29 @@
+name: series_format_rotation_gate
+title: Series Format Rotation Gate
+description: Split a content series into one question per part, keep the research method behind the scenes, and rotate the hook angle each part so the series never reads as one monotonous template.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:42876e66-7d47-4efc-831c-57b378fdb7ab
+  - message:e33a7a0b-4331-4891-8299-d7350951a721
+  - message:6fef76a3-8565-49c0-b047-496d297d4507
+  - message:c5fb05e7-b0c8-4e5b-b785-9b445b3268fd
+  - message:839e4734-57e9-40d5-adea-12342ab8792a
+  - message:0dc04284-db7d-4dc7-bc2b-cb020683e433
+  - message:8ba512be-e0ee-4b7b-bc89-280dd49dbef5
+  - message:b85c29e0-21fa-4f66-8cf5-a1fcff88d382
+  - message:3846e7a4-0bac-4424-a5ad-570537452213
+  - message:9e008fa4-3b58-4142-ae90-417e568b0abd
+  - message:d66dae46-fc76-4107-9c19-6c8f56d187ee
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every series part carries one question with a problem to solution arc and no bundled topics, zero parts display the research method as labelled cards, no two consecutive parts share the same hook angle, every part records its hook angle and impact score in the series bank, and every finished video is attached as the file itself in the message that reports it ready.
+    window_days: 30
+  needs_review: false
+  rationale: On 20 Dec 2026 the user called a product video monotonous (42876e66), asked where the finished videos were after being told their folder (e33a7a0b), then corrected a new automotive series four times in about half an hour. The tips missed because they stayed on the signature topic instead of the whole subject ranked by score (6fef76a3, c5fb05e7), five topics were bundled into one video instead of one question per part with material kept for later parts (839e4734, 0dc04284, 8ba512be), and the 5W1H method was displayed as labelled questions until the user corrected that it is only the method and not the template, with its angles rotated so hooks do not go monotonous (b85c29e0, 3846e7a4, 9e008fa4, d66dae46). This repeats the monotonous cover correction from 18 Dec in a series format with no existing home, because skill search found only unmanaged hook and script skills that cover single scripts rather than series splitting, method display, or hook rotation across parts, so a distinct managed gate is the correct home despite raising the active managed count to twelve.
+  review_after: '2027-01-19T08:03:00+00:00'
+  reviewed_at: '2026-12-20T08:03:00+00:00'
+  run_id: sirun_1797754256126

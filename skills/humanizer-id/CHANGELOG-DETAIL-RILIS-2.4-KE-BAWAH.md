@@ -1,0 +1,110 @@
+# Changelog — Detail Rilis 2.4.6 ke Bawah (arsip)
+
+Arsip verbatim rincian yang diringkas di `CHANGELOG.md`, dari 2.4.6 (2026-11-17) turun ke masa sebelum 2.0.0. Buka berkas ini bila perlu menelusuri pasangan kata per kaidah, keputusan tidak-mengaktifkan, koreksi kontradiksi, atau sitasi halaman sumber pada rilis lama. Angka kaidah/glosarium/sub-skill di tiap entri adalah angka pada saat itu dan sudah dilampaui rilis berikutnya; angka terkini ada di `CHANGELOG.md`.
+
+Satu keputusan di arsip ini sudah berubah: `lembab`→`lembap` dan `hisap`→`isap`, yang pada 2.4.6 dicatat tidak diaktifkan, diaktifkan pada siklus 66–68 (lihat `CHANGELOG-DETAIL-BELUM-DIRILIS.md`).
+
+## [2.4.6] - 2026-11-17
+
+### 655 kaidah
+
+Mustakim, *Bentuk dan Pilihan Kata: Seri Penyuluhan Bahasa Indonesia* (Badan Pengembangan
+Bahasa dan Perbukuan, 2019), subbab 3.3 c-h (hlm. 76-82):
+
+- `TMS-029` - adjektiva pembanding (`lebih`/`kurang` + adjektiva) diikuti `dari`, seharusnya
+  `daripada`. Kalimat (50) dan (51) buku dipakai sebagai pasangan salah-benar.
+- Pemerluasan regex kaidah lama, tanpa entri baru:
+  - `BPK-006` - tambah `berasal`, `terbentuk`, `tersusun` (asal/sumber bahan).
+  - `BPK-007` - tambah bentuk label `Jam: 09.00`.
+  - `BPK-008` - tambah nomina predikat `benda`, `alat`, sehingga kalimat (54)
+    "Logam yaitu suatu benda ..." tertangkap.
+  - `BPK-009` - tambah jabatan `camat`, `lurah`, `hakim`, `jaksa`, `sekretaris`, `duta`.
+
+Referensi baru: `references/mustakim-2019-bentuk-pilihan-kata-mantan-bekas-dari-daripada.md`
+(kutipan verbatim hlm. 76-82 + catatan `[telaah]` untuk kalimat (52), (53), (57), (58) yang
+sengaja belum dipola).
+
+Perbaikan proses: tiga blok matcher duplikat untuk `BPK-007/008/009` ditemukan dan dihapus -
+kaidah itu sudah punya matcher di indeks 68-70 yang tidak menyebut ID pada komentarnya,
+sehingga `grep` atas ID memberi kesan "tanpa matcher". Jumlah aturan `CUSTOM_RULES` kembali
+313 -> 310, dan seluruh perilaku baru dicapai lewat pemerluasan regex lama.
+
+### Ditambahkan
+- **Lima entri kaidah Buku Praktis Bahasa Indonesia (Badan Bahasa)** — `BPBI-001` (17 pasang: erobik→aerobik, akountan→akuntan, arkhais→arkais, gladi→geladi, hirarki→hierarki, karir→karier, kuatir→khawatir, konggres→kongres, kurve→kurva, nahkoda→nakhoda, perangko→prangko, setasiun→stasiun, sahdu→syahdu, trampil→terampil, trotoir→trotoar, wakap→wakaf, wassalam→wasalam) dan `BPBI-002` (12 pasang: antri→antre, atlit→atlet, ajimat→azimat, faksimil→faksimile, filem→film, ijin→izin, joang→juang, khabar→kabar, kangker→kanker, kongkrit→konkret, tentram→tenteram, jiarah→ziarah) dari BPBI1/Kata; `BPBI-003` (`karenanya`/`makanya` → *oleh karena itu*/*oleh sebab itu*/*jadi*) dari BPBI1/Kalimat; `BPBI-004` (8 pasang: dekret→dekrit, azas→asas, hutang→utang, maghrib→magrib, atmosfir→atmosfer, eksim→eksem, apotik→apotek, kridit→kredit) dari BPBI2/1-30 & 31-60; `BPBI-005` (`contohnya seperti`/`umpamanya seperti` sebagai pleonasme) dari BPBI2/61-90; `BPBI-006` (`dilola`→`dikelola`, `sanjak`→`sajak`) dari BPBI1/Lain-lain & Sastra. `BPBI-007` (`pirsawan`->`pemirsa`, `debet`->`debit`, `voucher`->`voucer`) dari BPBI2 bagian 1-90. Total entri **618 -> 625**. Ditambah dua entri dari *Taktis Menyunting: Panduan Menyunting Naskah* (BRIN, 2019): `TMS-001` (16 pasang ejaan serapan: frustasi, negoisasi, interprestasi, konkrit, komoditi, horisontal, infantri, marjin, dirijen, otobiografi, pondasi, birahi, minimun, orisinil, quantum, malpraktik) dan `TMS-002` (14 bentuk tidak baku: telanjur, perduli, autodidak, trend, goncang, inagurasi, rubuh, contek, nampak, juridis, qori', propemerintah, cindera mata, cenderamata) dari Tabel 5.1 dan 5.16 buku tersebut, sehingga total entri **625 -> 627**. Ditambah `TBI-001` dari Winarti dkk., *Kesalahan Berbahasa Indonesia dalam Terbitan Ilmiah Perguruan Tinggi di Kalimantan Timur* (Pusat Bahasa, 2009): 10 bentuk keliru pada artikel jurnal ilmiah (propesional, kerampilan, ketrampilan, mengkomunikasikan, mendiskritkan, tehnologi, mengasilkan, prosentasi, nampaknya, tergantung dari) beserta halaman penilaian penulisnya, sehingga total menjadi **628**. Ditambah `TMS-003` dan `TMS-004` dari *Taktis Menyunting* (BRIN, 2019), Tabel 5.18 (hlm. 115) dan Tabel 5.20 (hlm. 117): 6 bentuk terikat yang dipisah spasi (antar golongan, multi lateral, purna wirawan, nara hubung, pra jabatan, sapta krida) dan 13 gabungan kata padu yang dipisah (acap kali, sedia kala, kaca mata, karya wisata, kasat mata, suka cita, kosa kata, syah bandar, mata hari, olah raga, peri bahasa, duka cita, puspa warna), sehingga total menjadi **630**. Ditambah `TMS-005` dan `TMS-006` dari *Taktis Menyunting* (BRIN, 2019), Tabel 5.6 (hlm. 102-103) dan Tabel 5.8 (hlm. 105-106): 14 bentuk lewah yang belum berkaidah (sangat sempurna sekali, sangat jauh sekali, banyak buku-buku, beberapa pendapat-pendapat, melakukan penangkapan, melakukan pembinaan, melakukan perubahan, menyatakan pendapat, menggabungkan menjadi satu, saling salip-menyalip, menanyakan pertanyaan, berencana akan, maka daripada itu, maju ke depan) dan 3 ungkapan idiomatik berpreposisi keliru (berdasarkan atas, bergantung kepada, terjadi atas), sehingga total menjadi **632**. Ditambah `TMS-007` (partikel pun yang wajib serangkai: ada pun, jika pun, andai pun, kalau pun, atau pun, kendati pun, sungguh pun, bagaimana pun, walau pun, biar pun, meski pun, sementang pun, dari Tabel 5.21 hlm. 119) dan `TMS-008` (angka berakhiran -an wajib bertanda hubung: tahun 1980an, Rp2.000an, dari Tabel 5.23 hlm. 122), sehingga total menjadi **634**. Ditambah empat kaidah tanda baca dari *Taktis Menyunting* (BRIN, 2019, hlm. 123-126): `TMS-009` spasi keliru pada tanda baca, `TMS-010` koma dan tanda tanya kalimat langsung yang jatuh di luar tanda petik, `TMS-011` elipsis tanpa spasi, dan `TMS-012` tanda hubung yang dipakai untuk rentang waktu alih-alih tanda pisah en dash, sehingga total menjadi **638**. Ditambah `TMS-013` (konjungsi korelatif yang memakai `tapi juga` alih-alih `tetapi juga` atau `melainkan juga`, Tabel 5.29 hlm. 128-129) dan `TMS-014` (kalimat tidak sepadan: subjek didahului preposisi pada pola `kepada`/`bagi` + `diharap(k)an`/`diminta`, Tabel 5.32 hlm. 130), sehingga total menjadi **640**. Ditambah `TMS-015` (`media masa` -> `media massa`, `nara blog` -> `narablog`; Zaim, 2018) dan `TMS-016` (`impelementasi`, `pelaksaan`, `instrument penelitian`; Sihombing dkk., 2024), sehingga total menjadi **642**. Ditambah `TMS-017` (kata depan `di` serangkai dengan nomina: `dimasa`, `diinternet`), `TMS-018` (imbuhan terpecah spasi: `memudah kan`, `menumbuh kembangkan`, `men translasi`), dan `TMS-019` (nama bahasa berhuruf kecil: `bahasa inggris`), ketiganya dari Kemas Ferri Rahman, *Komunikasi Perusahaan Melalui Tulisan* (BRIN, 2022, hlm. 34-35), sehingga total menjadi **645**. Ditambah `TMS-020` (gabungan kata bentuk bebas keliru diserangkai: `sumberdaya`, `tatausaha`, `jurutulis`, `serahterima`) dan `TMS-021` (unsur terikat keliru dipisah: `non migas`, `antar daerah`, `purna jual`, `pra sejarah`, `sub sistem`), keduanya dari Mustakim, *Bahasa Indonesia untuk Aparatur Pemerintah* (Badan Bahasa, 2016, hlm. 12-13), sehingga total menjadi **647**. Referensi: `references/bp2-2016-aparatur-pemerintah-gabungan-kata.md`. Ditambah lima kaidah surat dinas dari buku yang sama (hlm. 57-60): `TMS-022` (Kepada Yth. tanpa kata kepada), `TMS-023` (singkatan Jl./Jln./Telp./Tip.), `TMS-024` (format tanggal surat), `TMS-025` (jumlah lampiran), dan `TMS-026` (nomor surat diakhiri titik atau titik-hubung), sehingga total menjadi **652**. Referensi: `references/bp2-2016-aparatur-pemerintah-surat-dinas.md`. Dari bagian penutup surat dan Bab IV buku yang sama ditambah `TMS-027` (NIP berkapitalisasi campur atau berangka berspasi) dan `TMS-028` (pihak pemberi tembusan didahului Yth. atau diikuti *sebagai laporan*) menjadi **654**; `BPK-007` (*jam* alih-alih *pukul*) ternyata sudah bermesin — kesan "tanpa matcher" muncul karena blok lamanya tidak menyebut ID kaidah pada komentarnya — sehingga yang dilakukan adalah menambah bentuk label `Jam: 09.00` pada regex lama; dan `NIP` dikeluarkan dari pola `MBI-004` karena NIP pada blok tanda tangan surat resmi bukan data responden. Referensi: `references/bp2-2016-aparatur-pemerintah-penutup-surat-dan-laporan.md`. Referensi: `references/zaim-2018-serapan-ti-dan-sihombing-2024-diksi.md`. Referensi: `references/taktis-menyunting-brin-konjungsi-kalimat.md`. Referensi: `references/taktis-menyunting-brin-tanda-baca.md`. Referensi: `references/taktis-menyunting-brin-partikel-pun-angka.md`. Referensi: `references/taktis-menyunting-brin-lewah-idiomatik.md`. Referensi: `references/taktis-menyunting-brin-bentuk-terikat-gabungan-kata.md`. Referensi verbatim: `references/kesalahan-berbahasa-terbitan-ilmiah-kaltim-leksikal.md`; metadata referensi lama (2005, 170 hlm) dikoreksi menjadi cetakan 2009, xvi + 156 hlm. Referensi verbatim: `references/taktis-menyunting-brin-ejaan-kata.md`.
+- **Matcher `BPBI-001`–`BPBI-005`** di `humanizer_id/matchers.py` — case-insensitive, `` word boundary; uji positif/negatif lolos tanpa false positive.
+- **Ekstrak referensi verbatim + sitasi**: `references/bpbi-1-kata-badan-bahasa.md`, `references/bpbi-1-kalimat-badan-bahasa.md`, `references/bpbi-1-tanya-kebahasaan-badan-bahasa.md`, `references/bpbi-2-tanya-jawab-badan-bahasa.md`, `references/bpbi-1-lain-lain-badan-bahasa.md`, `references/bpbi-2-1-90-badan-bahasa.md`, `references/bpbi-1-sastra-badan-bahasa.md` (id.wikisource.org, domain publik UU No. 28/2014).
+
+### Diperbaiki
+- **Kontradiksi `CX11-002`**: entri sempat menyarankan `namun demikian` sebagai bentuk benar, padahal Buku Praktis 1 (`namun demikian` = *tetapi demikian* yang janggal) dan `PT-001` menyatakan salah. Saran diganti menjadi `meskipun demikian` / `(cukup 'namun')`.
+- **`PT-001`** diperkaya sitasi Buku Praktis Bahasa Indonesia 1 sebagai sumber kedua.
+
+### Dipertahankan
+- `baud→baut`, `sutra→sutera`, `lembab→lembap` tercantum di buku namun **tidak diaktifkan** — `baud` sah sebagai satuan laju data, `sutra` sah dalam konteks akademik/keagamaan, `lembab` lazim dipakai (menunggu telaah semantik).
+- `hisap→isap` dan `himbau→imbau` **tidak diaktifkan** — kontroversial dalam pemakaian modern.
+- `mengetrapkan→menerapkan` dan `mengenyampingkan→mengesampingkan` dari BPBI1/Lain-lain **tidak diduplikasi** — sudah aktif di BPK-012 dan KRF-001.
+- Pembahasan "majas vs gaya bahasa" (BPBI1/Sastra) hanya telaah terminologis — tidak dijadikan matcher.
+- Pasangan BPBI2 **tidak diaktifkan**: `relawan->sukarelawan` (sumber merujuk KBBI 1996; KBBI V sudah memuat `relawan`), `para hadirin` (BPBI2 menilai tidak mubazir), `kurban/korban` (beda makna), `elit/elite` + `bonafid/bonafide` + `faksimil/faksimile` (pelafalan, false-positive tinggi).
+
+## [2.4.5] — 2026-11-17
+
+### Diperbaiki
+- **Demote 6 kaidah sufiks asing ke `[telaah]`** (`TII-010`..`TII-014`, `TII-016`): pola *-ization, -logy, -ity, -ism, hyper-/poly-* rawan salah tangkap pada kata Indonesia (mis. *Laboratorium*), jadi dijadikan rujukan telaah, bukan aturan aktif.
+- **Matcher `TII-015` lambang satuan salah kapital** — case-sensitive, menangkap *5 Newton*, *3 Kg*, *10 KM* tanpa salah tangkap lambang SI baku *N, J, W, kg, km, MB, GB*.
+- **Konsol Windows UTF-8** — `main()` memaksa `stdout/stderr` ber-encoding UTF-8 agar panah/simbol laporan tidak membuat audit gagal di tengah jalan.
+- Hapus `CUSTOM_RULES` mati milik kaidah yang di-demote.
+
+### Diubah
+- **`references/pupi-2004-kepmendiknas146.md`** — tulis ulang ekstrak verbatim.
+- Blok `BW` sub-skill `ejaan-morfologi` kini 19 entri (menambah `TII-010`..`TII-016` sebagai butir 13–19).
+- Angka kaidah terhitung ulang: **611 → 618** (582 aktif + 36 telaah).
+
+## [2.4.4] — 2026-11-17
+
+### Ditambahkan
+- **12 kaidah penyerapan istilah dari PUPI** (Kepmendiknas 146/U/2004): `PUPI-002`..`PUPI-009` untuk bentuk serapan leksikal (*frekwensi, subyektif, propinsi, komplek, jaman, kaedah, managemen, ekstrim*) dan `PUPI-010`..`PUPI-013` untuk bentuk terikat (*pra-, ekstra-, anti-, multi-*).
+- **`references/pupi-2004-kepmendiknas146.md`** — ekstrak verbatim 1.322 baris (Bab I–IV) termasuk tabel penyesuaian ejaan prefiks dan sufiks.
+- **Blok `BW`** pada sub-skill `ejaan-morfologi` berisi 12 entri Pola → Perbaikan → Sebab plus tabel rujukan serapan sufiks/prefiks.
+
+### Diperbaiki
+- Blok `BV2` sub-skill `ejaan-morfologi`: butir 4–7 sebelumnya kehilangan **Perbaikan/Sebab** karena penggabungan baris.
+
+### Catatan rilis
+- Versi 2.4.1–2.4.3 tidak tercatat terpisah di berkas ini; ketiganya berisi integrasi EYD V, EYD 1987, dan PUEBI 2015 (kaidah `EYD-058`..`EYD-064`).
+
+## [2.4.0] — 2026-11-17
+
+### Ditambahkan
+- **Installer `humanizer-id install`** — menyalin `SKILL.md`, `skills/`, `scripts/`, `humanizer_id/`, dan `data/` ke folder agen AI (Hermes Agent, Claude Code, Google Antigravity) secara otomatis. Deteksi target otomatis; `--target` memilih satu, `--with-references` menyertakan `references/`.
+- **Test konsistensi versi** — pytest yang memastikan `pyproject.toml`, `__init__.py`, `SKILL.md` induk, 5 sub-skill, dan `uv.lock` selalu seversi.
+
+## [2.3.1] — 2026-11-17
+
+### Diperbaiki
+- Deskripsi paket (README) di PyPI dan rujukan eksternal yang tidak relevan dihapus.
+- 75 blok sub-skill dinormalisasi ke format entri **Pola → Perbaikan → Sebab** dengan sitasi halaman.
+
+## [2.3.0] — 2026-11-17
+
+### Ditambahkan
+- **Mode AFTER — audit bernomor** (`--report`): temuan bernomor `humanizer/audit-NNN-YYYY-MM-DD.md` tanpa menyunting naskah; eksekusi hanya nomor yang disetujui.
+- Generator laporan markdown `humanizer_id/report.py` dengan prioritas HIGH/MEDIUM/LOW.
+
+## [2.2.0] — 2026-11-16
+
+### Ditambahkan
+- **Delivery Gate** PASS/FAIL dan Checklist Editorial pada `SKILL.md`.
+- Konvensi entri kaidah Pola → Perbaikan → Sebab.
+
+## [2.1.0] — 2026-11-16
+
+### Diubah
+- `SKILL.md` monolitik (~113 KB) dipecah menjadi induk ~195 baris + 5 sub-skill on-demand (ejaan-morfologi, sintaksis, diksi-istilah, wacana-retorika, naskah-resmi).
+
+## [2.0.0] — 2026-11-15
+
+### Ditambahkan
+- 592 kaidah preskriptif total (integrasi pedoman jurnal Dikbud, surat-menyurat Pusat Bahasa, modul jurnalistik).
+
+## Sebelum 2.0.0
+
+Riwayat v1.x (mesin audit deterministik, autofix, glosarium lintas bidang) tersedia di [Releases](https://github.com/apissaj/humanizer-id/releases).

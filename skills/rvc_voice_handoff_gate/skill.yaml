@@ -1,0 +1,34 @@
+name: rvc_voice_handoff_gate
+title: RVC Voice Handoff Gate
+description: Verify RVC training material and hand over a reproducible voice pack with settings, source voice guidance, and a reference sample so another agent can match the approved conversion.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:a0667d15-d885-41ed-b3db-d0fb39dad818
+  - message:93e7d2cc-9a53-4965-9966-0ca4535d5936
+  - message:8734fd05-8c1c-4165-b785-9c2c28d65d21
+  - message:a74c380a-8950-486f-9262-e3817e8fbdb5
+  - message:assistant-msg-01a28755-1a45-78c6-8661-932288838419
+  - message:2f458d81-ab3b-445d-b423-f92476a2a4e7
+  - message:80ea3725-cdc3-4102-be05-8ee6233536de
+  - message:fd917aec-d465-488b-900d-a95c4928e78c
+  - message:c8c5d713-75f6-4a2e-b524-c85f922d72d2
+  - message:3db66548-8bfa-45b5-9477-77664c3a96f2
+  - message:6a88d5c8-de1b-41f3-ac61-06aa23ad27c0
+  - message:7f2fe836-702e-4a26-9f93-97affd5cec67
+  - message:888c7b71-b285-45bb-980e-88a6a791af18
+  - message:55d38003-8f62-4ae6-b173-67931e94c4f1
+  - message:68fac33e-6ab8-483d-a3bc-3943b4e0a9fc
+  - message:6950d373-41cc-4a97-ae30-6e00048c34ae
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every RVC training run records the verified identity, unique file count, and usable duration of its material before training, zero handoffs consist of model and index files alone, every handoff pack carries the exact conversion settings, source voice guidance, runtime needs, and a reference sample, every narration request on a user sent video offers the voice choices and waits for the pick before production, and zero downstream series start before the user judges the voice likeness close enough.
+    window_days: 30
+  needs_review: false
+  rationale: On 18 Dec 2026 the user asked five times in about ten minutes what another agent must prepare so model and index files reproduce the same voice, after being told the two files alone were enough, and reported other agents could not match the result (a0667d15, 93e7d2cc, 8734fd05, a74c380a, assistant-msg-01a28755-1a45-78c6-8661-932288838419). The same day a conversion did not match the sent voice and the user corrected that the training examples were ordinary mp3 voice, then asked about duplicate files in the next training set (2f458d81, 80ea3725, fd917aec, c8c5d713, 3db66548). He held a storytelling series until likeness improves (6a88d5c8, 7f2fe836), ordered voice choices offered before every narration on a video he sends (888c7b71), and corrected a stiff formal dialect script and its placement against the picture (55d38003, 68fac33e, 6950d373). Skill search found no RVC training or handoff skill, only spoken audio and podcast skills, so a distinct managed gate owns material verification, the handoff pack, and the narration choices. It replaces the retired Clippo skill in the managed count.
+  review_after: '2027-01-17T22:03:00+00:00'
+  reviewed_at: '2026-12-18T22:03:00+00:00'
+  run_id: sirun_1797636168980

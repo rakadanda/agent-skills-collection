@@ -46,6 +46,8 @@
 
 - Close every tab you opened as soon as you finish with it, and do not touch tabs you did not open.
 
+- Delete the Muse tab group for that task when the work is done, and write that order explicitly into every PC browser brief instead of relying on the standing rule alone, because empty groups pile up in the user Chrome.
+
 ## Prioritise the PC window and stop on time
 
 - Sort the PC queue by deadline at the start of the window before you start the first task, and work the earliest deadline first.

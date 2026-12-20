@@ -1,4 +1,4 @@
-# KDP Ebook Eligibility Gate
+# KDP Format, Cover and Promotion Gate
 
 ## Classify the book before you choose a format
 
@@ -24,6 +24,14 @@
 
 - Leave a blocked ebook title as paperback and do not resubmit the same fixed layout file as an ebook.
 
+## Make the cover earn the first click
+
+- Compare the new cover against the recent titles in the same catalogue before you approve it, and change the colour, mood, or focal image when it reads as the same template with a new title.
+
+- Check the cover at thumbnail size and keep the title readable in about one second, with one clear focal point instead of competing details.
+
+- Explain a cover choice in full points when the user asks what makes it good, covering colour contrast, focal image, title size, mood, and difference from the recent titles, instead of answering in one sentence.
+
 ## Verify before upload
 
 - Compare the chosen format with the classification and fix any mismatch before you hand the upload steps to the user.
@@ -45,6 +53,16 @@
 - Report a journal or puzzle title as paperback only and name the next upload step for that format.
 
 - Keep the classification note with the title files so the next title in the same series starts from the same check.
+
+## Promote only where the audience matches
+
+- Check the language and market of the book against the actual followers of each channel before you propose that channel for promotion.
+
+- Keep an English global title on global channels such as Pinterest, a matching English Page, foreign reader groups, and X, and keep a local title on local channels.
+
+- Never propose a local Indonesian Page for an English global book, or a global channel for a local product, because the followers there are not the buyers for that book.
+
+- Strike a mismatched channel from the plan at once when the user corrects the audience, and restate the remaining matched channels so the wrong surface does not return in the next plan.
 
 ## Available connectors
 

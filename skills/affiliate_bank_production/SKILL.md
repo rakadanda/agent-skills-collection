@@ -44,7 +44,9 @@
 
 - Apply the `ai_label_prepublish_gate` check in the platform upload flow for every bank video, and verify the native label on read back before you count the video as posted.
 
-- Place the verified affiliate link as the first Page comment right after publishing using the `social_publishing_scheduled_ids` placement rule, read it back as the Page, and recheck every group crosspost for the link.
+- Schedule a day batch apart at spaced times even when the videos go to different Pages, and never publish the whole batch at once, because a simultaneous blast reads as spam.
+
+- Place the verified affiliate link as the first Page comment only after its own video has aired at its scheduled time, using the `social_publishing_scheduled_ids` placement rule, read it back as the Page, and recheck every group crosspost for the link before you count that video complete.
 
 - Hold any video that fails a fidelity, technical, label, or link check from posting, and record the failure reason in the bank log instead of counting it as produced stock.
 
