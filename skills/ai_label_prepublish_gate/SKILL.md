@@ -16,6 +16,10 @@
 
 - Turn the label on and confirm the control stays on after you attach the media.
 
+- Set the schedule time before you touch caption or hashtag suggestions, and confirm the final button offers scheduling rather than immediate sharing before any click near it, because dismissing a suggestion can hit the share control and publish an unlabelled post at once.
+
+- Delete an accidentally published unlabelled post at once, verify it is gone from the profile, and rebuild it through the labelled scheduled route instead of leaving it live while you prepare the replacement.
+
 - Stop the schedule and report the blocker when the route you use has no label control.
 
 - Use the facebook.com Reel creator route for Facebook Reels when Business Suite shows no AI label control.

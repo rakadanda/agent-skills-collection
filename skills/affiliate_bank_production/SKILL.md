@@ -32,6 +32,10 @@
 
 - Return to the Shopee main page and pause briefly like a human visitor when the offer page shows a traffic verification, then retry the same product instead of switching to a web research link or a direct product page link.
 
+- Open the offer list or the exact product detail address directly after a full human pause when clicks inside the verification page retrigger it, because a direct address can load the list and detail for reading while category, search, pagination, and create link clicks may still trigger verification.
+
+- Make one create link attempt per product after that pause, and stop on a fresh verification page instead of clicking through it repeatedly, because repeated action clicks keep the block alive and burn the PC window.
+
 - Stop retrying after repeated traffic blocks on the same product and report the blocker once with the product title, instead of asking the user for links one product at a time.
 
 - Accept a link harvest the user supplies as the link source for that batch, verify each link against its product title, and record which products still have no link.
@@ -40,9 +44,17 @@
 
 ## Produce and gate each bank video
 
+- Turn the product image into a storyboard in ChatGPT first, then let Flow connect the storyboard scenes into the video, and never prompt Flow directly without that storyboard step.
+
+- Write the listing image details exactly into the storyboard brief when the browser cannot upload the product image to ChatGPT or Flow, report that substitution in the batch report, and apply stricter visual QC because a written description drifts more than the real photo.
+
+- Apply a mid batch production correction to the videos not yet generated and keep finished QC passed videos as they are unless the user orders a remake, so a correction does not waste the daily generation allowance on work already done.
+
 - Carry the source checklist and the locked material details into the generation brief, and apply the `product_photo_source_fidelity` check to the finished video before you post it.
 
 - Apply the `ai_label_prepublish_gate` check in the platform upload flow for every bank video, and verify the native label on read back before you count the video as posted.
+
+- Check the paid partnership control in the same composer before you schedule an affiliate Reel, because the native Reel composer can carry the AI label without a paid partnership option while another route can lack the AI label, and hold the video from scheduling until a route carries both labels or the user orders it scheduled anyway, reporting a missing label plainly instead of counting that video complete.
 
 - Schedule a day batch apart at spaced times even when the videos go to different Pages, and never publish the whole batch at once, because a simultaneous blast reads as spam.
 
