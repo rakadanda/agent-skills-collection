@@ -1,0 +1,30 @@
+name: roblox_vehicle_prototype
+title: Roblox Vehicle Prototype Playtest
+description: Build and tune a Roblox Studio vehicle prototype with the user playtesting hands-on, checking obstacle geometry, wheel axles, and drive forces before tuning speed or weight.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:6a8ba442-a4d2-4d49-b78b-f6feaebfbc47
+  - message:19de2b0b-75eb-4dbd-942d-d2f52295f3cf
+  - message:d4742a51-fd94-4cc8-9f5f-7860e64039e9
+  - message:db4c9025-4ab8-493e-ab83-0064380d3665
+  - message:9e7fda9d-061a-4e02-afc2-2ecfe20578d6
+  - message:8d99c57e-6689-45ca-a1d9-057deb4ee002
+  - message:653cd169-6cfb-4d91-951c-b03d465c19c9
+  - message:12a21a5d-9ed2-4202-a30e-c2ec6e90825e
+  - message:ca030f18-1699-4b8d-b3d6-1ed368c01351
+  - message:assistant-msg-e60e3948-5608-7b3a-8da2-97d76377cf5f
+  - message:3bed4a12-792f-46a6-9435-28415dde91ac
+  - /home/hatch/workspace/roblox-mobil-vs-polisi-tidur/README.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every Roblox vehicle playtest session names each version with its exact values so a revert takes one word, zero sessions run more than two weight or speed reversals between flipping and failing to climb without a geometry, axle, and drive force diagnosis, every untested replacement is reported untested and never published over the last playable version before its Play verdict, and coins, upgrades, and monetisation are added only after the vehicle drives well over the full obstacle set.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 21 Dec 2026 the user reopened the Roblox vehicle over speed bumps prototype hands-on in Studio. The drive key did not respond in the first vehicle script (6a8ba442), then the car flipped on the first bump (19de2b0b, d4742a51), felt too heavy and would not climb after weighting (db4c9025, 9e7fda9d, 653cd169), and the session cycled through speed, weight, density, and bump height changes with the user twice ordering a revert to an earlier named setting (8d99c57e, 12a21a5d) before settling on the second setting (ca030f18). Only after the session did the diagnosis land on the root causes, square bumps acting as a wall, wheel cylinders turned from the true axle, and a drive force with no climb component, with an untested one file v3 prepared and held from publishing (assistant-msg-e60e3948, README in the project folder). Skill search found no Roblox or vehicle physics playtest skill, only engine selection and Three.js files that do not cover Studio hands-on tuning, so a distinct managed skill owns the geometry before numbers gate, the named version revert habit that worked, and the drive feel before features sequence for the continuing sessions.'
+  review_after: 2027-01-20T18:21:00+00:00
+  reviewed_at: 2026-12-21T18:21:00+00:00
+  run_id: sirun_1797877275241

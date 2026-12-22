@@ -40,6 +40,18 @@
 
 - Do not quote a clean margin for an auto enrolled product from its manual settings alone, because the automatic strategy can override them without a new rate appearing in your earlier read.
 
+## Check seller terms when choosing where to sell
+
+- Treat a where to sell, opening capital, or payout question about a marketplace as a fee quote, even when the user never asks for a percentage.
+
+- Read the official seller or creator terms that day for the commission split, entry selection, portfolio requirement, and payout minimum before you name any of those numbers.
+
+- Give the venue recommendation only after that read, and compare venues on the net the seller keeps at the same list price rather than on the headline split alone.
+
+- Say the terms are unverified and give no percentage when the official page cannot be read, instead of quoting a remembered split.
+
+- Correct a wrong quoted split plainly in the same conversation as soon as the official page shows it, with the corrected net and whether the venue choice changes.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.

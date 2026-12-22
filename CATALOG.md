@@ -1,6 +1,6 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **313 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **314 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
 **Categories:** [Content, Video & Social Media](#content-video--social-media) (93) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (19) · [Software Development & Engineering](#software-development--engineering) (67) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
 
@@ -271,6 +271,8 @@ All **313 skills** in this repository, grouped by category. Click a skill name t
 | [threejs-qa-release](skills/threejs-qa-release/) | **Three.js QA Release** — Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression… |
 | [frontend-design](skills/frontend-design/) | **Desain Frontend — Identitas Visual Khas, Bukan Template AI** — Desain Frontend — Identitas Visual Khas, Bukan Template AI |
 | [theme-factory](skills/theme-factory/) | **Pabrik Tema — 10 Tema Warna & Font Siap Pakai** — Pabrik Tema — 10 Tema Warna & Font Siap Pakai |
+
+| [roblox_vehicle_prototype](skills/roblox_vehicle_prototype/) | **Roblox Vehicle Prototype** — Prototipe kendaraan Roblox Studio: script mobil, polisi tidur, playtest dan perbaikan fisika. |
 
 ## AI Agents, Research & Productivity
 
