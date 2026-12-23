@@ -52,3 +52,7 @@ publik resmi, bukan estimasi layanan berbayar.
 - Estimasi RPM/revenue pihak ketiga tidak dipakai sebagai bukti; uang dinilai
   dari dasbor kita sendiri.
 - Label AI native wajib; riset ini tidak mengubah jadwal terkunci user.
+
+## Tambahan dari TubeLabHQ (MIT, 23 Des 2026, MCP dipotong)
+- Skor formula cross-check niche-validator: Market Size, Unsaturated, Profitable (lihat skill niche-validator); penilaian sendiri tetap menentukan.
+- Format hanya disebut pola bila ≥3 outlier beda channel; channel kehilangan iklan >2 di sampel = cari format bersama penyebabnya.

@@ -60,3 +60,7 @@ Yang dipindah adalah formatnya, bukan videonya — konten tetap orisinal penuh.
 - Jadwal channel yang dikunci user tidak diubah oleh skill ini.
 - Klaim dilabeli TERKONFIRMASI/MUNGKIN/MENUNGGU; "tanpa pesaing" wajib dibuktikan
   pencarian adversarial, bukan perasaan.
+
+## Tambahan dari TubeLabHQ (MIT, 23 Des 2026, MCP dipotong)
+- Cek kepadatan ide teratas: hitung hasil yang benar-benar mirip ide, bukan total pencarian (total terpotong, tak berarti).
+- Audiens tujuan harus sudah menonton topiknya; jangan pindah format hanya berdasar kata.

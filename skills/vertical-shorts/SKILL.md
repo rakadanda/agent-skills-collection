@@ -64,6 +64,30 @@ Exact values vary per app and change; treat these as conservative defaults.
 - Highlight the spoken word.
 - Generate from the real script where possible. See `captions-subtitles`.
 
+## Skor highlight klip dari video panjang SENDIRI (adaptasi AutoClip, 23 Des 2026)
+Metodologi ditulis ulang dari zhouxiaoka/autoclip (MIT); perangkatnya
+ditolak di VM (butuh API key cloud atau Ollama lokal yang tidak muat,
+clone 253 MB tidak dijalankan). Pengganti gratis: transkrip whisper.cpp
+lokal + penilaian agen dengan rubrik tetap di bawah. **Hanya untuk video
+yang haknya milik user** (video panjang Kok Bisa/How on Earth?!/Never
+Finished, rekaman MVR/TB sendiri) atau cuplikan resmi sesuai skill
+`cuplikan-resmi` — bukan clipping konten kreator lain.
+Nilai tiap kandidat momen 20–60 dtk (0–2 per butir, total /10):
+1. **Hook 3 dtk pertama** — pertanyaan/klaim/angka yang berdiri sendiri
+   tanpa konteks video panjangnya.
+2. **Mandiri** — satu ide utuh, awal-tengah-payoff, tidak menggantung
+   "seperti yang tadi saya bilang".
+3. **Payoff/kontras** — jawaban, hasil, atau perbandingan yang terasa
+   dibayar di akhir klip (atau loop mulus ke awal).
+4. **Emosi/angka mustahil** — keterkejutan, kedekatan dengan penonton,
+   angka spesifik yang bisa dikutip.
+5. **Captionable** — ucapan jelas untuk caption kata-per-kata dan teks
+   sampul ≤5 kata yang tidak mengulang judul.
+Klip ≥7 layak produksi; 5–6 hanya bila stok tipis dan hook ditulis ulang;
+<5 buang. Catat skor + alasan di `clips.json` supaya pilihan bisa diaudit.
+Reframe mengikuti subjek: offset crop boleh berubah per segmen mengikuti
+posisi pembicara/produk (cek frame QC tiap segmen), bukan crop tengah buta.
+
 ## Batch idea
 
 For many clips, keep a `clips.json` with `{source, start, end, title}` and loop over it in a script, so re-runs are cheap.

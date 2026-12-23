@@ -21,3 +21,15 @@ nol, aturan token/kredensial user, promosi ditahan (akar dulu).
 
 Lisensi konsep asal MIT; atribusi ini memenuhi syarat lisensinya. Helper
 lokal milik sendiri, stdlib Python, tanpa jaringan/API key/binary.
+
+Tambahan 23 Des 2026 (nilai ulang kandidat yang dilewati scan 19–20 Des):
+- Kerangka REACH/TRIBE ditulis ulang dari social-media-skills/skills
+  (MIT, https://github.com/social-media-skills/skills) — pack 106 skill
+  dan jalur terbit WoopSocial tetap ditolak.
+- Konsep penilai terpisah + rubrik dari suntingan user ditulis ulang dari
+  sergebulaev/facebook-skills (MIT,
+  https://github.com/sergebulaev/facebook-skills) — Publora/Apify/Pixfaro
+  tetap ditolak, klaim algoritmanya tidak diambil.
+- Catatan Graph API diparkir dari riset scan sendiri
+  (bagian-b-tools.md), bukan dari repo asing. Tidak ada kode asing
+  disalin/dijalankan dalam tambahan ini.

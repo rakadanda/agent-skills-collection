@@ -55,3 +55,7 @@ user disebut satu-satu. Temuan tanpa bukti tidak ditulis sebagai risiko pasti.
   bukan kejadian asli" untuk simulasi.
 - Perbaikan metadata tidak menyentuh jadwal/label AI yang sudah benar.
 - Audit tidak menjanjikan lolos monetisasi; keputusan platform di luar kita.
+
+## Tambahan dari TubeLabHQ (MIT, 23 Des 2026, MCP dipotong)
+- Sinyal kehilangan iklan channel seformat sebagai peringatan dini: format yang sama kehilangan monetisasi di channel lain = risiko format kita.
+- Views besar like sangat kecil = curigai trafik berbayar, jangan jadikan bukti permintaan.

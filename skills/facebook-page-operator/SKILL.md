@@ -122,6 +122,59 @@ Klasifikasi dulu, balas sebagai Halaman, berulir ke komentar orangnya:
   anjurkan tenaga kesehatan; iklan susu formula dilarang di Moms.
 Balasan template massal = pola spam; variasikan, jeda manusiawi.
 
+## Kerangka permukaan: REACH + TRIBE (adaptasi 23 Des 2026)
+Ditulis ulang dari kerangka social-media-skills/skills (MIT; pack 106 skill
++ corong WoopSocial-nya ditolak, kerangkanya saja yang diambil — lihat
+SUMBER.md). Angka reach pack luar tidak dikutip; yang berlaku data Halaman
+sendiri + aturan Facebook user 22 Des 2026.
+- **REACH — urutan permukaan:** Reel untuk penemuan (orang yang belum
+  mengikuti), pos Feed untuk kedalaman (edukasi/cerita yang disimpan &
+  dibagikan), Grup untuk komunitas (add-value, bukan papan iklan). Satu
+  slot satu konten utama; jangan memaksa satu pos mengerjakan ketiganya.
+- **Jangkar dua tema:** tiap Halaman punya dua tema jangkar yang dikenali
+  penonton (mis. Moms: MPASI + tumbuh-kembang; MVR: simulasi rintangan +
+  Seri Kenapa); pilar lain hanya selingan terukur, bukan pelebaran acak.
+  Ini penyeimbang anti-template: tema stabil, sudut/hook tetap dirotasi.
+- **Jam pertama:** komentar dibalas terutama 1–2 jam pertama sesudah
+  tayang (aturan user); link afiliasi/produk di komentar pertama, bukan
+  badan caption, kecuali aturan surface berkata lain.
+- **TRIBE — grup sebagai aset:** grup privat-terlihat yang terawat
+  (aturan jelas, anggota merasa ini dirinya) lebih bernilai daripada
+  crossposting membabi buta ke banyak grup; crossposting ke grup luar
+  tetap manual, caption unik per grup, patuhi aturan link/self-promo
+  tiap grup (tracker: `grup_tracker.py`).
+
+## Penilai terpisah + rubrik dari suntingan user (adaptasi 23 Des 2026)
+Konsep dari sergebulaev/facebook-skills (MIT; corong Publora/Apify/
+Pixfaro-nya ditolak): penulis caption/naskah dan penilainya jangan orang
+(agen) yang sama dalam satu tarikan.
+- Draf selesai → nilai ulang dengan rubrik tetap: hook baris/frame
+  pertama, kontras + penasaran belum dibayar, satu CTA, hashtag ≤3,
+  disclosure + label siap sebelum tayang, kemiripan riwayat <0,65.
+- Setiap koreksi user atas draf (kata yang diganti, hook yang ditolak,
+  nada yang diluruskan) dicatat sebagai butir rubrik baru di log program
+  Halaman itu — rubrik tumbuh dari suntingan nyata, bukan selera agen.
+- Klaim algoritma pack luar (mis. "di bawah 80 karakter +66%") tidak
+  dijadikan aturan tanpa bukti data Halaman sendiri.
+
+## Jalur Graph API — DIPARKIR, menunggu keputusan user (catatan 23 Des 2026)
+Fakta dari scan 20 Des 2026 bagian-b: Reel via Graph API menerima
+`is_ai_generated=true` saat `upload_phase=finish` (termasuk terjadwal);
+pos feed hanya bisa dilabeli lewat edit v27 sesudah pos ada (uji pos
+terjadwal belum terbukti). Halaman sendiri cukup Standard Access tanpa
+App Review; izin minimal `pages_show_list` + `pages_read_engagement` +
+`pages_manage_posts` (komentar/Insights izin terpisah, minta seperlunya).
+API grup sudah dihapus 2024 — crossposting grup tetap manual Chrome PC.
+**Jangan bangun/jalankan jalur ini** sebelum user memutuskan membuat app
+Meta + memberi token Halaman sesi sehat, lalu uji 1 Reel terjadwal
+membuktikan label terlihat. Sampai itu terjadi Chrome PC manual satu-
+satunya jalur; penjadwal pihak ketiga (Postiz/Mixpost/BrightBean/TryPost/
+Shoutrrr/OpenPost/Buffer/Publora/WoopSocial/Composio) tetap ditolak:
+RAM VM, kredensial keluar, label AI FB tidak terbukti.
+Analitik: CSV manual + sqlite cukup; DuckDB CLI kandidat pertama hanya
+bila CSV membesar di luar kemampuan sqlite (wajib `memory_limit` eksplisit),
+Datasette/Node-RED/n8n/Chatwoot/Metabase tidak dipasang (daemon/RAM).
+
 ## Batas keras
 - Tidak posting/komentar/like/join grup/scrape otomatis; tidak login
   otomatis, cookie, multilogin, proxy; tidak auto-download video orang.

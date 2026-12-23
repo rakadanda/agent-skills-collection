@@ -20,3 +20,18 @@ Sumber: skill yang dibagikan user 1 Des 2026 ("Make AI Voice Sound Natural"), di
 - **TTS lokal**: XTTS v2 / GhostTone AI (vikrant-project/ghosttone-ai), OmniVoice (k2-fsa), Kokoro, Bark; daftar: github.com/wildminder/awesome-ai-voice. Enhancement: CrispVoice (Francium-Tech).
 - Catatan mesin: VM ini CPU bersama 1,5 inti / RAM 6 GB — inferensi klip pendek mungkin, pelatihan model RVC berat dan lambat. Perlakukan sebagai proyek terpisah dengan persetujuan user, bukan jalur default.
 - Breath sounds di jeda: belum ada sampel napas; jeda saat ini berasal dari tanda baca naskah. Jangan klaim lapisan napas bila tidak diterapkan.
+
+## Gerbang lisensi suara/musik — cek bobot & dataset, bukan cuma kode (23 Des 2026)
+Dari audit scan 16–19 Des 2026; jangan usulkan ulang tanpa bukti lisensi berubah:
+- **Piper id_ID (`id_ID-news_tts-medium`): DITOLAK monetisasi.** Dataset
+  hanya "See URL", finetune dari lessac (lisensi riset, komersial
+  dikecualikan), tidak ada di daftar resmi COMMERCIAL_USE Piper. Tag
+  `license: mit` di repo model bukan bukti hak suara. Cek ulang hanya bila
+  model dilatih ulang dari basis bersih DAN masuk COMMERCIAL_USE.
+- **edge-tts: ditolak untuk narasi monetisasi** (suara layanan Microsoft,
+  bukan lisensi komersial untuk kita). **MMS-TTS ind: CC-BY-NC, ditolak.**
+- **MusicGen/AudioCraft: bobot CC-BY-NC, ditolak** untuk konten monetisasi.
+- **OmniVoice: bobot CC-BY-NC, ditolak** walau kodenya Apache-2.0.
+- Aturan umum: lisensi kode ≠ lisensi bobot ≠ lisensi dataset/suara asal.
+  Ketiganya harus bersih untuk monetisasi sebelum TTS/musik apa pun
+  dipasang; satu mata rantai "See URL"/NC/riset = vonis tolak.
