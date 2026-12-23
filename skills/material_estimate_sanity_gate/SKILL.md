@@ -1,0 +1,57 @@
+# Material Estimate Sanity Gate
+
+## Source every coefficient before it enters a total
+
+- Give every need coefficient a named source in its item note, such as a standard work analysis, a manufacturer coverage sheet, or a measured field rate the user confirmed.
+
+- Mark any coefficient without such a source as a field estimate in the item note, and keep it out of a customer facing total until the user accepts that estimate.
+
+- Answer plainly which parts are sourced and which are estimated when the user asks whether a calculator is research or guesswork, separating real prices from unverified formulas.
+
+- Verify the price unit before you multiply, checking whether the catalogue price is per sheet, per box, per square metre, per bag, or per length, and compare it with the market range for that unit when the total looks off.
+
+- Check the input unit the same way, because an input read as packages of ten square metres when the user entered square metres multiplies the whole estimate.
+
+## Build the default as the realistic job, not the maximum job
+
+- Set the default package to the standard realistic scope a buyer is closing on, and put frame, accessories, waterproofing, doors, fixtures, and other optionals off by default behind explicit choices.
+
+- Count wall tile on the wet area at a chosen height instead of full height all round, and let tile and granite size be a buyer choice with its own price per size.
+
+- Subtract door and window openings from wall and tile areas, and offer the door itself as a priced option rather than silently including or omitting it.
+
+- Apply waste once at a stated rate with a zero or low default, and never stack waste, rounding up, and accessory allowances on every line at once.
+
+- Show the net need total and the buy suggestion separately, so rounding to whole sheets, boxes, or bags never hides inside the headline total.
+
+- Keep the package list to the core store packages first, grouped in a dropdown when it grows, and add exotic packages only when the user asks for them in that sitting.
+
+## Sanity check the total per square metre before showing it
+
+- Divide every package total by its area and show the rate per square metre beside the total, so an inflated result is visible at a glance.
+
+- Recompute sheet goods from effective coverage after overlap, not nominal sheet area, and state sheets needed, effective coverage per sheet, and sheet cost before accessories.
+
+- Compare the result with a cheaper material for the same area when the headline total surprises, so the buyer sees whether the material or the arithmetic is expensive.
+
+- Test each changed package on a small and a typical size and report the before and after totals with the rate per square metre before you call the fix done.
+
+- Treat a total the user will show a buyer as unproven until it passes that per square metre check, and say which assumption is still a field estimate.
+
+## Show the buyer only the final price
+
+- Let the user override a unit price in place for closing, keep that override visible to the user alone, and show the buyer only the final price with no changed price label and no store price beside it, because a visible changed price invites the buyer to negotiate down again.
+
+- Preserve the pricing strategy the user stated, including a bait item priced to draw buyers and items deliberately priced above market, instead of normalising every price to market.
+
+## Available connectors
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Alternatives for better results
+
+- Keep a worked example per package with its area, total, and rate per square metre, so the next edit can be checked against a known sane result in seconds.
+
+- Ask the user once for the field rates only they know, such as local wet area height or frame spacing, instead of guessing those defaults package by package.

@@ -102,6 +102,32 @@
 
 - Split a native scheduling backlog across the remaining PC days instead of blasting it in one day, and confirm each newly scheduled slot by read back in the native planner.
 
+## Audit scheduled Facebook content against the standing rule
+
+- Check every scheduled Facebook item against the standing content rule before it airs, with one main content per slot, a short specific Indonesian hook in the first caption line or first frame, visuals that follow the narration, trend music only on topic at low volume under full narration, and at most three hashtags.
+
+- Treat a lowercase keyword phrase on the first caption line with the hook on the second line as a failed hook, and move the hook to the first line while keeping the keyword phrase below it.
+
+- Flag a day where several slots share one topic cluster even when their times do not clash, and report the cluster instead of calling the day clean from times alone.
+
+- Verify music volume, narration level, and visual narration match in production quality control, because a scheduled list cannot prove them, and record them as unverified when you only read the list.
+
+- Answer comments daily with priority on the first one to two hours after airing, measure the funnel at 48 hours and seven days, double the winners, and stop a format that stays flat three times.
+
+- Edit a scheduled item only when its editor shows the native AI label control still applied, because an editor without that control can strip the label while you trim hashtags or move a hook.
+
+- Prepare the corrected caption ready to paste when the label cannot be proven safe in that editor, apply it only after that proof, and otherwise start the rule from the next production instead of risking the label.
+
+## Verify trend audio exists before you promise or post it
+
+- Search the destination platform audio library for the exact trend track before you promise its reach benefit or build the post around it, because a track trending on another platform may not be in this catalogue at all.
+
+- Check the finished media file actually carries an audio track before posting, and never post a silent version while reporting the trend audio as attached or pending.
+
+- Stop and offer an original background music version or a different library track when the trend track is missing, and let the user choose before anything airs silent.
+
+- Delete and replace a silent aired post the same day when the user orders a replacement, reapplying the native AI label and the first comment on the audible version.
+
 ## Available connectors
 
 - [Facebook](/opt/hatch/connectors/facebook_cli/CONNECTOR.md) for Page drafts, posts, Reels, scheduling, rescheduling, and cancelling a schedule by post identifier.

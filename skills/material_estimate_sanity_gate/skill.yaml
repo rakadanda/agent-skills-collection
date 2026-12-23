@@ -1,0 +1,35 @@
+name: material_estimate_sanity_gate
+title: Material Estimate Sanity Gate
+description: Build or fix a building material calculator (kalkulator material, hitung kebutuhan atap keramik kamar mandi, total harga konsumen) so every coefficient is sourced, defaults are the realistic job, and totals pass a per square metre sanity check before a buyer sees them.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:1f07d432-92f6-4754-b969-87cc8bcbb19c
+  - message:6149bbed-7c79-42bc-868b-b64f922e37e0
+  - message:1173ca95-ce6d-42ec-a2ec-b78f4a000ebc
+  - message:5ab39659-9f20-43e6-9d39-15adddcf67c9
+  - message:eb75b98a-c140-43ef-b085-ee489664a0d0
+  - message:2547e4c0-c07b-422b-976a-acfab4f25d8f
+  - message:ce14db8b-701d-41e1-872b-50c3aac759f7
+  - message:adad113b-24e3-427d-8ec8-50243a7b78e0
+  - message:1a692871-76bf-4c8d-b584-1aa07e500d9f
+  - message:4604ac3c-5ba0-45ac-8ed4-558c08ac56fe
+  - message:15898a26-9419-47ec-b29a-300eb6ac8d9a
+  - message:assistant-msg-01a29e84-3360-7a04-b854-e49317176d10
+  - message:assistant-msg-e947a4e5-d0c1-401f-0921-df39239e3820
+  - message:1f70920a-d91e-4cea-9d6d-f7a97e78cbbe
+  - message:af85b90f-7caf-4a6a-b25e-d301c12814c5
+  - message:d4a4fee4-1bd6-4b68-84c7-9b3e54f63174
+  - message:3a98f9e0-f2d2-4ac4-9782-feab36bbffde
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every material calculator package total shown to the user or a buyer carries a rate per square metre and passes an effective coverage check for sheet goods, every coefficient is sourced in its item note or marked as a field estimate, optionals are off by default with waste applied once, zero customer views show a changed price label or the store price beside an override, and zero package totals are reported fixed without before and after totals on a small and a typical size.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 22 Dec 2026 the user asked whether the material calculator was research or guesswork (1f07d432) and said he had failed a closing because the total was too expensive and made no sense (6149bbed), especially the roof (1173ca95), with a bathroom assumed fully tiled (5ab39659) and a buyer who walked away when a 10 by 7 metre roof sheet estimate came out three to four times what it should be (ce14db8b, adad113b). The assistant admitted prices were real store data while need coefficients were general knowledge never verified against a standard (assistant-msg-01a29e84-3360-7a04-b854-e49317176d10), then rebuilt defaults the same evening with optionals off, waste at zero, net total and rate per square metre shown separately, and tile size choices (assistant-msg-e947a4e5-d0c1-401f-0921-df39239e3820). The user then expanded packages in waves and pulled scope back to core store packages (4604ac3c, 15898a26), asked for a silent price override, and corrected a visible changed price label on the customer view. Skill search found no material quantity or construction estimate skill, only pricing, keyword ROI, and an unmanaged store product operator file, so a distinct managed skill owns the sourced coefficient, realistic default, per square metre sanity, and silent override gates for the continuing calculator and its tutorial content. This is the fourteenth active managed skill, added under the standing exception for a costly failure with no existing home.'
+  review_after: 2027-01-21T18:59:00+00:00
+  reviewed_at: 2026-12-22T18:59:00+00:00
+  run_id: sirun_1797966092

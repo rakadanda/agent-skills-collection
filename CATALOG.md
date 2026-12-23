@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **314 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **315 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (93) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (19) · [Software Development & Engineering](#software-development--engineering) (67) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (93) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (20) · [Software Development & Engineering](#software-development--engineering) (68) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
 
 ## Content, Video & Social Media
 
@@ -195,6 +195,7 @@ All **314 skills** in this repository, grouped by category. Click a skill name t
 | [launch-strategy](skills/launch-strategy/) | **Strategi Peluncuran (ORB) — Kanal Milik, Sewaan, Pinjaman** — Merencanakan peluncuran produk digital sebagai rangkaian momen yang bermuara ke kanal milik sendiri, bukan sekali tembak di kanal orang lain. Dipakai untuk peluncuran berikutnya di kolam user: Starter Kit Safe &… |
 | [linkedin-profile-optimizer](skills/linkedin-profile-optimizer/) | **Pengoptimal Profil LinkedIn — Mode Draf & Persetujuan** — Mengoptimalkan profil LinkedIn user (linkedin.com/in/herunugraha) sebagai etalase kolam penjualan freelance: menulis ulang per seksi berbasis bukti dari CV/portofolio, satu permintaan bahan dalam satu waktu. Hasilnya… |
 | [makefun-superpower](skills/makefun-superpower/) | **Make.fun Superpower — Versi Adaptasi untuk Operasi Kita** — Operator Bounty make.fun Versi Adaptasi (Make.fun Superpower, diadaptasi) — riset, bangun, validasi, submit, pantau, dan optimasi entri bounty make.fun dengan keputusan berbasis bukti; gerbang izin per submit SENGAJA… |
+| [material_estimate_sanity_gate](skills/material_estimate_sanity_gate/) | **Material Estimate Sanity Gate** — Build or fix a building material calculator (kalkulator material, hitung kebutuhan atap/keramik/kamar mandi, total harga konsumen) so every coefficient is sourced, defaults are the realistic job, and totals pass a per-square-metre sanity check before a buyer sees them. |
 | [neverapply](skills/neverapply/) | **Pencarian Kerja dengan Gerbang Persetujuan (NeverApply Job Search Method)** — Metodologi pencarian kerja & freelance yang disiplin: cocokkan profil dengan lowongan, tampilkan sedikit hasil terbaik dengan alasan kecocokan, sesuaikan resume per lowongan, lacak status lamaran, dan siapkan… |
 | [offers](skills/offers/) | **Perancang Penawaran (Offers)** — Merancang PENAWARAN itu sendiri — bukan sekadar halaman jualannya: persamaan nilai, bonus yang relevan, garansi jujur, nama paket, dan struktur bayar. Untuk produk digital user (Lynk.id/Gumroad/KDP), jasa freelance,… |
 | [pricing](skills/pricing/) | **Penetapan Harga — Packaging, Metrik, Titik Harga** — Merancang harga yang menangkap nilai, bukan sekadar menutup biaya. Dipakai untuk keputusan harga yang masih terbuka di kolam user: harga jual PilarBox Kasir (Core/Full), bundel Safe & Ready $24,99, tier langganan… |
