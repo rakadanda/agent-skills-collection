@@ -28,6 +28,22 @@
 
 - Compare each new part against the recent parts in the same series before you approve it, and change the hook angle, colour, mood, or focal visual when it reads as the same template with a new title.
 
+## Keep a fact series from reading as a mass produced template
+
+- Vary the titles across a batch and keep any signature title pattern to at most half the titles, so the channel page does not read as one stamped template.
+
+- Rotate the hook type as well as the angle, through extreme fact, direct question, comparison close to the viewer, and impossible number, and record the type used beside the angle in the series bank.
+
+- Put one sentence of your own perspective in every short, saying why the fact matters or what it means for the viewer, instead of only reading facts out.
+
+- Change the visual kind with the story, alternating map, diagram, and big number with AI images, instead of the same slideshow shape on every episode.
+
+- Save the source proof and the original script for every episode, and hold shorts to the same sourced script standard as long videos.
+
+- Rewrite a twin language version at a fresh angle for that audience, and never translate the other channel script across.
+
+- Apply these safeguards from the next production batch and leave already scheduled stock untouched unless the user orders a rework.
+
 ## Deliver the file itself
 
 - Attach the actual video or document file in the same message that reports it ready, instead of naming its folder and making the user ask where it is.

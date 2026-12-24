@@ -20,6 +20,16 @@
 
 - Keep the existing working route as the default when a tool test is inconclusive, instead of replacing it on a promising headline.
 
+## Compare overlaps before you install a skill
+
+- Search the existing skill catalog first, and when an incoming skill overlaps one already installed, compare their content side by side even though a version exists, then keep the better one or merge the stronger parts into it.
+
+- Strip paid MCP dependencies and executables from an incoming skill before installing it, and keep the free local method that remains.
+
+- Re-evaluate skills the user sent earlier and you skipped when the user asks for that pass, inventorying them from your records and comparing each against what is installed, and never reopen a skill or topic the user closed themselves.
+
+- Report how many were installed, merged, and skipped with the reason for each overlap decision, instead of reporting only a total count.
+
 ## Available connectors
 
 - [GitHub](/opt/hatch/connectors/github/CONNECTOR.md) for reading a tool repository, its licence, and its install files before you judge it.

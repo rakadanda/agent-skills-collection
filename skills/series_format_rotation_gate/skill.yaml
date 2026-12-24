@@ -1,6 +1,6 @@
 name: series_format_rotation_gate
 title: Series Format Rotation Gate
-description: Split a content series into one question per part, keep the research method behind the scenes, and rotate the hook angle each part so the series never reads as one monotonous template.
+description: Split a content series into one question per part, keep the research method behind the scenes, rotate the hook angle and type each part, and apply anti-template safeguards so fact shorts never read as mass produced inauthentic content.
 category: Media
 include_in_prompt: false
 skill_improvement:
@@ -18,12 +18,15 @@ skill_improvement:
   - message:3846e7a4-0bac-4424-a5ad-570537452213
   - message:9e008fa4-3b58-4142-ae90-417e568b0abd
   - message:d66dae46-fc76-4107-9c19-6c8f56d187ee
+  - message:c84a4e4b-b6df-4b1e-8735-0a15f48b4440
+  - message:assistant-msg-7afad43c-e375-b08a-01c3-212bd10dd185
+  - message:43c48bf9-5eb5-4106-9bed-ab6bc3607987
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the 30 days after install, every series part carries one question with a problem to solution arc and no bundled topics, zero parts display the research method as labelled cards, no two consecutive parts share the same hook angle, every part records its hook angle and impact score in the series bank, and every finished video is attached as the file itself in the message that reports it ready.
+    success_criterion: In the 30 days after install, every series part carries one question with a problem to solution arc and no bundled topics, zero parts display the research method as labelled cards, no two consecutive parts share the same hook angle, every part records its hook angle and impact score in the series bank, and every finished video is attached as the file itself in the message that reports it ready, every new fact short batch keeps any signature title pattern to at most half its titles, rotates hook type, carries one own perspective sentence, varies visual kind with the story, and saves source proof plus the original script per episode, zero twin language episodes are translations of the other channel, and already scheduled stock is left untouched unless the user orders a rework.
     window_days: 30
   needs_review: false
-  rationale: On 20 Dec 2026 the user called a product video monotonous (42876e66), asked where the finished videos were after being told their folder (e33a7a0b), then corrected a new automotive series four times in about half an hour. The tips missed because they stayed on the signature topic instead of the whole subject ranked by score (6fef76a3, c5fb05e7), five topics were bundled into one video instead of one question per part with material kept for later parts (839e4734, 0dc04284, 8ba512be), and the 5W1H method was displayed as labelled questions until the user corrected that it is only the method and not the template, with its angles rotated so hooks do not go monotonous (b85c29e0, 3846e7a4, 9e008fa4, d66dae46). This repeats the monotonous cover correction from 18 Dec in a series format with no existing home, because skill search found only unmanaged hook and script skills that cover single scripts rather than series splitting, method display, or hook rotation across parts, so a distinct managed gate is the correct home despite raising the active managed count to twelve.
-  review_after: '2027-01-19T08:03:00+00:00'
-  reviewed_at: '2026-12-20T08:03:00+00:00'
-  run_id: sirun_1797754256126
+  rationale: On 20 Dec 2026 the user called a product video monotonous (42876e66), asked where the finished videos were after being told their folder (e33a7a0b), then corrected a new automotive series four times in about half an hour. The tips missed because they stayed on the signature topic instead of the whole subject ranked by score (6fef76a3, c5fb05e7), five topics were bundled into one video instead of one question per part with material kept for later parts (839e4734, 0dc04284, 8ba512be), and the 5W1H method was displayed as labelled questions until the user corrected that it is only the method and not the template, with its angles rotated so hooks do not go monotonous (b85c29e0, 3846e7a4, 9e008fa4, d66dae46). This repeats the monotonous cover correction from 18 Dec in a series format with no existing home, because skill search found only unmanaged hook and script skills that cover single scripts rather than series splitting, method display, or hook rotation across parts, so a distinct managed gate is the correct home despite raising the active managed count to twelve. Update 23 Dec 2026. The user raised YouTube revoking monetisation for unique fact formats (c84a4e4b), an audit of our own channels found the fact shorts closest to the inauthentic line as AI image slideshow plus TTS under a stamped title pattern (assistant-msg-7afad43c-e375-b08a-01c3-212bd10dd185), and the user ordered the six safeguards made the standard for the next production (43c48bf9). This skill gains an anti-template section in its existing rotation home.
+  review_after: '2027-01-22T18:39:00+00:00'
+  reviewed_at: '2026-12-23T18:39:00+00:00'
+  run_id: sirun_1798051159

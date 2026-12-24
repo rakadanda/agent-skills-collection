@@ -1,6 +1,6 @@
 name: foreign_tool_verdict_gate
 title: Foreign Tool Verdict Gate
-description: Read a foreign tool's official docs, free and paid categories, licence, and resource fit before you call it usable, paid, or installable, so no verdict rests on a headline or a guess.
+description: Read a foreign tool's official docs, free and paid categories, licence, and resource fit before you call it usable, paid, or installable, compare overlapping skills and keep or merge the better one, and re-evaluate previously skipped user sent skills so no verdict or install rests on a headline or a guess (pasang skill, skill tumpang tindih, cek mana yg lebih baik, skill yg pernah dilewati).
 category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
@@ -15,12 +15,15 @@ skill_improvement:
   - message:assistant-msg-01a28336-7d6e-7c06-a97b-8a9d8cd8ea21
   - message:assistant-msg-01a28336-9be7-7002-819c-de9aad5da265
   - /home/hatch/workspace/proactivity/popost-audit-17des2026/hasil-audit-uji-17des2026.md
+  - message:98132caa-d776-472e-8891-848e42c75bc7
+  - message:140a4cb0-341a-4059-b668-189203033a61
+  - message:1dfe6f80-b36e-40dc-b9eb-82fc280a66f7
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In the 30 days after install, every foreign tool verdict that a tool is usable, paid, free, or installable cites the official docs and category list read that day, zero verdicts are given before a source read, every recommended install records licence, install scripts, endpoints, and resource fit in plain words, and every approved small test runs isolated with paid keys, accounts, and auto update disabled and reports its actual output.
+    success_criterion: In the 30 days after install, every foreign tool verdict that a tool is usable, paid, free, or installable cites the official docs and category list read that day, zero verdicts are given before a source read, every recommended install records licence, install scripts, endpoints, and resource fit in plain words, and every approved small test runs isolated with paid keys, accounts, and auto update disabled and reports its actual output, every incoming skill that overlaps an installed one is compared side by side with the better kept or the stronger parts merged and paid MCP dependencies and executables stripped, and every previously skipped user sent skill the user asks to revisit is inventoried and compared without reopening topics the user closed.
     window_days: 30
   needs_review: false
-  rationale: On 17 Dec 2026 the user sent a Popost link and asked whether it could be used (8bb4384a, b87d38a2), and the assistant answered within seconds that it needed a paid video API and was not fully free (assistant-msg-01a28336-7d6e-7c06-a97b-8a9d8cd8ea21, assistant-msg-01a28336-9be7-7002-819c-de9aad5da265) without reading its free categories, so the user rejected it as paid (fd2fbb31). A later correction found $0 categories, and the approved isolated $0 test showed a template renderer rather than a free video generator (e0f7d89a, e4f8738a). This repeats the MoneyPrinterTurbo verdict reversal from the same week, and skill search found only unmanaged audit and readiness files that cover security or agent readiness rather than a plain function, free category, and resource fit verdict, so a distinct managed gate is the correct home.
-  review_after: '2027-01-16T18:12:00+00:00'
-  reviewed_at: '2026-12-17T18:12:00+00:00'
-  run_id: sirun_1797531130854eaedb73f
+  rationale: On 17 Dec 2026 the user sent a Popost link and asked whether it could be used (8bb4384a, b87d38a2), and the assistant answered within seconds that it needed a paid video API and was not fully free (assistant-msg-01a28336-7d6e-7c06-a97b-8a9d8cd8ea21, assistant-msg-01a28336-9be7-7002-819c-de9aad5da265) without reading its free categories, so the user rejected it as paid (fd2fbb31). A later correction found $0 categories, and the approved isolated $0 test showed a template renderer rather than a free video generator (e0f7d89a, e4f8738a). This repeats the MoneyPrinterTurbo verdict reversal from the same week, and skill search found only unmanaged audit and readiness files that cover security or agent readiness rather than a plain function, free category, and resource fit verdict, so a distinct managed gate is the correct home. Update 23 Dec 2026. The user ordered useful skills installed (98132caa), then corrected that even where a version already exists the better one must be checked (140a4cb0), and that every skill he had sent and Muse had skipped must be included (1dfe6f80). This skill gains an overlap comparison and skipped skill re-evaluation section in its existing foreign tool home.
+  review_after: '2027-01-22T18:39:00+00:00'
+  reviewed_at: '2026-12-23T18:39:00+00:00'
+  run_id: sirun_1798051159

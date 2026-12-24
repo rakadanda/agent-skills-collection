@@ -38,6 +38,10 @@
 
 - Report a wrong landing once as a queued rerun with its next valid window, and do not report the scheduled run as successful from its terminal status alone.
 
+- Surface a blocked PC queue to the user proactively in the same window, naming the items waiting, the deadline at risk, and the one trigger that unblocks it, such as a message sent from that PC, instead of waiting for the user to ask why nothing is moving.
+
+- Treat a scheduled run closed unworked after a wrong landing as a blocked queue event to report, not as routine no news, even when closing it was correct under the routing rule.
+
 - Count the work complete only after a read back on the correct browser shows the intended account and the intended result, such as the scheduled item, boosted product, or published post.
 
 - Update the session registry after any session event you observe, including a live session, a lost session, and a completed identity check.

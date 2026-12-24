@@ -10,6 +10,12 @@
 
 - Verify the price unit before you multiply, checking whether the catalogue price is per sheet, per box, per square metre, per bag, or per length, and compare it with the market range for that unit when the total looks off.
 
+- Store a unit price and a bulk price as separate prices and never derive one from the other, because bulk buying is cheaper per piece and a converted bulk total overstates the job by half or more.
+
+- Match the price form to the buy form, pricing a wall package at the per cubic bulk price and keeping the per piece price only for small patch buying, and ask the user for a missing bulk price by variant instead of converting the unit price.
+
+- Propagate a corrected price to every surface that shows it in the same sitting, such as the script, the calculator, the till package, and the cloud version, and verify each surface so the user never has to ask for them to be synced.
+
 - Check the input unit the same way, because an input read as packages of ten square metres when the user entered square metres multiplies the whole estimate.
 
 ## Build the default as the realistic job, not the maximum job
