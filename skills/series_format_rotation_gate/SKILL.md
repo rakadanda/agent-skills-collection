@@ -44,6 +44,14 @@
 
 - Apply these safeguards from the next production batch and leave already scheduled stock untouched unless the user orders a rework.
 
+## Use fresh video for every new reel and short
+
+- Produce every new reel and short from fresh video, not only affiliate reels, so the account never reads as repeated content.
+
+- Vary the hook, the angle, the scene order, and the caption on every episode, and record what changed beside the hook record in the series bank.
+
+- Compare the new episode against the recent episodes before posting, and reshoot or rework it when the footage sequence or opening frame repeats an earlier episode.
+
 ## Deliver the file itself
 
 - Attach the actual video or document file in the same message that reports it ready, instead of naming its folder and making the user ask where it is.

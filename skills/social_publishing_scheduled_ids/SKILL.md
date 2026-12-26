@@ -128,6 +128,34 @@
 
 - Delete and replace a silent aired post the same day when the user orders a replacement, reapplying the native AI label and the first comment on the audible version.
 
+## Run the foreign Facebook group photo rotation
+
+- Execute only the scope a short instruction names, and name any expansion into a programme, queue, daily schedule, or production batch and wait for the user yes before building it.
+
+- Match each group to the theme of the Page that posts there, use the personal profile only when the user names it, and keep a theme the user held back out of the rotation until he releases it.
+
+- Pick groups from the most active first, research the hottest posts in each group before posting, and match the one photo item to that proven interest instead of posting a generic theme photo.
+
+- Post photo only in PNG or JPG, one photo and one item per group, with a different photo and caption per group, and make the image read as a realistic phone photo with natural light and candid composition while the native AI label stays on through the `ai_label_prepublish_gate` check.
+
+- Comment add value in the group as the Page before the photo post, and add one easy experience question to the caption only occasionally to invite comments.
+
+- Keep a 30 to 60 minute gap between group posts and never blast the day groups in one sequential session, posting fewer groups that day when the gap cannot be kept.
+
+- Verify the rotation arithmetic before recording it, three groups a day across 30 days means 90 groups each visited once with day 31 back at the first group, and record the rotation index and last visit date per group so no group repeats inside its cycle.
+
+- Report every Page in the programme in each rotation report, including a Page with no post that day and the reason, so a missing Page never has to be chased.
+
+- Record admin pending group posts as pending rather than aired, and measure each group post at 48 hours and seven days before doubling or dropping that group.
+
+## Keep add value replies on the post topic
+
+- Let each reply topic follow the post it answers, and vary topics across the session instead of steering every reply to the spearhead product.
+
+- Bring the spearhead product or fee topic only as a small share of the session and only on posts that actually discuss it.
+
+- Count the topic mix before reporting the session, and delete and replace same session replies that drifted off topic when the user corrects the mix, reporting the final counts by topic.
+
 ## Available connectors
 
 - [Facebook](/opt/hatch/connectors/facebook_cli/CONNECTOR.md) for Page drafts, posts, Reels, scheduling, rescheduling, and cancelling a schedule by post identifier.

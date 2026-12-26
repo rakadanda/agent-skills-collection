@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **365 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **367 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (107) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (20) · [Software Development & Engineering](#software-development--engineering) (104) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (71)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (107) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (21) · [Software Development & Engineering](#software-development--engineering) (104) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (72)
 
 ## Content, Video & Social Media
 
@@ -212,6 +212,7 @@ All **365 skills** in this repository, grouped by category. Click a skill name t
 | [neverapply](skills/neverapply/) | **Pencarian Kerja dengan Gerbang Persetujuan (NeverApply Job Search Method)** — Metodologi pencarian kerja & freelance yang disiplin: cocokkan profil dengan lowongan, tampilkan sedikit hasil terbaik dengan alasan kecocokan, sesuaikan resume per lowongan, lacak status lamaran, dan siapkan… |
 | [offers](skills/offers/) | **Perancang Penawaran (Offers)** — Merancang PENAWARAN itu sendiri — bukan sekadar halaman jualannya: persamaan nilai, bonus yang relevan, garansi jujur, nama paket, dan struktur bayar. Untuk produk digital user (Lynk.id/Gumroad/KDP), jasa freelance,… |
 | [pricing](skills/pricing/) | **Penetapan Harga — Packaging, Metrik, Titik Harga** — Merancang harga yang menangkap nilai, bukan sekadar menutup biaya. Dipakai untuk keputusan harga yang masih terbuka di kolam user: harga jual PilarBox Kasir (Core/Full), bundel Safe & Ready $24,99, tier langganan… |
+| [problem_mining_sellable_gate](skills/problem_mining_sellable_gate/) | **Sellable Problem Mining** — Mine sellable problems outside the ponds already running: staged candidate set, urgency/clear-target/evergreen filter, rejected-topic list, and proof the target is reachable before building. |
 | [trade-journal](skills/trade-journal/) | **Jurnal & Evaluasi Trading (Trade Journal)** — Mencatat dan meninjau kinerja trading agar polanya terlihat — memisahkan proses dari hasil, menemukan pola perilaku yang berulang, dan mengubah tinjauan menjadi perubahan aturan yang terukur. |
 
 ## Software Development & Engineering
@@ -351,6 +352,7 @@ All **365 skills** in this repository, grouped by category. Click a skill name t
 | [geminiignore-finops](skills/geminiignore-finops/) | **Pengatur Berkas Abaikan Konteks AI (Context Ignore FinOps)** — Menyusun dan merawat berkas abaikan konteks (.geminiignore, dan pola yang sama untuk berkas abaikan tool AI lain yang benar-benar mendukungnya) supaya jendela konteks agen tidak habis untuk berkas mesin: dependensi,… |
 | [idea-os](skills/idea-os/) | **Sistem Operasi Ide → Rencana Siap Bangun (Idea OS)** — Pipeline lima fase yang mengubah ide mentah menjadi empat berkas terkait — pertanyaan klarifikasi, riset mendalam, PRD, dan rencana eksekusi bertahap dengan kriteria bunuh (kill criteria). Aturan kerasnya: PRD tidak… |
 | [implementing-ransomware-backup-strategy](skills/implementing-ransomware-backup-strategy/) | **Strategi Backup Anti-Ransomware — Kaidah 3-2-1-1-0 Skala Toko** — Metode menyusun cadangan data yang tetap bisa dipulihkan SETELAH ransomware mengenkripsi atau menghapus cadangan yang terhubung — karena serangan modern memang memburu backup lebih dulu. Konteks user: aset yang tidak… |
+| [improve-terus-menerus](skills/improve-terus-menerus/) | **Improve Terus-Menerus** — Metode improve terus-menerus untuk agen: ukur, bedah pola pemenang, gandakan, bunuh yang datar, improvisasi tanpa menunggu perintah. |
 | [lead-research](skills/lead-research/) | **Riset Prospek Penjualan (Lead Research)** — Meneliti akun/prospek sebelum outreach sampai pesannya jelas bukan template: kualifikasi, peristiwa pemicu, orang yang tepat, dan satu observasi spesifik yang tak bisa ditulis untuk perusahaan lain. |
 | [lesson-generator](skills/lesson-generator/) | **Pembangkit Kursus Mini Interaktif (Lesson Generator)** — Membangun artefak kursus mandiri multi-pelajaran — navigasi pelajaran, tujuan belajar, flashcard, kuis cek pemahaman, dan tautan sumber — sebagai produk belajar yang ringkas, bukan satu halaman esai panjang. |
 | [libreoffice-calc](skills/libreoffice-calc/) | **LibreOffice Calc untuk Spreadsheet (LibreOffice Calc)** — Playbook spreadsheet lokal dengan LibreOffice Calc headless: membuat, mengonversi (ODS/XLSX/CSV/PDF), dan memverifikasi spreadsheet — jalur yang dipakai produk spreadsheet user (kalkulator tabungan Planner Umrah,… |

@@ -1,0 +1,44 @@
+name: problem_mining_sellable_gate
+title: Sellable Problem Mining
+description: Mine new problems worth selling a fix for (tambang masalah, jual solusi, produk Gumroad, Pinterest, penawaran, copywriting, impresi, penjualan pertama) outside the ponds already running, filter by urgency, clear target, evergreen demand, and a real scar if the target does not buy, package the offer, and improvise on impressions, clicks, and sales instead of repeating a zero pattern.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c773b6be-7e77-4d15-82fd-48662fff2eee
+  - message:fc126864-8866-4130-8c4b-e6046734d023
+  - message:a9955aa8-d81b-47f7-84c0-8d86f0b9ef0c
+  - message:0865ea91-169a-4c07-971b-6ea75b6c8ba2
+  - message:8e1a2fb3-7ab5-4d9a-bb71-9b65fbbe2740
+  - message:28317e7f-62c5-463b-b45c-45a5012e8054
+  - message:d5bfb9fe-f267-466b-9438-8b214d2df8a4
+  - message:399fb8c0-c918-43bf-98be-7022a6aaaeee
+  - message:84d595b9-185d-470b-a79a-d6725d836e61
+  - message:940087d8-0f43-4a12-9d22-e8cb1b57756b
+  - message:d7981ec2-abad-4a6a-ab4f-42d684d537ea
+  - message:e5185a22-d580-44ec-891f-6729946df660
+  - message:ed2bfd3c-707d-4520-a2ef-5e51045e9f77
+  - message:14d21e92-01fa-4577-94d8-fb09dd6c5b5e
+  - message:d8763775-efac-46c1-8d44-76d752a42a09
+  - message:dd10e285-8924-4efc-88ef-d93658ee45ec
+  - message:91e035e3-f25a-4ae9-b49b-98b60e4fb772
+  - message:8db9abfa-79c7-4f03-84cc-f712ed053b87
+  - message:19db43fd-5db4-485f-9ced-511c16a59a33
+  - message:51023d65-2963-4311-97cf-21cde86ec061
+  - message:ddad1177-8ea2-4f9b-83d8-476259a3415a
+  - message:01a2ad94-8605-75fc-97b3-a81f8ad26da2
+  - message:01a2ad9a-f541-762f-a147-9ce7747b75cd
+  - message:01a2ada1-7711-7e15-abd3-6480ba414106
+  - message:94d6989b-61d0-4888-9824-9d682ed77e09
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every problem mining round starts outside the ponds already running with a rejected topic list checked per wave, every candidate kept passes urgency, clear target, and evergreen filters with execution explained, zero candidates are called reachable or email executable without a verified public contact count, and zero products or outreach batches are built from a mining round before the user picks a candidate from one real example target and offer and every launched product records the scar if the target does not buy, the displacing option, and a first sale target date, every traffic door reports impressions, clicks, and sales at 48 hours and 7 days, flat doors are changed or parked instead of repeated, and no pattern is spread to another pond or written as a reusable super skill before sales prove it.
+    window_days: 30
+  needs_review: false
+  rationale: On 24 Dec 2026 three mining waves plus reachable and urgency screens circled back to running ponds until the user corrected it three times in one sitting, asking for other topics (c773b6be), saying it kept circling in the same place (fc126864), and demanding other problems that are reachable and easy to execute (a9955aa8), then rejecting the reachable wave as nothing fitting yet (0865ea91) and stating his filter plainly as urgency, a clear target, and evergreen (8e1a2fb3). He then asked for one real example target with the offer (28317e7f) and whether execution could run by email (d5bfb9fe), and the check found public emails verified for zero of nine candidates, so reachability had been assumed from registry entries rather than proven. Skill search found market_validator, which tests an idea that already exists and does not mine new topics or filter by urgency and reachability, and comment mining, which mines audience comments for video topics. No managed skill owned this filter,
+    so this distinct skill records it, with his staged habit of ten ideas first and filtering after (399fb8c0) kept as the opening move. On 25 Dec 2026 the user confronted a month of zero income from repeating one pattern, Pinterest impressions near zero with the pattern unchanged, and ordered adaptive improvisation without waiting for direction, a needed not merely wanted product filter with a real scar and a displacer test, ATM study of global market rulers, quality product and packaging with an offer the owner himself would buy, high traffic sources only because a good product without impressions earns zero, many fresh pins at once, and a first sale target per product. The mining skill owned the filter but not the offer, traffic, and improvisation loop that the failure sat in.
+  review_after: '2027-01-25T02:56:00+00:00'
+  reviewed_at: '2026-12-25T19:56:00+00:00'
+  run_id: sirun_1798228575

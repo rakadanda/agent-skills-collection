@@ -52,6 +52,14 @@
 
 - Delete the Muse tab group for that task when the work is done, and write that order explicitly into every PC browser brief instead of relying on the standing rule alone, because empty groups pile up in the user Chrome.
 
+## Hand files to a PC picker through the chat
+
+- Treat a browser task download as landing in Muse storage, not in the user PC Downloads folder, and never tell the user to look for it there.
+
+- Send the file itself in the chat, let the user save it on the PC, and only then open the picker step that needs that file.
+
+- Close confusing Muse tabs before the user picks a file, keep one tab for one product, and name that product on every turn so the pick cannot land on the wrong item.
+
 ## Prioritise the PC window and stop on time
 
 - Sort the PC queue by deadline at the start of the window before you start the first task, and work the earliest deadline first.

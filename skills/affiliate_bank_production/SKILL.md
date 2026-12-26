@@ -26,6 +26,8 @@
 
 - Keep the standing filters of XTRA commission total at least 10 percent and price at least Rp50,000 unless the user changes them, and record the filter verdict per product.
 
+- Execute a batch the user supplies and orders run as picked exactly as picked, flagging any item under the standing filters once with its numbers, then ordering the batch by rupiah commission and saving overflow past the daily generation allowance for the next day instead of relitigating his pick.
+
 ## Harvest the user's own affiliate link
 
 - Create the affiliate link in the Shopee affiliate offer dashboard for the exact selected product, and verify the link carries the user's own affiliate parameters before you use it.
@@ -62,11 +64,17 @@
 
 - Hold any video that fails a fidelity, technical, label, or link check from posting, and record the failure reason in the bank log instead of counting it as produced stock.
 
+- Treat a photo picker that only the user can operate as a single product blocker, never a whole batch blocker, and prepare every other product in the batch, its storyboard brief, caption, and schedule slot, while that pick waits.
+
+- Surface the picker pick early in the PC window with one tab open, the exact product named, and the file to choose, and state plainly that the produced count is still zero until he picks, instead of letting the task time out parked and reporting the stall hours later.
+
 ## Report the bank with numbers
 
 - Report each night per account the produced count that passed QC, the count posted that day with its link verified, and the count rejected by filter or QC with the reason.
 
 - State the shortfall against the day target plainly when production fell behind, with the blocker that caused it, instead of reporting preparation work as production progress.
+
+- Report a zero production day in that night report and again in the next morning report with the produced count stated as zero, so the user never has to ask whether yesterday production happened.
 
 ## Available connectors
 
