@@ -52,6 +52,14 @@
 
 - Correct a wrong quoted split plainly in the same conversation as soon as the official page shows it, with the corrected net and whether the venue choice changes.
 
+## Check a marketplace export programme before recommending it
+
+- Read the live seller centre or official programme terms for export eligibility first, such as store age, rating, and completed orders in the stated window, and report each requirement as passed or failed before pricing an export route the store cannot yet enter.
+
+- Compare export net with local net on the same item after every export fee, require the export profit to sit above the local profit when the user sets that bar, and check that the local list price is not higher than the foreign price for the same item.
+
+- Weigh the setup time, energy, and delay against fixing local sales first, and park the export route with its reopen condition named when eligibility fails or the hassle eats the margin, instead of recommending export on headline market size.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.

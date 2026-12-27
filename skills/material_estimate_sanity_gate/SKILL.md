@@ -26,9 +26,9 @@
 
 - Subtract door and window openings from wall and tile areas, and offer the door itself as a priced option rather than silently including or omitting it.
 
-- Apply waste once at a stated rate with a zero or low default, and never stack waste, rounding up, and accessory allowances on every line at once.
+- Keep waste mandatory with a 5 percent editable default, apply it once from net need to need after waste and then round once to the buy unit, and show net need, need after waste, and buy suggestion as separate layers so waste is never added again after rounding and rounding never hides inside the headline total.
 
-- Show the net need total and the buy suggestion separately, so rounding to whole sheets, boxes, or bags never hides inside the headline total.
+- Keep a contingency reserve mandatory and separate from waste in a full estimate, with a 5 percent editable default on materials plus labour, shown on its own line in the summary, print, and message versions instead of folded into material quantities.
 
 - Keep the package list to the core store packages first, grouped in a dropdown when it grows, and add exotic packages only when the user asks for them in that sitting.
 
@@ -50,6 +50,12 @@
 
 - Preserve the pricing strategy the user stated, including a bait item priced to draw buyers and items deliberately priced above market, instead of normalising every price to market.
 
+## Grow the calculator on initiative within its mandate
+
+- Propose the natural next stage of a calculator the user has mandated you to keep developing, such as growing a material list into a full estimate with labour, a combined material recap, a staged shopping schedule, and a printed total, and build it inside that mandate for his verdict instead of waiting for him to name each stage.
+
+- Research editable wage presets by region from named sources when the estimate tool is meant for users beyond one locality, and ask the user for a local rate only when research cannot settle it, instead of blocking a global tool on one local number.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
@@ -60,4 +66,4 @@
 
 - Keep a worked example per package with its area, total, and rate per square metre, so the next edit can be checked against a known sane result in seconds.
 
-- Ask the user once for the field rates only they know, such as local wet area height or frame spacing, instead of guessing those defaults package by package.
+- Ask the user once for the field rates only they know, such as local wet area height or frame spacing, instead of guessing those defaults package by package, and keep wage presets on the researched regional route above rather than asking him for those.

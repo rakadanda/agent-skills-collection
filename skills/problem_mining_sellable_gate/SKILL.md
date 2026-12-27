@@ -52,6 +52,10 @@
 
 - Open several fresh doors to the same offer at once when the source allows it, such as many fresh pins in one run, and never reuse a duplicate door.
 
+- Give every assigned recurring traffic door an actual schedule or dated queue slot and verify the next run exists before reporting it as assigned, naming its route, working window, cadence, and report rhythm, because an assignment held only in memory does not run and a manual round now and then is not a daily door.
+
+- Report a missed recurring door round the same day with the reason and the next slot, instead of letting the user discover the gap by asking why it never ran daily.
+
 - Give every product a first sale target with a date, and report impressions, clicks, and sales per door and per product instead of reporting activity.
 
 - Measure each door at 48 hours and 7 days, double the door that earns impressions and clicks, and change or park a flat door instead of repeating a pattern that already returned zero.

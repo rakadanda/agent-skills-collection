@@ -32,11 +32,13 @@
 
 - Discard a guessed draft at once when the user corrects the identity, rebuild the text from the correct Page identity, and do not repeat the guessed explanation in the replacement.
 
-- Treat a terse name in the main chat as ambiguous when two live threads, accounts, or channels could match it, such as a channel name that is also a phrase in a current work thread.
+- Treat a terse name in the main chat as ambiguous when two live threads, accounts, or channels could match it, such as a channel name that is also a phrase in a current work thread or a two word channel name that reads as an ordinary question.
 
 - Mirror both candidate threads in your reply or ask one short clarifying question naming the candidates, instead of answering confidently from the most recent thread.
 
 - Re-read the exact name in the user message before you answer a follow up, and do not carry over the previous thread identity when the new message names a different account or channel.
+
+- Treat the user personal profile as not managed unless he orders work on it for that exact post, and present examples for it as examples only instead of proposing to post there as part of the managed Page routine.
 
 ## Reply and comment as the Page
 
@@ -60,7 +62,7 @@
 
 - After crossposting a product post to a group, open the crossposted result and check whether the product tag or link actually appears there, because the overlay on the main post does not carry over on its own.
 
-- When the crosspost shows no product link, comment the affiliate link on that crosspost as the Page at once and read it back, instead of assuming the main post link travelled with it.
+- When the crosspost shows no product link and that group audience can actually buy through the link, comment the affiliate link on that crosspost as the Page at once and read it back, instead of assuming the main post link travelled with it.
 
 - Record where the link ended up for each surface, native tag, first Page comment, or crosspost comment, in the publishing record for that post.
 
@@ -132,7 +134,7 @@
 
 - Execute only the scope a short instruction names, and name any expansion into a programme, queue, daily schedule, or production batch and wait for the user yes before building it.
 
-- Match each group to the theme of the Page that posts there, use the personal profile only when the user names it, and keep a theme the user held back out of the rotation until he releases it.
+- Match each group to the theme of the Page that posts there, and keep a theme the user held back out of the rotation until he releases it.
 
 - Pick groups from the most active first, research the hottest posts in each group before posting, and match the one photo item to that proven interest instead of posting a generic theme photo.
 
@@ -143,6 +145,8 @@
 - Keep a 30 to 60 minute gap between group posts and never blast the day groups in one sequential session, posting fewer groups that day when the gap cannot be kept.
 
 - Verify the rotation arithmetic before recording it, three groups a day across 30 days means 90 groups each visited once with day 31 back at the first group, and record the rotation index and last visit date per group so no group repeats inside its cycle.
+
+- Check the buyer geography a product link can convert before placing it, because a domestic marketplace affiliate link only pays on domestic buyers, so a foreign group photo carries no such link and earns followers and platform monetisation while the affiliate Reel for that product targets domestic buyers as a separate surface.
 
 - Report every Page in the programme in each rotation report, including a Page with no post that day and the reason, so a missing Page never has to be chased.
 

@@ -1,8 +1,8 @@
 # 📚 Catalog — Agent Skills Collection
 
-All **367 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
+All **381 skills** in this repository, grouped by category. Click a skill name to open its folder — every skill is a self-contained `SKILL.md` playbook (some include reference files and templates).
 
-**Categories:** [Content, Video & Social Media](#content-video--social-media) (107) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (21) · [Software Development & Engineering](#software-development--engineering) (104) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (72)
+**Categories:** [Content, Video & Social Media](#content-video--social-media) (107) · [SEO & Digital Marketing](#seo--digital-marketing) (18) · [Cybersecurity & Bug Bounty](#cybersecurity--bug-bounty) (45) · [Business, Freelance & Finance](#business-freelance--finance) (21) · [Software Development & Engineering](#software-development--engineering) (104) · [AI Agents, Research & Productivity](#ai-agents-research--productivity) (86)
 
 ## Content, Video & Social Media
 
@@ -328,6 +328,20 @@ All **367 skills** in this repository, grouped by category. Click a skill name t
 
 | Skill | What it does |
 |---|---|
+| [100x](skills/100x/) | **100x — Brief-to-Build Mode** — Type `100x` with a brief (bug, feature, app): it sizes the job, builds it, uses the result and shows proof. |
+| [100x-adhd](skills/100x-adhd/) | **100x ADHD — Short Back-and-Forth** — Small turns, at most three points and one question at a time; shapes a loose idea into a brief, nothing builds until you say go. |
+| [100x-bakeoff](skills/100x-bakeoff/) | **100x Bake-off — Skill On vs Off** — Blind comparison of the same agent with and without 100x; answers with one honest paragraph and a number. |
+| [100x-continue](skills/100x-continue/) | **100x Continue — Resume a Run** — Resumes an unfinished 100x run in the folder from its last true state. |
+| [100x-cook](skills/100x-cook/) | **100x Cook — One Prompt to Finished Product** — Give one simple idea, get the finished product back: builds everything it needs and keeps testing until a separate judge says ready to ship. |
+| [100x-grind](skills/100x-grind/) | **100x Grind — Judge Until Ship-Ready** — Keeps judge-and-fix rounds going until a fresh judge says ready to ship with no blocker or major finding. |
+| [100x-judge](skills/100x-judge/) | **100x Judge — Second-Model Review** — A second model judges what 100x already built; runs judge rounds, triage and fixes, builds nothing new. |
+| [100x-mockup](skills/100x-mockup/) | **100x Mockup — Idea as Running Code, Fast** — See an idea as running code in about 15 minutes; no judges, ends explicitly UNREVIEWED. |
+| [100x-overnight](skills/100x-overnight/) | **100x Overnight — Build While You Sleep** — Several briefs at once overnight with a watchdog; ends with a ranked report of finished prototypes. |
+| [100x-report](skills/100x-report/) | **100x Report — What Got Built** — Ranks finished 100x runs, explains judge hold-backs, lists runs still building, opens the gallery. Nothing builds. |
+| [100x-setup](skills/100x-setup/) | **100x Setup — Models & Judge Choices** — Choose which models do which job (builder, judge, effort) and save the settings. |
+| [100x-solo](skills/100x-solo/) | **100x Solo — One Model, No Helpers** — A whole 100x run by one model in one chat, no subagents or second model; judges its own work in writing. |
+| [100x-status](skills/100x-status/) | **100x Status — Where the Run Is** — At most six lines: stage, done, next, risks, and the one thing waiting on the owner. |
+| [100x-wrapup](skills/100x-wrapup/) | **100x Wrap-up — Deadline Mode** — Deadline close: the main path works from a clean start, unfinished parts hidden or removed cleanly, short note of what is what. |
 | [aas-discover](skills/aas-discover/) | **Penemuan Skill AAS (AAS Discover)** — Menemukan skill yang relevan dari katalog agentic-awesome-skills untuk sebuah tugas yang dinyatakan eksplisit, membandingkan instruksi lengkap kandidatnya, dan menyajikan bukti kecocokan — TANPA memasang apa pun. Ini… |
 | [agent-memory-systems](skills/agent-memory-systems/) | **Perancang Sistem Memori Agen (Agent Memory Systems)** — Merancang memori lintas-sesi untuk agen/sistem AI: jenis catatan, ruang lingkup per pengguna/tenant, retensi, dan cara mengambil kembali tanpa bocor antar-pengguna atau basi tanpa disadari. Acuan saat… |
 | [agent-squad-quinn](skills/agent-squad-quinn/) | **Penguji QA Berbasis Kriteria (Quinn — Agent Squad)** — Peran penguji dalam regu agen: memverifikasi perilaku yang dispesifikasikan lewat tes yang tepat dan melaporkan cakupan dengan jujur. Tes ditulis dari kriteria penerimaan dan definisi selesai — bukan dari… |
