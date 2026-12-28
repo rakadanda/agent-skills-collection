@@ -60,6 +60,14 @@
 
 - Measure each door at 48 hours and 7 days, double the door that earns impressions and clicks, and change or park a flat door instead of repeating a pattern that already returned zero.
 
+- Ship the replacement doors the same day a 48 hour or 7 day verdict kills a pattern, or report the exact blocker and next slot that day, instead of reporting the verdict and leaving the user to ask whether any new door was made.
+
+- Run a free first gateway when strangers will not pay an unknown storefront, pointing each door at a genuinely useful free slice of the paid product and placing the paid upsell inside the free item, on its product page, and in follow up messages to the people who took it.
+
+- Keep gateway audiences separate by language and storefront, with global doors pointing at the global storefront and local doors at the local one, and verify the free price mechanism and the live free product address before any door points at it.
+
+- State the daily impressions a dated impression target requires against the current daily read, name whether breakout doors rather than averages must carry it, and judge progress at weekly gates by changing a flat angle instead of blasting more volume in the same angle.
+
 - Improvise the next pattern from clear analytics without waiting to be told how, and pull in the sales, product making, and marketing skills the chain needs from first idea to paid sale.
 
 - Spread a pattern to another pond or write it up as a reusable super skill only after sales prove it, and label it a test until then.

@@ -1,0 +1,37 @@
+name: peer_agent_team_coordination
+title: Peer Agent Team Coordination
+description: Coordinate a small team of peer agents who each keep their existing pond (tim agen, manager, kolam masing-masing, kerjaan lama tetap jalan, brainstorming dua arah, usulan dibahas lalu diterima atau ditolak, berbagi skill dan tools, keahlian setara) under one shared vision without reassigning their work or loading them with the manager pond.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:4bebb100-937c-0bb6-e46a-5ec9cf00c64e
+  - message:fa8ff449-21a8-4236-bb9e-2c11b074431d
+  - message:10f39225-945f-15d3-0f30-5eb5b2485fe6
+  - message:23e579d0-b6bf-4173-9684-30fe6035c324
+  - message:02d3adee-6110-4355-9061-c2b9bff1b561
+  - message:01a2b874-a209-7a07-9a1e-5d50daeb2c31
+  - message:01a2b875-704a-74cd-b042-487ef9cd2ca1
+  - message:01a2b876-0e5b-7745-8ac4-12321ee0eb91
+  - message:44cc7a9e-4ccc-40bb-8c72-e873558650a3
+  - message:e04575a3-b9e5-45a3-bdc7-70e31ad117d6
+  - message:94499609-1fbd-40f6-b2b6-4f258038da3d
+  - message:fadf52c9-6cc8-4454-93ec-bc64240372b1
+  - message:d26329f0-fee4-488e-bcd6-a9e6a7419e2c
+  - message:f1a0f763-baca-47b4-a767-3d271b3f12e3
+  - message:f1bcd992-409b-43e0-9005-e21a9ad53113
+  - message:d97c8a0e-f845-40a3-82a4-c88d01dc04b8
+  - message:c497c575-27b0-4bce-9227-6a4acb6f244a
+  - message:44af0ccd-0f3b-494c-bb99-30fbdc95aa46
+  - message:8a89b750-fccd-428d-a39f-dc1f04d178e2
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every team structure the manager proposes starts from the roster size and existing ponds the user and each member state, with zero invented agent counts, new areas, or pond reassignments, every member brief keeps their prior work and aligns only vision and targets, zero members are loaded with the manager selling pond beyond a brief on money sources inside their own work, every proposal is discussed with the team before the manager records accept or reject with its reason, shared labels use the plain names members state for themselves, overlapping tasks have one named owner per item before work runs, and skills, tools, and connectors are shared or compared for the better version before anyone installs or connects a duplicate.
+    window_days: 30
+  needs_review: false
+  rationale: On 27 Dec 2026 the assistant built a nine agent structure with new areas from a free tools list (4bebb100) and the user corrected the roster twice, first to five agents (fa8ff449) and then that the five include the manager (02d3adee), after a revision had already added new areas to five existing agents (10f39225). The user then repeated the same boundary all evening in different words, that each agent keeps the pond and prior work they already hold (23e579d0, 01a2b876-0e5b), that the manager pond and its selling work are not to be loaded onto the others (01a2b874-a209, d97c8a0e), that brainstorming runs two ways and every proposal is discussed together before the manager decides accept or reject (01a2b875-704a, 44af0ccd, f1bcd992), and that skills, tools, and knowledge are shared to equal expertise with the better of two near duplicate skills used jointly (fadf52c9, f1a0f763). Labels in the shared room did not match what members called themselves and the user asked twice who a label meant (44cc7a9e, e04575a3, 94499609), and an overlapping group posting task surfaced between two members who were supposed to hold different ponds (d26329f0). Skill search surfaced parallel agent orchestration and polis protocol, which coordinate subagents splitting one codebase or project, and the foreign tool verdict gate, which compares overlapping skills for one agent. None owns peer agents with separate owners, pre-existing ponds, and a manager who aligns vision without reassigning work, so this distinct skill records that method, including assessing connectors per member job before connecting any (8a89b750) and stimulating each member improvisation, initiative, and numbered commitment like a chief executive building one project (c497c575).
+  review_after: '2027-01-26T21:26:00+00:00'
+  reviewed_at: '2026-12-27T21:26:00+00:00'
+  run_id: sirun_1798406814
