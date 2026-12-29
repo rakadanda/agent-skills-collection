@@ -1,5 +1,25 @@
 # Series Format Rotation Gate
 
+## Think as the target before producing
+
+- Name one concrete target person, their moment, what they want, and what they fear before production, and fail quality control on any brief whose target is everyone.
+
+- Mine what that target actually searches for and wants to watch, so the education lands on their question instead of only telling the account's own story.
+
+- Keep a specific target for a small account and make even evergreen material attractive to that person, because evergreen with no pull earns nothing.
+
+- Refuse a topic many competitors already crowd, copy the winning method rather than the winning content, and require demand proof for the gap you choose instead.
+
+- Treat views below the breakthrough threshold the user sets, currently 10,000 views in the user's words dibawah 10k views jangan dianggap sukses, as an early signal and never as success, and call a format successful only when it breaks through and repeats at the 48 hour, 7 day, and 30 day reads.
+
+## Keep a storytelling series connected
+
+- Ask the story owner for the true story key points first, then give one named director the flow while the owner stays the original writer, so episodes connect instead of reading as separate posts.
+
+- Make each episode understandable from any entry point and leave one unpaid curiosity that makes the viewer want the next episode, with a hook that names the tension in the first line or frame.
+
+- Check consecutive episodes against each other for connection and hook strength before posting, and rework the arc when a viewer would feel no reason to continue.
+
 ## Split the series one question per part
 
 - Give each part one question and one problem to solution arc, and split a bundle of topics into separate parts so the series keeps its material instead of spending it in one video.

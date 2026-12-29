@@ -30,6 +30,8 @@
 
 - Check that the current time is inside the user stated availability window for that browser before you promise completion, and queue the work for the next valid window when it is not.
 
+- Check the named exceptions in the standing routing rule before stopping a cloud landing, and run Pinterest work in the cloud browser under its named exception instead of queueing it for the PC, while every other cloud landing still stops and queues.
+
 - Stop without acting when the task landed in the wrong browser, the intended account is not signed in, or the browser is outside its availability window.
 
 - Do not fall back to another browser, attempt a login, enter a password or code, or use a recovery flow to rescue a wrong landing unless the standing routing rule explicitly allows that route for this task.

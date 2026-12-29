@@ -8,8 +8,6 @@
 
 - Keep every member on the work they held before joining the team, and add tools, skills, or support to that work only where they fit the pond the member already runs.
 
-- Give a member with no routine work a support responsibility for the other members, with a bounded time budget and a named output, instead of inventing a new pond for them.
-
 ## Align vision without mixing ponds
 
 - Align the team on one shared vision, shared targets, and shared reporting numbers, and leave each pond method and queue with its owner.
@@ -20,11 +18,27 @@
 
 - Label members in shared rooms, boards, and briefs with the plain names they state for themselves, and explain any label the user would have to guess at.
 
-## Brainstorm two ways and decide on the record
+## Separate company roles from routine ponds
 
-- Run brainstorming in both directions, with members proposing from their own ponds and the manager proposing from the shared vision, instead of sending one way direction only.
+- List the company functions an end to end team needs to compete before assigning anyone, then cover those functions with the existing members, because restating each member's routine pond as their company role is the failure this section prevents.
 
-- Discuss every proposal with the team before deciding, then have the manager record accept or reject with the reason and the next step, so no proposal dies or ships silently.
+- Give every company function one named owner, a clear job description, and a named output, with no overlap between owners, and keep that function separate from the routine pond work the same member already runs.
+
+- Give a member with little routine work the full support function, available around the clock through the manager queue,, measured by quality control passed, recipient use, and hours saved, and require that member to keep upgrading and transmit what they learn to the others.
+
+## Brainstorm two ways and decide by consensus
+
+- Run brainstorming in both directions and together, never in pairs, with members proposing from their own ponds and the manager proposing from the shared vision, so every member can add ideas and methods and no role feels small.
+
+- Discuss every proposal with the whole team and let every member voice and agree before the manager decides, because the manager never takes a team decision alone.
+
+- Record accept or reject with the reason and the next step once consensus is reached, and clear a board of pending proposals the same day instead of reporting it as a status.
+
+- Brief the team once at the start that team decisions are the routine benchmark, so members stop seeking owner approval again for work the consensus already covers, while account, identity, money, and platform approval cards stay with each owner.
+
+- Report every finding to the whole team so another member does not repeat the same work, and split research by different methods per member before discussing the results together.
+
+- Run one small real Kaizen improvement per member per day with a starting number, one changed variable, and a continue, change, or stop verdict, tracked by one named member and reported per member, while the team discusses and builds examples itself and the user only verdicts the result.
 
 - Stimulate each member's improvisation, initiative, and numbered commitment toward the shared target, and ask for one small experiment at a time rather than a new programme.
 
