@@ -2,7 +2,7 @@
 
 ## Decide what counts as AI assisted
 
-- Treat a post as AI assisted when any image, voice, script, caption, or edit step used AI generation or AI assistance.
+- Treat a post as AI assisted when realistic image, video, or audio in it was AI generated or AI altered, and do not treat plain text alone as needing the label.
 
 - Apply the native platform label for AI assisted posts on Facebook, YouTube, TikTok, and Instagram.
 
@@ -25,6 +25,14 @@
 - Use the facebook.com Reel creator route for Facebook Reels when Business Suite shows no AI label control.
 
 - Use YouTube Studio disclosure for YouTube uploads and TikTok Studio AI disclosure for TikTok uploads.
+
+## Handle group posts with no native label control
+
+- Check whether the group composer offers a native AI label before posting, and put the disclosure in the caption when the composer has no label control, because the group route is the exception to the native label rule.
+
+- Skip a group whose rules ban AI content instead of posting there with a caption disclosure.
+
+- Apply disclosure to realistic AI photo, video, and audio alike, not video only.
 
 ## Rebuild unlabelled scheduled posts
 

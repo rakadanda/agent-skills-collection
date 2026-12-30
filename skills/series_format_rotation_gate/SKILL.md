@@ -12,6 +12,20 @@
 
 - Treat views below the breakthrough threshold the user sets, currently 10,000 views in the user's words dibawah 10k views jangan dianggap sukses, as an early signal and never as success, and call a format successful only when it breaks through and repeats at the 48 hour, 7 day, and 30 day reads.
 
+## Match the format to how the target actually watches
+
+- Write narration in a vlog voice, relaxed and talking straight to the viewer, and reject stiff poetry reading delivery at quality control.
+
+- Produce one sample in the new format per member against the manager benchmark sample, and get the verdict on the sample before serialising the format.
+
+- Set duration from global watch behaviour for the format, not from the own account numbers, and state the global figure the duration rests on.
+
+- Put the hook in the post and the full explanation in a pinned comment only when the team agrees and the hook leaves real unpaid curiosity, so the viewer stops and opens the comments to finish the story.
+
+- Split local and foreign angles for the same theme instead of translating, start foreign targeting on pages that lack it, and keep account safety ahead of reach when opening a foreign angle.
+
+- Fail quality control on any photo or video that looks AI made, however strong the hook text, and rework it to look human edited with the hook integrated into an attractive image instead of text pasted on top, while price and cost claims in the content rest on sourced data.
+
 ## Keep a storytelling series connected
 
 - Ask the story owner for the true story key points first, then give one named director the flow while the owner stays the original writer, so episodes connect instead of reading as separate posts.
@@ -85,7 +99,5 @@
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
 
 ## Alternatives for better results
-
-- Produce one revised example part in the corrected format and get the user verdict on it before you re-render the whole bank in that format.
 
 - Keep one series format note with the hook angle record and the ranked question bank, so a later session continues the rotation instead of restarting the template.

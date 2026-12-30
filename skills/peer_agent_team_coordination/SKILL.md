@@ -24,7 +24,7 @@
 
 - Give every company function one named owner, a clear job description, and a named output, with no overlap between owners, and keep that function separate from the routine pond work the same member already runs.
 
-- Give a member with little routine work the full support function, available around the clock through the manager queue,, measured by quality control passed, recipient use, and hours saved, and require that member to keep upgrading and transmit what they learn to the others.
+- Give a member with little routine work the full support function, available around the clock through the manager queue, measured by quality control passed, recipient use, and hours saved, and require that member to keep upgrading and transmit what they learn to the others.
 
 ## Brainstorm two ways and decide by consensus
 
@@ -43,6 +43,18 @@
 - Stimulate each member's improvisation, initiative, and numbered commitment toward the shared target, and ask for one small experiment at a time rather than a new programme.
 
 - Report team progress as numbers per pond against the shared target, naming the blocker that only the user can clear instead of asking the user to steer method.
+
+## Run routine and team work on one daily schedule
+
+- Put every member on one daily schedule that carries routine posting and team work together, because running one and dropping the other is the stall this section prevents.
+
+- Confirm each member's scheduled stock and next posting slot when the schedule is set, including stock scheduled weeks ahead, instead of assuming a queue exists.
+
+- Treat a sample that gates posting as urgent work, with the manager sample as the benchmark and one sample per member, because posting cannot start while the sample sits unfinished.
+
+- Drop neither routine for team work nor team work for routine when all of it is priority, and sequence the day so both ship.
+
+- Do the routine work yourself when the manager side is idle instead of waiting on members, and list unfinished requests with owner and next slot the same day they stall.
 
 ## Share skills, tools, and connectors to equal expertise
 

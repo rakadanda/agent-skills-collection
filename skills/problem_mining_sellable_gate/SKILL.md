@@ -10,6 +10,18 @@
 
 - Ask for the filter criteria once when they are missing, then apply the stated criteria to every later wave without asking again.
 
+## Read the scope asked for and start from proven demand
+
+- State the scope of every research read before reporting it, global platform hunger, cross platform hunger, or the own account numbers, and never answer a global hunger question with own account impressions because the scopes measure different things.
+
+- Report research as a classification and an execution plan, not data alone, naming which niches fit ponds already running, which have no pond yet, whether entry is content or selling on each platform, and what gets executed that day.
+
+- Start marketplace sourcing from proven demand on the destination marketplace, sold counts and prices buyers already pay, then source supply wherever it fits that demand, and never start from an origin product with unproven demand and hope the destination wants it.
+
+- Widen an income source search beyond the ponds already running before ranking, keep neglected proven channels in the execution queue instead of circling the same ponds, and say which source was left behind and why.
+
+- Verify a proposed name, handle, and trademark collision before presenting it as ready, and correct the user premise with data when it is wrong instead of agreeing quickly or echoing his words back.
+
 ## Filter by urgency, clear target, and evergreen
 
 - Keep only problems with real urgency, a deadline, a loss, or a consequence that makes the target act now rather than someday.
